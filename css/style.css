@@ -6,30 +6,21 @@
 }
 
 :root {
-    --bg_kortspil: #F6FAFB;
-    --bg_lyseblaa: #F7FDFF;
-    --lyseblaa: #E8F8FD;
+    --background-color: #FFFCF7;
+    --logofarve:#D86054;
+    --nemtspil:#57CF5B;
+    --markeretnemtspil:#28762A;
+    --mellemtspil:#E9DE6C;
+    --marketmellemtspil:#9F9313;
+    --sværtspil:#E46565;
+    --markersværtspil:#8B1010;
+    --filtreringoverlay:#F1EDE3;
+    --baggrunddragfiltrering:#E5B9B5;
+    --markeretdragfiltrering:#D86054;
+    --cirkeltilfiltrering:#F17569;
+    --sort:#000000;
     --hvid: #FFFFFF;
-    --knækkethvid_: #F7F7F7;
-    --læs_mere_knap: #C5DBE2;
-    --filtreringsknap_bg: #ADC6CE;
-    --undertitel_blå: #74919F;
-    --spilkort_ikoner: #779199;
-    --spilhjørnet: #002A42;
-    --sort: #000000;
-    --spilnavn: #002A42;
-    --mørkegrå: #7f7f7f;
-    --stjerner_bg: #FBEA9A;
-    --light-gray: #ecf0f1;
-    --medium-gray: #bdc3c7;
-    --dark-gray: #7f8c8d;
-    --korrektur_pang: #ff2d95;
-    --white: #ffffff;
-    --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-    --border-radius: 8px;
-    --transition: all 0.3s ease;
-    --searchbar: #F0F6F7;
-    --sekundærsearchbar: #ADC6CE;
+    --morkebrun:#49382E;
 }
 
 /*
@@ -40,7 +31,7 @@ font josefin sans; undertitel
 body {
     font-family: 'jomhuria', sans-serif;
     line-height: 1.1;
-    background-color: var(--bg_lyseblaa);
+    background-color: var(--background-color);
 }
 
 .container {
