@@ -206,11 +206,11 @@ header h1 {
     background-color: var(--baggrunddragfiltrering);
     box-shadow: -5px 0 5px rgba(0, 0, 0, 0.1);
     z-index: 1000;
-    transition: var(--transition);
+    transition: var(--);
     display: flex;
     flex-direction: column;
     overflow-y: auto;
-    background-color: var(--bg_lyseblaa);
+    background-color: var(--filtreringoverlay);
 }
 
 .filter-panel.active {
@@ -223,7 +223,7 @@ header h1 {
     align-items: center;
     padding: 20px;
     border-bottom: 2px solid var(--light-gray);
-    background-color: var(--baggrunddragfiltrering);
+    background-color: var(--logofarve);
     color: var(--søgefelt);
 }
 
@@ -373,7 +373,7 @@ header h1 {
 }
 
 .apply-button:hover {
-    background-color: #27ae60;
+    background-color: var(--logofarve);
     transform: translateY(-1px);
     box-shadow: var(--shadow);
 }
