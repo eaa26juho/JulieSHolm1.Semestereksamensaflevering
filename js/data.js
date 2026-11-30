@@ -4,13 +4,14 @@ const products = [
     {
         id: 1,
         title: "Partners",
-        description: "Et strategisk brætspil, hvor samarbejde og taktik går hånd i hånd. Spil sammen med din makker, få alle dine brikker sikkert i mål, og prøv at læse både modstandernes og makkerens næste træk. Perfekt til spillere, der nyder klassisk strategi med et socialt twist.",
-        minutter: 60, /*Dette er de rigtige antal minutter*/
+        description: "Partners er et sjovt, spændende og strategisk brætspil, som leder op til samarbejde for sammen at sikre sig sejreren. Med 4 kort i hver runde, gælder det om at bevæge sig rundt på pladen og få sine brikker ind i hus. Med byt af kort med sin partner, gælder det først om at få sine egne brikker i hus, og efterfølgende sin makkers, for sammen at sikre sig sejreren. Spillet indeholder strqategi og leder derfor op til, at man med taktiske valg, skal forsøge selv at komme først i mål og blokerer for modstandernes vej til sejreren. ",
+        minutter: 30, /*Dette er de rigtige antal minutter*/
         category: ["brætspil","konkurrencespil","samarbejdespil","strategispil"],
         rating: 4,
         player: ["fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
         spillere: "4 per.", /*Dette er IKKE det rigtige antal af spillere, men bruges til der visuelle*/
-        image: "billeder_spiloversigt/spil_partners.svg"
+        image: "Spilbilleder/Partners.png",
+        placering:"A6"
     },
     {
         id: 2,
@@ -21,7 +22,8 @@ const products = [
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere:"2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_bezzerwizzer.svg"
+        image: "billeder_spiloversigt/spil_bezzerwizzer.svg",
+        placering:"A9"
     }, 
     {
         id: 3,
@@ -32,7 +34,8 @@ const products = [
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_matador.svg"
+        image: "billeder_spiloversigt/spil_matador.svg",
+        placering:"D1"
     },
     {
         id: 4,
@@ -43,7 +46,8 @@ const products = [
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_sequence.svg"
+        image: "billeder_spiloversigt/spil_sequence.svg",
+        placering:"A9"
     },
     {
         id: 5,
@@ -54,10 +58,11 @@ const products = [
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_alias.svg"
+        image: "billeder_spiloversigt/spil_alias.svg",
+        placering:"D8"
     },
     {
-        id: 8,
+        id: 6,
         title: "UNO",
         description: "UNO er et sjovt kortspil, hvor man skal komme af med sine kort ved at matche farver og tal, og være den første til at slippe af med alle sine kort.",
         minutter: 30,
@@ -65,10 +70,11 @@ const products = [
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_uno.svg"
+        image: "billeder_spiloversigt/spil_uno.svg",
+        placering:"Småspilshylden"
     },
     {
-        id: 9,
+        id: 7,
         title: "Flip 7",
         description: "Flip 7 er et sjovt og nervepirrende kortspil, hvor man trækker kort og forsøger at samle forskellige tal uden at trække det samme tal to gange.",
         minutter: 20,
@@ -76,9 +82,10 @@ const products = [
         rating: 5,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_flip_7.svg"
+        image: "billeder_spiloversigt/spil_flip_7.svg",
+        placering:"Småspilshylden"
     }, {
-        id: 10,
+        id: 8,
         title: "The mind",
         description: "The Mind er et anderledes og samarbejdsbaseret kortspil, hvor man uden at tale sammen skal lægge sine kort i den rigtige rækkefølge fra lavest til højest.",
         minutter: 20,
@@ -86,10 +93,11 @@ const products = [
         rating: 5,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_the_mind.svg"
+        image: "billeder_spiloversigt/spil_the_mind.svg",
+        placering:"Småspilshylden"
     }, 
     {
-        id: 11,
+        id: 9,
         title: "Det dårlige selskab",
         description: "Det Dårlige Selskab er et humoristisk selskabsspil, hvor man skal færdiggøre sætninger med sjove, skæve og ofte upassende svar.",
         minutter: 45,
@@ -97,10 +105,11 @@ const products = [
         rating: 5,
         player: ["tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "3-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_det_daarlige_selskab.svg"
+        image: "billeder_spiloversigt/spil_det_daarlige_selskab.svg",
+        placering:"C8"
     },
     {
-        id: 12,
+        id: 10,
         title: "Hitster",
         description: "Hitster er et sjovt musikspil, hvor man skal gætte, hvornår forskellige sange er udgivet, og placere dem i den rigtige rækkefølge på en tidslinje.",
         minutter: 30,
@@ -108,10 +117,11 @@ const products = [
         rating: 5,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_hitster.svg"
+        image: "billeder_spiloversigt/spil_hitster.svg",
+        placering:"D5"
     },
     {
-        id: 13,
+        id: 11,
         title: "Hint",
         description: "Hint er et sjovt tegne- og gættespil, hvor man skal tegne, mime eller give ledetråde, så ens hold kan gætte de rigtige ord.",
         minutter: 45,
@@ -119,10 +129,11 @@ const products = [
         rating: 5,
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_hint.svg"
+        image: "Spilbilleder/Hint.png",
+        placering:"C5"
     }, 
     {
-        id: 14,
+        id: 12,
         title: "Codenames",
         description: "Codenames er et sjovt holdspil, hvor man giver hints med ét ord for at få sit hold til at gætte de rigtige ord på spillepladen uden at ramme modstanderens agenter.",
         minutter: 15,
@@ -130,10 +141,11 @@ const products = [
         rating: 5,
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_codenames.svg"
+        image: "billeder_spiloversigt/spil_codenames.svg",
+        placering:"D7"
     },
     {
-        id: 15,
+        id: 13,
         title: "Tegn & Gæt",
         description: "Tegn & Gæt er et sjovt selskabsspil, hvor man skal tegne forskellige ord og få sine holdkammerater til at gætte, hvad man forestiller.",
         minutter: 45,
@@ -141,10 +153,11 @@ const products = [
         rating: 5,
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_tegn_og_gaet.svg"
+        image: "billeder_spiloversigt/spil_tegn_og_gaet.svg",
+        placering:"E1"
     },
     {
-        id: 16,
+        id: 14,
         title: "Catan",
         description: "Catan er et strategisk brætspil, hvor man samler ressourcer, bygger veje og byer og konkurrerer om at udvikle den bedste bosættelse.",
         minutter: 60,
@@ -152,10 +165,11 @@ const products = [
         rating: 5,
         player: ["tre", "fire"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "3-4 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_catan.svg"
+        image: "billeder_spiloversigt/spil_catan.svg",
+        placering:"A3"
     },
     {
-        id: 17,
+        id: 15,
         title: "Skak",
         description: "Skak er et klassisk strategisk brætspil for to personer, hvor man med forskellige brikker forsøger at sætte modstanderens konge skakmat.",
         minutter: 30,
@@ -163,10 +177,11 @@ const products = [
         rating: 5,
         player: ["to"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_skak.svg"
+        image: "billeder_spiloversigt/spil_skak.svg",
+        placering:"D3"
     },
     {
-        id: 18,
+        id: 16,
         title: "Ludo",
         description: "Ludo er et populært brætspil for 2-6 spillere, som har målet at være de første spillerne med alle sine brikker inde i huset/mål. Spillet, som er kendt for sin grønne, gule, røde og blå farve, er udviklet til at spille i hold på 2 eller 3, som gør det muligt med strategi og taktiske valg, at komme først ind i hus og sikre sig sejreren. ",
         minutter: 30,
@@ -174,7 +189,8 @@ const products = [
         rating: 5,
         player: ["to"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "billeder_spiloversigt/spil_skak.svg"
+        image: "billeder_spiloversigt/spil_skak.svg",
+        placering:"E3"
     }
 
 

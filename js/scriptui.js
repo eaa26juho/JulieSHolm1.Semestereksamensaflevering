@@ -66,6 +66,8 @@ function showProductDialog(productId) {
     document.getElementById("dialog-title").textContent = product.title;
     document.getElementById("dialog-description").textContent =
         product.description;
+    document.getElementById("dialog-placering").textContent =
+        product.placering;
     document.getElementById("dialog-minutter").textContent =
         product.minutter + " minutter";
     document.getElementById("dialog-category").textContent = product.category;
