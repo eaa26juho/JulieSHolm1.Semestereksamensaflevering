@@ -6,7 +6,7 @@ const products = [
         title: "Partners",
         description: "Partners er et sjovt, spændende og strategisk brætspil, som leder op til samarbejde for sammen at sikre sig sejreren. Med 4 kort i hver runde, gælder det om at bevæge sig rundt på pladen og få sine brikker ind i hus.",
         minutter: 30, /*Dette er de rigtige antal minutter*/
-        category: ["brætspil","konkurrencespil","samarbejdespil","strategispil"],
+        category: ["Brætspil","Konkurrencespil","Samarbejdespil","Strategispil"],
         rating: 4,
         player: ["fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
         spillere: "4 per.", /*Dette er IKKE det rigtige antal af spillere, men bruges til der visuelle*/
@@ -21,7 +21,7 @@ const products = [
         title: "Bezzerwizzer",
         description: "Bezzerwizzer er et sjovt quizspil, hvor man dyster mod hinanden i forskellige kategorier og tester sin viden.",
         minutter: 45,
-        category: ["konkurrencespil","quizspil","brætspil"],
+        category: ["Konkurrencespil","Quizspil","Brætspil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere:"2-6+ per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -36,7 +36,7 @@ const products = [
         title: "Matador",
         description: "Matador er et klassisk strategisk brætspil, hvor man køber grunde, bygger huse og hoteller og prøver at få de andre spillere til at gå fallit.",
         minutter: 90,
-        category: ["konkurrencespil","quizspil","strategispil"],
+        category: ["Konkurrencespil","Quizspil","Strategispil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -51,7 +51,7 @@ const products = [
         title: "Sequence",
         description: "Sequence er et sjovt strategisk brætspil, hvor man spiller kort og placerer brikker på spillepladen for at få fem på stribe.",
         minutter: 30,
-        category: ["konkurrencespil","brætspil","strategispil"],
+        category: ["Konkurrencespil","Brætspil","Strategispil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -66,7 +66,7 @@ const products = [
         title: "Alias",
         description: "Alias er et sjovt og tempofyldt holdspil, hvor man skal forklare så mange ord som muligt uden at sige selve ordene, mens holdkammeraterne gætter med.",
         minutter: 45,
-        category: ["konkurrencespil","bærspil","quizspil"],
+        category: ["Konkurrencespil","Brætspil","Quizspil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -81,7 +81,7 @@ const products = [
         title: "UNO",
         description: "UNO er et sjovt kortspil, hvor man skal komme af med sine kort ved at matche farver og tal, og være den første til at slippe af med alle sine kort.",
         minutter: 30,
-        category: ["konkurrencespil","kortspil"],
+        category: ["Konkurrencespil","Kortspil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -96,7 +96,7 @@ const products = [
         title: "Flip 7",
         description: "Flip 7 er et sjovt og nervepirrende kortspil, hvor man trækker kort og forsøger at samle forskellige tal uden at trække det samme tal to gange.",
         minutter: 20,
-        category: ["konkurrencespil","kortspil","chancespil"],
+        category: ["Konkurrencespil","Kortspil","Chancespil"],
         rating: 5,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "3-18 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -110,7 +110,7 @@ const products = [
         title: "The mind",
         description: "The Mind er et anderledes og samarbejdsbaseret kortspil, hvor man uden at tale sammen skal lægge sine kort i den rigtige rækkefølge fra lavest til højest.",
         minutter: 20,
-        category: ["samarbejdespil","kortspil"],
+        category: ["Samarbejdespil","Kortspil"],
         rating: 5,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-4 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -125,7 +125,7 @@ const products = [
         title: "Det dårlige selskab",
         description: "Det Dårlige Selskab er et humoristisk selskabsspil, hvor man skal færdiggøre sætninger med sjove, skæve og ofte upassende svar.",
         minutter: 45,
-        category: ["konkurrencespil","quizspil","drukspil"],
+        category: ["Konkurrencespil","Quizspil","Drukspil"],
         rating: 5,
         player: ["tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "3-16 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -140,7 +140,7 @@ const products = [
         title: "Hitster",
         description: "Hitster er et sjovt musikspil, hvor man skal gætte, hvornår forskellige sange er udgivet, og placere dem i den rigtige rækkefølge på en tidslinje.",
         minutter: 30,
-        category: ["konkurrencespil","quizspil","brætspil"],
+        category: ["Konkurrencespil","Quizspil","Brætspil"],
         rating: 5,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -155,7 +155,7 @@ const products = [
         title: "Hint",
         description: "Hint er et sjovt tegne- og gættespil, hvor man skal tegne, mime eller give ledetråde, så ens hold kan gætte de rigtige ord.",
         minutter: 45,
-        category: ["samarbejdespil","brætspil","quizspil"],
+        category: ["Samarbejdespil","Brætspil","Quizspil"],
         rating: 5,
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -170,7 +170,7 @@ const products = [
         title: "Codenames",
         description: "Codenames er et sjovt holdspil, hvor man giver hints med ét ord for at få sit hold til at gætte de rigtige ord på spillepladen uden at ramme modstanderens agenter.",
         minutter: 15,
-        category: ["brætspil","samarbejdespil","strategispil","chancespil"],
+        category: ["Brætspil","Samarbejdespil","Strategispil","Chancespil"],
         rating: 5,
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -185,7 +185,7 @@ const products = [
         title: "Tegn & Gæt",
         description: "Tegn & Gæt er et sjovt selskabsspil, hvor man skal tegne forskellige ord og få sine holdkammerater til at gætte, hvad man forestiller.",
         minutter: 45,
-        category: ["konkurrencespil","brætspil","samarbejdespil","quizspil"],
+        category: ["Konkurrencespil","Brætspil","Samarbejdespil","Quizspil"],
         rating: 5,
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -200,7 +200,7 @@ const products = [
         title: "Catan",
         description: "Catan er et strategisk brætspil, hvor man samler ressourcer, bygger veje og byer og konkurrerer om at udvikle den bedste bosættelse.",
         minutter: 60,
-        category: ["konkurrencespil","brætspil","strategispil"],
+        category: ["Konkurrencespil","Brætspil","Strategispil"],
         rating: 5,
         player: ["tre", "fire"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "3-4 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -215,7 +215,7 @@ const products = [
         title: "Skak",
         description: "Skak er et klassisk strategisk brætspil for to personer, hvor man med forskellige brikker forsøger at sætte modstanderens konge skakmat.",
         minutter: 30,
-        category: ["konkurrencespil","brætspil","strategispil"],
+        category: ["Konkurrencespil","Brætspil","Strategispil"],
         rating: 5,
         player: ["to"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -230,7 +230,7 @@ const products = [
         title: "Ludo",
         description: "Ludo er et populært brætspil for 2-6 spillere, som har målet at være de første spillerne med alle sine brikker inde i huset/mål. Spillet, som er kendt for sin grønne, gule, røde og blå farve, er udviklet til at spille i hold på 2 eller 3, som gør det muligt med strategi og taktiske valg, at komme først ind i hus og sikre sig sejreren. ",
         minutter: 30,
-        category: ["konkurrencespil","brætspil"],
+        category: ["Konkurrencespil","Brætspil"],
         rating: 5,
         player: ["to"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
