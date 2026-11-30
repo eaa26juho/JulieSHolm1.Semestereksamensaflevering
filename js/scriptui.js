@@ -13,6 +13,7 @@ function displayProducts(productsToDisplay) {
             '<p class="no-products">Ingen produkter fundet. Prøv at justere dine filtre.</p>';
         return;
     }
+
     // Vis produkter
     productsToDisplay.forEach((product) => {
         const productCard = document.createElement("div");

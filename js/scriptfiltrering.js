@@ -20,9 +20,10 @@ function filtrerProdukter() {
     const rating = document.querySelector('input[name="rating"]:checked')?.value || null;
 
     // Inden for en gruppe = ELLER, mellem grupper = OG
-    if (categories.length > 0) {
+   if (categories.length > 0) {
+        // Spillet vises, hvis BLOT ÉN af dets category-værdier matcher et valgt felt
         filteredProducts = filteredProducts.filter(product =>
-            categories.includes(product.category)
+            product.category.some(c => categories.includes(c))
         );
     }
 
