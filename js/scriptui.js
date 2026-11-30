@@ -25,9 +25,6 @@ function displayProducts(productsToDisplay) {
             <div class="product-info">
                 <h3 class="product-title">${product.title}</h3>
 
-
-
-
    <div class="game-tags">
      <span class="tag">
         <img src="spilkort_ui/kategori_ikon.svg" alt="">
@@ -49,8 +46,9 @@ function displayProducts(productsToDisplay) {
 
     
 
+    
 
-
+                <p class="product-ledighed">${product.ledighed}</p>
                 <p class="product-description">${product.description}</p>
                 <p class="product-placering">${product.placering}</p>
                 <div class="product-meta">
@@ -64,6 +62,7 @@ function displayProducts(productsToDisplay) {
         productsContainer.appendChild(productCard);
     });
 }
+// det ovenover handler om de kort der er fremme samme og ikke når man har trykket på et
 
 
 
@@ -74,6 +73,8 @@ const dialog = document.getElementById("product-dialog");
 // Åbner dialogen og udfylder felterne med det valgte produkt
 function showProductDialog(productId) {
     const product = products.find((p) => p.id === productId);
+    document.getElementById("dialog-ledighed").textContent =
+        product.ledighed;
     document.getElementById("dialog-image").src = product.image;
     document.getElementById("dialog-title").textContent = product.title;
     document.getElementById("dialog-description").textContent =
@@ -90,6 +91,7 @@ function showProductDialog(productId) {
     dialog.showModal(); // åbner som modal med baggrundsdæmpning
     document.getElementById("dialog-regler").textContent = product.regler;
     document.getElementById("dialog-qrkode").src = product.qrkode;
+    
 }
 
 

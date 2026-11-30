@@ -13,7 +13,8 @@ const products = [
         image: "Spilbilleder/Partners.png",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: A6",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 2,
@@ -27,7 +28,8 @@ const products = [
         image: "billeder_spiloversigt/spil_bezzerwizzer.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: A9",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     }, 
     {
         id: 3,
@@ -41,7 +43,8 @@ const products = [
         image: "billeder_spiloversigt/spil_matador.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: D1",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 4,
@@ -55,7 +58,8 @@ const products = [
         image: "billeder_spiloversigt/spil_sequence.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: A9",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 5,
@@ -69,7 +73,8 @@ const products = [
         image: "billeder_spiloversigt/spil_alias.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: D8",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 6,
@@ -83,7 +88,8 @@ const products = [
         image: "billeder_spiloversigt/spil_uno.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: Småspilshylden",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 7,
@@ -97,7 +103,8 @@ const products = [
         image: "billeder_spiloversigt/spil_flip_7.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: Småspilshylden",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     }, {
         id: 8,
         title: "The mind",
@@ -110,7 +117,8 @@ const products = [
         image: "billeder_spiloversigt/spil_the_mind.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: Småspilshylden",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     }, 
     {
         id: 9,
@@ -124,7 +132,8 @@ const products = [
         image: "billeder_spiloversigt/spil_det_daarlige_selskab.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: C8",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 10,
@@ -138,7 +147,8 @@ const products = [
         image: "billeder_spiloversigt/spil_hitster.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: D5",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 11,
@@ -152,7 +162,8 @@ const products = [
         image: "Spilbilleder/Hint.png",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: C5",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     }, 
     {
         id: 12,
@@ -166,7 +177,8 @@ const products = [
         image: "billeder_spiloversigt/spil_codenames.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: D7",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 13,
@@ -180,7 +192,8 @@ const products = [
         image: "billeder_spiloversigt/spil_tegn_og_gaet.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: E1",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 14,
@@ -194,7 +207,8 @@ const products = [
         image: "billeder_spiloversigt/spil_catan.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: A3",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 15,
@@ -208,7 +222,8 @@ const products = [
         image: "billeder_spiloversigt/spil_skak.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: D3",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     },
     {
         id: 16,
@@ -222,7 +237,8 @@ const products = [
         image: "billeder_spiloversigt/spil_skak.svg",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: E3",
-        regler:"Scan denne QR-kode for at se spillets regler."
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret"
     }
 
 

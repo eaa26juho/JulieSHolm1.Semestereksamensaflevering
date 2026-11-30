@@ -21,6 +21,8 @@
     --sort:#000000;
     --hvid: #FFFFFF;
     --morkebrun:#49382E;
+    --reserveret:#FA5353;
+    --ledigt:#84E391;
 }
 
 /*
@@ -478,6 +480,49 @@ header h1 {
     font-size: 1rem;
     /* tekststørrelsen inde i de 3 kolonner */
 }
+
+
+
+
+
+
+
+/* Dette handler om ledighed (reserveret eller optaget) */
+
+#dialog-ledighed{
+    font-size:10px;
+    z-index:auto;
+    margin-bottom:100px;
+}
+
+.product-ledighed{
+    font-size:20px;
+    background: var(--reserveret);
+    border: 1px solid rgb(198, 6, 6);
+    color: var(--morkebrun;)
+    max-width: 200px;
+    text-align: center;
+    align-items: center;
+    z-index:0;
+    position:absolute;
+    margin-top:-325px;
+    margin-left:250px;
+    border-radius:15px;
+    padding-left:10px;
+    padding-right:10px;
+    padding-top:5px;
+    padding-bottom: 5px;
+    font-family: Hiragino Maru Gothic Pro;
+
+}
+
+/*-------------------------------------------------------------------*/
+
+
+
+
+
+
 
 .product-description {
     color: var(--dark-gray);
