@@ -25,26 +25,8 @@ function displayProducts(productsToDisplay) {
             <div class="product-info">
                 <h3 class="product-title">${product.title}</h3>
 
-   <div class="game-tags">
-     <span class="tag">
-        <img src="spilkort_ui/kategori_ikon.svg" alt="">
-        ${product.category}
-     </span>
 
-     <span class="tag">
-        <img src="spilkort_ui/tid_ikon.svg" alt="">
-        ${product.minutter} min
-     </span>
-
-     <span class="tag">
-        <img src="spilkort_ui/antal_spillere_ikon.svg" alt="">
-        ${product.spillere}
-     </span>
-    </div>
-
-
-
-    
+                <div class="product-rating">${ratingStars}</div>
 
     
 
@@ -55,9 +37,34 @@ function displayProducts(productsToDisplay) {
                     <span class="product-minutter">${product.minutter} minutter</span>
                     <span class="product-category">${product.category}</span>
                 </div>
-                <div class="product-rating">${ratingStars}</div>
-                <button class="product-button" onclick="showProductDialog(${product.id})">Vis mere</button>
+    
+
+
+            <div class="game-tags">
+                <span class="tag">
+                    ${product.category}
+                </span>
+
+                <span class="tag">
+                    ${product.minutter} min
+                </span>
+
+                <span class="tag">
+                    ${product.spillere}
+                </span>
             </div>
+
+            <button class="product-button" onclick="showProductDialog(${product.id})">Læs mere</button>
+
+
+
+
+
+    </div>
+
+
+
+            
         `;
         productsContainer.appendChild(productCard);
     });

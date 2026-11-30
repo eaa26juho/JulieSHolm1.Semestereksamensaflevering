@@ -448,15 +448,15 @@ header h1 {
 
 /* Titlen på spillet */
 .product-title {
-    font-size: 3rem;
-    letter-spacing: 4px;
-    /* afstand mellem bogstaver */
+    font-size: 25px;
     font-weight: 200;
     /* tykkelsen på font */
     margin-bottom: 10px;
-    color: var(--pang);
     color: var(--sort);
     /* farven på spilnavnet */
+    font-family:Hiragino Kaku Gothic Std;
+    align-items: center;
+    text-align: center;
 }
 
 /* Informationer i 3 kolonner om kategori, tid, antal personer  */
@@ -499,22 +499,26 @@ header h1 {
     font-size:20px;
     background: var(--reserveret);
     border: 1px solid rgb(198, 6, 6);
-    color: var(--morkebrun;)
+    color: var(--morkebrun);
     max-width: 200px;
     text-align: center;
     align-items: center;
     z-index:0;
     position:absolute;
-    margin-top:-325px;
-    margin-left:250px;
-    border-radius:15px;
-    padding-left:10px;
-    padding-right:10px;
-    padding-top:5px;
+    margin-top: -280px;
+    margin-left: 250px;
+    border-radius: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
     padding-bottom: 5px;
     font-family: Hiragino Maru Gothic Pro;
-
 }
+
+
+
+
+
 
 /*-------------------------------------------------------------------*/
 
@@ -529,8 +533,7 @@ header h1 {
     font-size: 12px;
     margin-bottom: 15px;
     line-height: 1.5;
-    letter-spacing: 2px;
-    font-family: 'josefin-sans', sans-serif;
+    font-family: Hiragino Maru Gothic Pro;
 }
 
 /* PRODUKTKORT, TIDSANGIVELSE, */
@@ -562,6 +565,8 @@ header h1 {
 .product-rating {
     color: #f39c12;
     font-size: 1rem;
+    text-align: center;
+    align-items: center;
 }
 
 .product-button {

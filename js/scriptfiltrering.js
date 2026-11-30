@@ -5,6 +5,7 @@ function filtrerProdukter() {
     const searchText = document.getElementById("search-input").value.toLowerCase().trim();
     if (searchText) {
         filteredProducts = filteredProducts.filter(product =>
+            product.ledighed.toLowerCase().includes(searchText) ||
             product.title.toLowerCase().includes(searchText) ||
             product.description.toLowerCase().includes(searchText) ||
             product.placering.toLowerCase().includes(searchText) ||
