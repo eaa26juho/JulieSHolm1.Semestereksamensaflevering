@@ -11,7 +11,8 @@ const products = [
         player: ["fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
         spillere: "4 per.", /*Dette er IKKE det rigtige antal af spillere, men bruges til der visuelle*/
         image: "Spilbilleder/Partners.png",
-        placering:"A6"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: A6"
     },
     {
         id: 2,
@@ -21,9 +22,10 @@ const products = [
         category: ["konkurrencespil","quizspil","brætspil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere:"2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere:"2-6+ per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_bezzerwizzer.svg",
-        placering:"A9"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: A9"
     }, 
     {
         id: 3,
@@ -33,9 +35,10 @@ const products = [
         category: ["konkurrencespil","quizspil","strategispil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "2-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_matador.svg",
-        placering:"D1"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: D1"
     },
     {
         id: 4,
@@ -45,9 +48,10 @@ const products = [
         category: ["konkurrencespil","brætspil","strategispil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "2-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_sequence.svg",
-        placering:"A9"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: A9"
     },
     {
         id: 5,
@@ -57,9 +61,10 @@ const products = [
         category: ["konkurrencespil","bærspil","quizspil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "4-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_alias.svg",
-        placering:"D8"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: D8"
     },
     {
         id: 6,
@@ -69,9 +74,10 @@ const products = [
         category: ["konkurrencespil","kortspil"],
         rating: 4,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "2-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_uno.svg",
-        placering:"Småspilshylden"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: Småspilshylden"
     },
     {
         id: 7,
@@ -81,9 +87,10 @@ const products = [
         category: ["konkurrencespil","kortspil","chancespil"],
         rating: 5,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "3-18 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_flip_7.svg",
-        placering:"Småspilshylden"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: Småspilshylden"
     }, {
         id: 8,
         title: "The mind",
@@ -92,9 +99,10 @@ const products = [
         category: ["samarbejdespil","kortspil"],
         rating: 5,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "2-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "2-4 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_the_mind.svg",
-        placering:"Småspilshylden"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: Småspilshylden"
     }, 
     {
         id: 9,
@@ -104,9 +112,10 @@ const products = [
         category: ["konkurrencespil","quizspil","drukspil"],
         rating: 5,
         player: ["tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "3-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "3-16 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_det_daarlige_selskab.svg",
-        placering:"C8"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: C8"
     },
     {
         id: 10,
@@ -116,9 +125,10 @@ const products = [
         category: ["konkurrencespil","quizspil","brætspil"],
         rating: 5,
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "2-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_hitster.svg",
-        placering:"D5"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: D5"
     },
     {
         id: 11,
@@ -128,9 +138,10 @@ const products = [
         category: ["samarbejdespil","brætspil","quizspil"],
         rating: 5,
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "4-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "4-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "Spilbilleder/Hint.png",
-        placering:"C5"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: C5"
     }, 
     {
         id: 12,
@@ -140,9 +151,10 @@ const products = [
         category: ["brætspil","samarbejdespil","strategispil","chancespil"],
         rating: 5,
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "4-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_codenames.svg",
-        placering:"D7"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: D7"
     },
     {
         id: 13,
@@ -152,9 +164,10 @@ const products = [
         category: ["konkurrencespil","brætspil","samarbejdespil","quizspil"],
         rating: 5,
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "4-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "4-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_tegn_og_gaet.svg",
-        placering:"E1"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: E1"
     },
     {
         id: 14,
@@ -166,7 +179,8 @@ const products = [
         player: ["tre", "fire"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "3-4 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_catan.svg",
-        placering:"A3"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: A3"
     },
     {
         id: 15,
@@ -178,7 +192,8 @@ const products = [
         player: ["to"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_skak.svg",
-        placering:"D3"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: D3"
     },
     {
         id: 16,
@@ -188,9 +203,10 @@ const products = [
         category: ["konkurrencespil","brætspil"],
         rating: 5,
         player: ["to"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "2 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "4-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_skak.svg",
-        placering:"E3"
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: E3"
     }
 
 

@@ -630,6 +630,20 @@ dialog::backdrop {
 
 }
 
+.qrkode-image{
+    margin-left:350px;
+}
+
+
+
+
+
+
+
+
+
+
+
 /* Responsive design */
 @media (max-width: 768px) {
     .filter-panel {

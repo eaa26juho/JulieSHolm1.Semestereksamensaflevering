@@ -8,7 +8,7 @@ function filtrerProdukter() {
             product.title.toLowerCase().includes(searchText) ||
             product.description.toLowerCase().includes(searchText) ||
             product.placering.toLowerCase().includes(searchText) ||
-            product.category.toLowerCase().includes(searchText)
+            product.category.some(c => c.toLowerCase().includes(searchText))
         );
     }
 

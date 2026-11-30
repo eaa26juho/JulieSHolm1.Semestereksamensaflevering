@@ -25,7 +25,9 @@ function displayProducts(productsToDisplay) {
             <div class="product-info">
                 <h3 class="product-title">${product.title}</h3>
 
-                
+
+
+
    <div class="game-tags">
      <span class="tag">
         <img src="spilkort_ui/kategori_ikon.svg" alt="">
@@ -45,7 +47,12 @@ function displayProducts(productsToDisplay) {
 
 
 
+    
+
+
+
                 <p class="product-description">${product.description}</p>
+                <p class="product-placering">${product.placering}</p>
                 <div class="product-meta">
                     <span class="product-minutter">${product.minutter} minutter</span>
                     <span class="product-category">${product.category}</span>
@@ -57,15 +64,21 @@ function displayProducts(productsToDisplay) {
         productsContainer.appendChild(productCard);
     });
 }
+
+
+
+
+
+
 const dialog = document.getElementById("product-dialog");
 // Åbner dialogen og udfylder felterne med det valgte produkt
 function showProductDialog(productId) {
     const product = products.find((p) => p.id === productId);
     document.getElementById("dialog-image").src = product.image;
-    document.getElementById("dialog-image").alt = product.title;
     document.getElementById("dialog-title").textContent = product.title;
     document.getElementById("dialog-description").textContent =
         product.description;
+
     document.getElementById("dialog-placering").textContent =
         product.placering;
     document.getElementById("dialog-minutter").textContent =
@@ -75,7 +88,14 @@ function showProductDialog(productId) {
         "★".repeat(product.rating) + "☆".repeat(5 - product.rating);
     document.getElementById("dialog-rating").textContent = ratingStars;
     dialog.showModal(); // åbner som modal med baggrundsdæmpning
+    document.getElementById("dialog-qrkode").src = product.qrkode;
 }
+
+
+
+
+
+
 // Event listeners til håndtering af brugergrænseflade
 filterToggle.addEventListener("click", toggleFilterPanel);
 closeFilter.addEventListener("click", closeFilterPanel);
