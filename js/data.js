@@ -15,24 +15,6 @@ const products = [
         placering:"Placering: A6",
         regler:"Scan denne QR-kode for at se spillets regler."
     },
-    
-    
-    
-    
-    {
-        id: 1,
-        title: "Partners",
-        description: "Partners er et sjovt, spændende og strategisk brætspil, som leder op til samarbejde for sammen at sikre sig sejreren. Med 4 kort i hver runde, gælder det om at bevæge sig rundt på pladen og få sine brikker ind i hus. Med byt af kort med sin partner, gælder det først om at få sine egne brikker i hus, og efterfølgende sin makkers, for sammen at sikre sig sejreren. Spillet indeholder strqategi og leder derfor op til, at man med taktiske valg, skal forsøge selv at komme først i mål og blokerer for modstandernes vej til sejreren. ",
-        minutter: 30, /*Dette er de rigtige antal minutter*/
-        category: ["brætspil","konkurrencespil","samarbejdespil","strategispil"],
-        rating: 4,
-        player: ["fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
-        spillere: "4 per.", /*Dette er IKKE det rigtige antal af spillere, men bruges til der visuelle*/
-        image: "Spilbilleder/Partners.png",
-        qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: A6",
-        regler:"Scan denne QR-kode for at se spillets regler."
-    },
     {
         id: 2,
         title: "Bezzerwizzer",
