@@ -400,7 +400,7 @@ header h1 {
 /* Produkter container */
 .products-container {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(1000px, 1fr));
     gap: 25px;
     margin-top: 20px;
 }
@@ -571,8 +571,7 @@ dialog {
     /* afrundede kanter */
     box-shadow: 0 10px 30px var(--shadow);
     padding: 0;
-    max-width: 450px;
-    width: 90%;
+    width: 800px;
 }
 
 dialog::backdrop {
@@ -634,6 +633,12 @@ dialog::backdrop {
     margin-left:350px;
 }
 
+
+#dialog-regler{
+    font-size: 12px;
+    margin-top:-50px;
+    z-index:1;
+}
 
 
 

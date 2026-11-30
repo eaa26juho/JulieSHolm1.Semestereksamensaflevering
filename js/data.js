@@ -12,7 +12,26 @@ const products = [
         spillere: "4 per.", /*Dette er IKKE det rigtige antal af spillere, men bruges til der visuelle*/
         image: "Spilbilleder/Partners.png",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: A6"
+        placering:"Placering: A6",
+        regler:"Scan denne QR-kode for at se spillets regler."
+    },
+    
+    
+    
+    
+    {
+        id: 1,
+        title: "Partners",
+        description: "Partners er et sjovt, spændende og strategisk brætspil, som leder op til samarbejde for sammen at sikre sig sejreren. Med 4 kort i hver runde, gælder det om at bevæge sig rundt på pladen og få sine brikker ind i hus. Med byt af kort med sin partner, gælder det først om at få sine egne brikker i hus, og efterfølgende sin makkers, for sammen at sikre sig sejreren. Spillet indeholder strqategi og leder derfor op til, at man med taktiske valg, skal forsøge selv at komme først i mål og blokerer for modstandernes vej til sejreren. ",
+        minutter: 30, /*Dette er de rigtige antal minutter*/
+        category: ["brætspil","konkurrencespil","samarbejdespil","strategispil"],
+        rating: 4,
+        player: ["fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
+        spillere: "4 per.", /*Dette er IKKE det rigtige antal af spillere, men bruges til der visuelle*/
+        image: "Spilbilleder/Partners.png",
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: A6",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 2,
@@ -25,7 +44,8 @@ const products = [
         spillere:"2-6+ per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_bezzerwizzer.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: A9"
+        placering:"Placering: A9",
+        regler:"Scan denne QR-kode for at se spillets regler."
     }, 
     {
         id: 3,
@@ -38,7 +58,8 @@ const products = [
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_matador.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: D1"
+        placering:"Placering: D1",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 4,
@@ -51,7 +72,8 @@ const products = [
         spillere: "2-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_sequence.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: A9"
+        placering:"Placering: A9",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 5,
@@ -64,7 +86,8 @@ const products = [
         spillere: "4-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_alias.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: D8"
+        placering:"Placering: D8",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 6,
@@ -77,7 +100,8 @@ const products = [
         spillere: "2-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_uno.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: Småspilshylden"
+        placering:"Placering: Småspilshylden",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 7,
@@ -90,7 +114,8 @@ const products = [
         spillere: "3-18 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_flip_7.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: Småspilshylden"
+        placering:"Placering: Småspilshylden",
+        regler:"Scan denne QR-kode for at se spillets regler."
     }, {
         id: 8,
         title: "The mind",
@@ -102,7 +127,8 @@ const products = [
         spillere: "2-4 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_the_mind.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: Småspilshylden"
+        placering:"Placering: Småspilshylden",
+        regler:"Scan denne QR-kode for at se spillets regler."
     }, 
     {
         id: 9,
@@ -115,7 +141,8 @@ const products = [
         spillere: "3-16 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_det_daarlige_selskab.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: C8"
+        placering:"Placering: C8",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 10,
@@ -128,7 +155,8 @@ const products = [
         spillere: "2-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_hitster.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: D5"
+        placering:"Placering: D5",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 11,
@@ -141,7 +169,8 @@ const products = [
         spillere: "4-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "Spilbilleder/Hint.png",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: C5"
+        placering:"Placering: C5",
+        regler:"Scan denne QR-kode for at se spillets regler."
     }, 
     {
         id: 12,
@@ -154,7 +183,8 @@ const products = [
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_codenames.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: D7"
+        placering:"Placering: D7",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 13,
@@ -167,7 +197,8 @@ const products = [
         spillere: "4-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_tegn_og_gaet.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: E1"
+        placering:"Placering: E1",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 14,
@@ -180,7 +211,8 @@ const products = [
         spillere: "3-4 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_catan.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: A3"
+        placering:"Placering: A3",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 15,
@@ -193,7 +225,8 @@ const products = [
         spillere: "2 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_skak.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: D3"
+        placering:"Placering: D3",
+        regler:"Scan denne QR-kode for at se spillets regler."
     },
     {
         id: 16,
@@ -206,7 +239,8 @@ const products = [
         spillere: "4-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_skak.svg",
         qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: E3"
+        placering:"Placering: E3",
+        regler:"Scan denne QR-kode for at se spillets regler."
     }
 
 

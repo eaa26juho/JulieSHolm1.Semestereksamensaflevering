@@ -88,6 +88,7 @@ function showProductDialog(productId) {
         "★".repeat(product.rating) + "☆".repeat(5 - product.rating);
     document.getElementById("dialog-rating").textContent = ratingStars;
     dialog.showModal(); // åbner som modal med baggrundsdæmpning
+    document.getElementById("dialog-regler").textContent = product.regler;
     document.getElementById("dialog-qrkode").src = product.qrkode;
 }
 
