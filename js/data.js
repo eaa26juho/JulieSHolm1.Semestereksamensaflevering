@@ -1,6 +1,25 @@
 // Nedenstående objektliste udgør løsningens "Grundmængde"
 // Variablen "products" er global - dvs. tilgængelig for hele løsningen.
 const products = [
+    
+    {
+        id: 11,
+        title: "Hint",
+        description: "Hint er et sjovt tegne- og gættespil, hvor man skal tegne, mime eller give ledetråde, så ens hold kan gætte de rigtige ord.",
+        minutter: 45,
+        uminutter: "45-60 min.",
+        category: ["Samarbejdespil","Brætspil","Quizspil"],
+        rating: 6.5,
+        urating: "6.5",
+        player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        spillere: "4-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
+        image: "Spilbilleder/Hint.png",
+        qrkode: "andrebilleder/qrkode.png",
+        placering:"Placering: C5",
+        regler:"Scan denne QR-kode for at se spillets regler.",
+        ledighed: "Reserveret",
+        bgg:"https://boardgamegeek.com/boardgame/165628/hint"
+    }, 
     {
         id: 1,
         title: "Partners",
@@ -170,23 +189,6 @@ const products = [
         ledighed: "Reserveret",
         bgg:"https://boardgamegeek.com/boardgame/318243/hitster"
     },
-    {
-        id: 11,
-        title: "Hint",
-        description: "Hint er et sjovt tegne- og gættespil, hvor man skal tegne, mime eller give ledetråde, så ens hold kan gætte de rigtige ord.",
-        minutter: 45,
-        uminutter: "45 min.",
-        category: ["Samarbejdespil","Brætspil","Quizspil"],
-        rating: 5,
-        player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        spillere: "4-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "Spilbilleder/Hint.png",
-        qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: C5",
-        regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
-        bgg:"https://boardgamegeek.com/boardgame/165628/hint"
-    }, 
     {
         id: 12,
         title: "Codenames",

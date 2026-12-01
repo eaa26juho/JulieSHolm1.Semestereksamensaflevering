@@ -29,15 +29,21 @@ function displayProducts(productsToDisplay) {
             <img src="${product.image}" alt="${product.title}" class="product-image">
             <div class="product-info">
                 <h3 class="product-title">${product.title}</h3>
+                <div class="stjernediv">
+                    <article>
+                        <img src="andrebilleder/Star.svg" alt="stjerne">
+                    </article>
 
+                    <article>
+                        <p class="product-urating">${product.urating}</p>
+                    </article>
+                </div>
 
-                <div class="product-rating">${ratingStars}</div>
                 <br>
                 <p class="product-ledighed">${product.ledighed}</p>
-                <p class="product-description">${product.description}</p>
                 <br>
                 <p class="product-placering">${product.placering}</p>
-    
+
 
                 <article class="sectiontag">    
                     <article class="game-tag">
@@ -54,6 +60,10 @@ function displayProducts(productsToDisplay) {
                         <p class="product-category tag">${product.category}</p>
                     </article>
                 </article>
+
+                <br>
+
+                <p class="product-description">${product.description}</p>
 
                 <br>
 

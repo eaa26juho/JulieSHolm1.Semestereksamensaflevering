@@ -541,7 +541,31 @@ header h1 {
 
 
 
+.stjernediv img{
+    width: 20px;
+}
 
+
+.stjernediv{
+    display:flex;
+    gap:20px;
+    max-width:auto;
+    text-align: center;
+    align-items: center;
+    position:relative;
+    max-width: 150px;
+    margin-left:110px;
+    padding-left:20px;
+    border: 1 solid var(--morkebrun);
+}
+
+
+
+.product-urating{
+    font-family:Hiragino Maru Gothic Pro;
+    font-size:15px;
+    margin-top:5px;
+}
 
 
 
@@ -696,10 +720,12 @@ header h1 {
 
 .product-description {
     color: var(--dark-gray);
-    font-size: 12px;
+    font-size: 14px;
     margin-bottom: 15px;
     line-height: 1.5;
     font-family: Hiragino Maru Gothic Pro;
+    padding:20px;
+
 }
 
 /* PRODUKTKORT, TIDSANGIVELSE, */
