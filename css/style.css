@@ -537,10 +537,13 @@ header h1 {
 }
 
 .product-image {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
+    width: 300px;
     background-color: var(--hvid);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-left:50px;
+    margin-top:-10px;
 }
 
 .product-info {

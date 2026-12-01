@@ -27,21 +27,17 @@ function filtrerProdukter() {
     const minMinute = parseFloat(document.getElementById('min-minute').value);
     const maxMinute = parseFloat(document.getElementById('max-minute').value);
     
-    
+    if (rating.length > 0) {
+        filteredProducts = filteredProducts.filter(product =>
+            rating.includes(product.rating)
+        );
+    }
 
 
 
     if (difficulties.length > 0) {
         filteredProducts = filteredProducts.filter(product =>
             difficulties.includes(product.difficulty)
-        );
-    }
-
-
-    if (rating.length > 0) {
-        // Spillet vises, hvis BLOT ÉN af dets minute-værdier matcher et valgt felt
-        filteredProducts = filteredProducts.filter(product =>
-            product.rating.some(p => rating.includes(p))
         );
     }
 
