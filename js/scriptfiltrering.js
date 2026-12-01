@@ -80,3 +80,9 @@ document.getElementById('apply-filters').addEventListener('click', function () {
     filtrerProdukter();
     closeFilterPanel();
 });
+
+function nulstilknap() {
+    document.getElementById("filter-content").reset();
+};
+
+

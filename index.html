@@ -43,7 +43,7 @@
                     <button type="button" id="close-filter" class="close-button" aria-label="Luk filtrering">&times;</button>
                 </div>
 
-                <div class="filter-content">
+                <form class="filter-content" id="filter-content">
                     <fieldset class="filter-group">
                         <legend class="filter-label">Kategori</legend>
                         <div class="checkbox-group">
@@ -149,15 +149,19 @@
                         </div>
                     </fieldset>
 
-
+                    <input class="nulstilknap" type="button" onclick="nulstilknap()" value="Nulstil">
                     
 
 
-                </div>
+                </form>
 
                 <div class="filter-footer">
                     <button type="button" id="apply-filters" class="apply-button">Vis Produkter</button>
                 </div>
+                
+
+
+
             </aside>
 
             <section id="products-container" class="products-container" aria-label="Spiloversigt">
