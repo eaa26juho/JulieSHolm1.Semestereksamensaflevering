@@ -24,7 +24,7 @@ function displayProducts(productsToDisplay) {
         const productCard = document.createElement("div");
         productCard.className = "product-card";
         const ratingStars =
-            "★".repeat(product.rating) + "☆".repeat(5 - product.rating);
+            "★".repeat(product.rating) + "☆".repeat(10 - product.rating);
         productCard.innerHTML = `
             <img src="${product.image}" alt="${product.title}" class="product-image">
             <div class="product-info">
@@ -32,23 +32,32 @@ function displayProducts(productsToDisplay) {
 
 
                 <div class="product-rating">${ratingStars}</div>
-
-    
-
+                <br>
                 <p class="product-ledighed">${product.ledighed}</p>
                 <p class="product-description">${product.description}</p>
+                <br>
                 <p class="product-placering">${product.placering}</p>
     
 
-
-                <article class="game-tag">
-                    <p class="product-category tag">${product.category}</p>
-                    <p class="product-minutter tag">${product.minutter}</p>
-                    <p class="product-spillere tag">${product.spillere}</p>
+                <article class="sectiontag">    
+                    <article class="game-tag">
+                        <aside>
+                        <p class="product-uminutter tag">${product.uminutter}</p>
+                        </aside>
+                        
+                        <aside>
+                        <p class="product-spillere tag">${product.spillere}</p>
+                        </aside>
+                    </article>
+                    
+                    <article>
+                        <p class="product-category tag">${product.category}</p>
+                    </article>
                 </article>
 
+                <br>
 
-    
+                <button class="product-bgg" onclick="window.open('${product.bgg}', '_blank')">BGG</button>
 
                 <button class="product-button" onclick="showProductDialog(${product.id})">Læs mere</button>
 
@@ -75,15 +84,15 @@ function showProductDialog(productId) {
         product.placering;
 
     const ratingStars =
-        "★".repeat(product.rating) + "☆".repeat(5 - product.rating);
+        "★".repeat(product.rating) + "☆".repeat(10 - product.rating);
     document.getElementById("dialog-rating").textContent = ratingStars;
     dialog.showModal(); // åbner som modal med baggrundsdæmpning
     document.getElementById("dialog-regler").textContent = product.regler;
     document.getElementById("dialog-qrkode").src = product.qrkode;
 
-    
+
     document.getElementById("dialog-category").textContent = product.category;
-    document.getElementById("dialog-minutter").textContent = product.minutter;
+    document.getElementById("dialog-uminutter").textContent = product.uminutter;
     document.getElementById("dialog-spillere").textContent = product.spillere;
 
 }

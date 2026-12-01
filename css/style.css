@@ -54,12 +54,17 @@ header h1 {
     font-family: Hiragino Kaku Gothic Std;
     color: var(--morkebrun);
     font-size: 80px;
-    font-weight: normal;
-    margin-top: 70px;
+    margin-top: 0px;
     margin-bottom: 20px;
     text-align: center;
     letter-spacing: -7%;
+    
 }
+
+
+
+
+/* Dette handler om placering og der, som linker til google maps */
 
 .placering{
     color: var(--morkebrun);
@@ -67,18 +72,24 @@ header h1 {
     margin-top: -100px;
     text-align: center;
     font-family: Hiragino Maru Gothic Pro;
-    font-weight:initial;
-    font-size: 13px;
+    font-size: 15px;
     display: flex;
     align-items: center;
     margin-left:450px;
+    border: none;
+    background-color: var(--background-color);
 }
 
 .placering img {
-    width: 17px;
+    width: 20px;
     height: auto;
     margin-right: 10px;
 }
+
+
+
+
+
 
 
 /* Brugermenu */
@@ -109,11 +120,9 @@ header h1 {
     margin-left: -1300px;
 }
 
-.dice-divider {
-    display: block;
-    width: 100%;
-    height: auto;
-}
+
+
+/* Footer */
 
 .footer-divider {
     display: block;
@@ -122,6 +131,13 @@ header h1 {
     padding-top: 40px;
 
 }
+
+/* -------------------------- */
+
+
+
+
+
 
 /* Søgeområde */
 .search-container {
@@ -154,18 +170,8 @@ header h1 {
     box-shadow: var(--shadow);
 }
 
-.recommended-button {
-    padding: 15px 20px;
-    font-size: 1rem;
-    border: 1px solid var(--læs_mere_knap);
-    border-radius: 20px;
-    background-color: var(--søgefelt);
-    transition: var(--transition);
-    width: 100%;
-    max-width: 200px;
-    margin: 0 auto;
-    margin-top: 40px;
-}
+
+
 
 
 
@@ -188,7 +194,7 @@ header h1 {
     cursor: pointer;
     color: var(--undertitel_blå);
     margin-left: 900px;
-    margin-bottom: -60px;
+    margin-bottom: -50px;
     border: 1px solid var(--filtreringoverlay);
 
     /* Egen pil, så placeringen kan styres */
@@ -527,7 +533,10 @@ header h1 {
 }
 
 
-
+.product-placering{
+    font-family:Hiragino Maru Gothic Pro;
+    font-size:15px;
+}
 
 
 
@@ -549,20 +558,29 @@ header h1 {
     text-align: center;
 }
 
+
+
+
+
+
+
+
+
 /* Informationer i 3 kolonner om kategori, tid, antal personer  */
-.game-tags {
+
+
+
+.game-tag {
     display: flex;
-    justify-content: center;
-    gap: 8px;
-    flex-wrap: wrap;
-    margin: 2px 0 15px;
-    /* afstanden ml. spilnavn og 3 kolonner */
+    gap: 10px;
+    position: relative;
+    margin-left:190px;
+
 }
 
 .tag {
     border-radius: 8px;
     background-color: var(--filtreringoverlay);
-    position:relative;
     /* afrundede kanter til de 3 kolonner */
     padding: 13px 15px;
     /* padding afstanden for teksten inde i de 3 kolonner */
@@ -623,11 +641,52 @@ header h1 {
 }
 
 
-
-
-
-
 /*-------------------------------------------------------------------*/
+
+
+
+
+/* Dette handler om de visuelle minutter brugt til UI-cards */
+
+.product-uminutter{
+    font-size: 13px;
+    padding:auto;
+    margin:auto;
+    color: var(--dark-gray);
+    background-color: var(--light-gray);
+    border-radius: 20px;
+    background-color: var(--attributter);
+    margin: 0 auto;
+    max-width: 100px;
+    align-items: center;
+    text-align: center; 
+}
+
+
+
+
+
+
+/* Dette handler om de visuelle antal spillere brugt til UI-cards */
+
+.product-spillere{
+    font-size: 13px;
+    padding:auto;
+    margin:auto;
+    color: var(--dark-gray);
+    background-color: var(--light-gray);
+    border-radius: 20px;
+    background-color: var(--attributter);
+    margin: 0 auto;
+    max-width: 100px;
+    align-items: center;
+    text-align: center; 
+}
+
+
+
+
+
 
 
 
@@ -691,7 +750,7 @@ header h1 {
 
 
 
-
+/* Knapperne (læs mere og BGG) i bunden af et card inden man hat trykket */
 
 
 /* Læs mere knappen */
@@ -709,10 +768,10 @@ header h1 {
     transition: var(--transition);
     font-weight: 600;
     margin: 0 auto;
+    margin-left:190px;
     border-radius: 20px;
+    font-size:20px;
 }
-
-
 
 /* Spilkort "læs-mere" knap */
 .product-button:hover {
@@ -720,9 +779,40 @@ header h1 {
     /* baggrundsfarve for "vis mere" */
     align-items: center;
     text-align: center;
-    margin-right:100px;
+    margin-left:190px;
     border-radius: 20px;
 }
+
+.product-bgg{
+    border:none;
+    background-color: var(--filtreringoverlay);
+    padding:20px;
+    padding-top:10px;
+    padding-bottom: 10px;
+    border-radius:20px;
+    position: absolute;
+    font-family:Hiragino Maru Gothic Pro;
+    margin-top:2px;
+    color: var(--morkebrun);
+}
+
+.product-bgg:hover{
+    border:none;
+    background-color: var(--logofarve);
+    padding:20px;
+    padding-top:10px;
+    padding-bottom: 10px;
+    border-radius:20px;
+    position: absolute;
+    margin-top:2px;
+    color: var(--morkebrun);
+}
+
+
+/* --------------------------------------------- */
+
+
+
 
 
 
