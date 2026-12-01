@@ -14,7 +14,12 @@ function displayProducts(productsToDisplay) {
         return;
     }
 
-    // Vis produkter
+
+
+
+
+
+    // Dette handler om produkterne, som vises samlet - har ikke samme udseende som når man har trykket på et spil
     productsToDisplay.forEach((product) => {
         const productCard = document.createElement("div");
         productCard.className = "product-card";
@@ -33,46 +38,25 @@ function displayProducts(productsToDisplay) {
                 <p class="product-ledighed">${product.ledighed}</p>
                 <p class="product-description">${product.description}</p>
                 <p class="product-placering">${product.placering}</p>
-                <div class="product-meta">
-                    <span class="product-minutter">${product.minutter} minutter</span>
-                    <span class="product-category">${product.category}</span>
-                </div>
     
 
 
-            <div class="game-tags">
-                <span class="tag">
-                    ${product.category}
-                </span>
-
-                <span class="tag">
-                    ${product.minutter} min
-                </span>
-
-                <span class="tag">
-                    ${product.spillere}
-                </span>
-            </div>
-
-            <button class="product-button" onclick="showProductDialog(${product.id})">Læs mere</button>
+                <article class="game-tag">
+                    <p class="product-category tag">${product.category}</p>
+                    <p class="product-minutter tag">${product.minutter}</p>
+                    <p class="product-spillere tag">${product.spillere}</p>
+                </article>
 
 
+    
 
+                <button class="product-button" onclick="showProductDialog(${product.id})">Læs mere</button>
 
-
-    </div>
-
-
-
-            
+            </div>  
         `;
         productsContainer.appendChild(productCard);
     });
 }
-// det ovenover handler om de kort der er fremme samme og ikke når man har trykket på et
-
-
-
 
 
 
@@ -89,18 +73,20 @@ function showProductDialog(productId) {
 
     document.getElementById("dialog-placering").textContent =
         product.placering;
-    document.getElementById("dialog-minutter").textContent =
-        product.minutter + " minutter";
-    document.getElementById("dialog-category").textContent = product.category;
+
     const ratingStars =
         "★".repeat(product.rating) + "☆".repeat(5 - product.rating);
     document.getElementById("dialog-rating").textContent = ratingStars;
     dialog.showModal(); // åbner som modal med baggrundsdæmpning
     document.getElementById("dialog-regler").textContent = product.regler;
     document.getElementById("dialog-qrkode").src = product.qrkode;
-    
-}
 
+    
+    document.getElementById("dialog-category").textContent = product.category;
+    document.getElementById("dialog-minutter").textContent = product.minutter;
+    document.getElementById("dialog-spillere").textContent = product.spillere;
+
+}
 
 
 

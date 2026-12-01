@@ -23,6 +23,8 @@
     --morkebrun:#49382E;
     --reserveret:#FA5353;
     --ledigt:#84E391;
+    --attributter:#FEFAF5;
+    --spilkort:#DCD1CB;
 }
 
 /*
@@ -441,6 +443,11 @@ header h1 {
     visibility: visible;
 }
 
+
+
+
+
+
 /* Produkter container */
 .products-container {
     display: grid;
@@ -452,9 +459,16 @@ header h1 {
 }
 
 
+
+
+
+
+
+
+
 /* Produkt kort */
 .product-card {
-    background-color: var(--hvid);
+    background-color: var(--hvid) ;
     /* spilkort baggrund */
     overflow: hidden;
     box-shadow: var(--shadow);
@@ -465,6 +479,7 @@ header h1 {
 .product-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    border: 3px solid var(--logofarve);
 }
 
 .product-image {
@@ -480,6 +495,12 @@ header h1 {
     /* titel og antal minutter */
     font-size: 20px;
 }
+
+
+
+
+
+
 
 
 
@@ -513,11 +534,13 @@ header h1 {
     background-color: var(--filtreringoverlay);
     position:relative;
     /* afrundede kanter til de 3 kolonner */
-    padding: 2px 8px;
+    padding: 13px 15px;
     /* padding afstanden for teksten inde i de 3 kolonner */
     font-family: Hiragino Maru Gothic Pro;
     font-size: 10px;
     /* tekststørrelsen inde i de 3 kolonner */
+    color: var(--morkebrun);
+    border-radius: 25px;
 }
 
 
@@ -607,13 +630,24 @@ header h1 {
     color: var(--accent-color);
 }
 
+
+
+
+/* Dette var brugt til category, men er slettet, for at se om det gjorde, så den opførede sig som de andre 2 attributter */
 .product-category {
-    font-size: 1.2rem;
+    font-size: 13px;
+    padding:auto;
+    margin:auto;
     color: var(--dark-gray);
     background-color: var(--light-gray);
-    padding: 6px 20px;
     border-radius: 20px;
-}
+    background-color: var(--attributter);
+    margin: 0 auto;
+    max-width: 365px;
+    align-items: center;
+    text-align: center;
+} 
+
 
 .product-rating {
     color: #f39c12;
@@ -622,25 +656,53 @@ header h1 {
     align-items: center;
 }
 
+
+
+
+
+
+
+
+/* Læs mere knappen */
+
 .product-button {
     width: 100%;
+    max-width: 180px;
     padding: 10px;
-    background-color: var(--searchbar);
+    background-color: var(--filtreringoverlay);
     /* baggrundsfarve for "vis mere" */
-    color: var(--sort);
+    color: var(--morkebrun);
     /* farveskritvning for "vis mere" */
     border: none;
-    border-radius: var(--border-radius);
     cursor: pointer;
     transition: var(--transition);
     font-weight: 600;
+    margin: 0 auto;
+    border-radius: 20px;
 }
+
+
 
 /* Spilkort "læs-mere" knap */
 .product-button:hover {
-    background-color: var(--sekundærsearchbar);
+    background-color: var(--logofarve);
     /* baggrundsfarve for "vis mere" */
+    align-items: center;
+    text-align: center;
+    margin-right:100px;
+    border-radius: 20px;
 }
+
+
+
+
+
+/* ------------------------------------------- */
+
+
+
+
+
 
 /* Footer */
 footer {
