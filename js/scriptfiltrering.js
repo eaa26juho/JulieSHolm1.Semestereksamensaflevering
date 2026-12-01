@@ -14,14 +14,20 @@ function filtrerProdukter() {
         );
     }
 
+
+
+
+
     //-------Filtreringspanel------//
     const categories = Array.from(document.querySelectorAll('input[name="category"]:checked')).map(cb => cb.value);
     const difficulties = Array.from(document.querySelectorAll('input[name="difficulty"]:checked')).map(cb => cb.value);
     const players = Array.from(document.querySelectorAll('input[name="player"]:checked')).map(cb => cb.value);
     const minutes = Array.from(document.querySelectorAll('input[name="minute"]:checked')).map(cb => cb.value);
+    const rating = Array.from(document.querySelectorAll('input[name="rating"]:checked')).map(cb => cb.value);
     const minMinute = parseFloat(document.getElementById('min-minute').value);
     const maxMinute = parseFloat(document.getElementById('max-minute').value);
-    const rating = document.querySelector('input[name="rating"]:checked')?.value || null;
+    
+    
 
 
 
@@ -32,12 +38,21 @@ function filtrerProdukter() {
     }
 
 
+    if (rating.length > 0) {
+        // Spillet vises, hvis BLOT ÉN af dets minute-værdier matcher et valgt felt
+        filteredProducts = filteredProducts.filter(product =>
+            product.rating.some(p => rating.includes(p))
+        );
+    }
+
+
     if (minutes.length > 0) {
         // Spillet vises, hvis BLOT ÉN af dets minute-værdier matcher et valgt felt
         filteredProducts = filteredProducts.filter(product =>
             product.minute.some(p => minutes.includes(p))
         );
     }
+
 
 
     // Inden for en gruppe = ELLER, mellem grupper = OG
@@ -63,9 +78,7 @@ function filtrerProdukter() {
     if (!isNaN(maxMinute)) {
         filteredProducts = filteredProducts.filter(product => product.minute <= maxMinute);
     }
-    if (rating !== null) {
-        filteredProducts = filteredProducts.filter(product => product.rating >= rating);
-    }
+
 
     //-------Sortering------//
     const sorterEfter = document.getElementById("predefined-search").value;

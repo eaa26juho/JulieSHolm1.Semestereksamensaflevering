@@ -7,9 +7,9 @@ const products = [
         title: "Hint",
         description: "Spillet Hint, går ud på at fange det hint til et ord, som din holdkamarat forsøger at fortælle gennem nynne, mime, tale eller tegne.",
         minute: ["femogfyre","tres"],
-        uminutter: "45-60 min.",
+        uminutter: "45-60 min.", /*Dette er det visuelle og ikke det, der har en value*/
         category: ["Samarbejdespil","Brætspil","Quizspil"],
-        rating: 6.5,
+        rating: ["1","4"],
         urating: "6.5",
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -28,7 +28,8 @@ const products = [
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
         category: ["Brætspil","Konkurrencespil","Samarbejdespil","Strategispil"],
-        rating: 4,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
         spillere: "4 per.", /*Dette er IKKE det rigtige antal af spillere, men bruges til der visuelle*/
         image: "Spilbilleder/Partners.png",
@@ -46,7 +47,8 @@ const products = [
         minute: ["femogfyrre"],
         uminutter: "45 min.",
         category: ["Konkurrencespil","Quizspil","Brætspil"],
-        rating: 4,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere:"2-6+ per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_bezzerwizzer.svg",
@@ -64,7 +66,8 @@ const products = [
         minute: ["meretres"],
         uminutter: "90 min.",
         category: ["Konkurrencespil","Quizspil","Strategispil"],
-        rating: 4,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_matador.svg",
@@ -82,7 +85,8 @@ const products = [
         minute: ["tredive"],
         uminutter: "30 min.",
         category: ["Konkurrencespil","Brætspil","Strategispil"],
-        rating: 4,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_sequence.svg",
@@ -100,7 +104,8 @@ const products = [
         minute: ["femogfyrre"],
         uminutter: "45 min.",
         category: ["Konkurrencespil","Brætspil","Quizspil"],
-        rating: 4,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_alias.svg",
@@ -118,7 +123,8 @@ const products = [
         minute: ["tredive"],
         uminutter: "30 min.",
         category: ["Konkurrencespil","Kortspil"],
-        rating: 4,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_uno.svg",
@@ -136,7 +142,8 @@ const products = [
         minute: ["tredive"],
         uminutter: "20 min.",
         category: ["Konkurrencespil","Kortspil","Chancespil"],
-        rating: 5,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "3-18 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_flip_7.svg",
@@ -153,7 +160,8 @@ const products = [
         minute: ["tredive"],
         uminutter: "20 min.",
         category: ["Samarbejdespil","Kortspil"],
-        rating: 5,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-4 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_the_mind.svg",
@@ -171,7 +179,8 @@ const products = [
         minute: ["femogfyrre"],
         uminutter: "45 min.",
         category: ["Konkurrencespil","Quizspil","Drukspil"],
-        rating: 5,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "3-16 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_det_daarlige_selskab.svg",
@@ -189,7 +198,8 @@ const products = [
         minute: ["tredive"],
         uminutter: "30 min.",
         category: ["Konkurrencespil","Quizspil","Brætspil"],
-        rating: 5,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-10 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_hitster.svg",
@@ -207,7 +217,8 @@ const products = [
         minute: ["femten"],
         uminutter: "15 min.",
         category: ["Brætspil","Samarbejdespil","Strategispil","Chancespil"],
-        rating: 5,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2-8 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_codenames.svg",
@@ -225,7 +236,8 @@ const products = [
         minute: ["femogfyrre"],
         uminutter: "45 min.",
         category: ["Konkurrencespil","Brætspil","Samarbejdespil","Quizspil"],
-        rating: 5,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-12 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_tegn_og_gaet.svg",
@@ -243,7 +255,8 @@ const products = [
         minute: ["tres"],
         uminutter: "60 min.",
         category: ["Konkurrencespil","Brætspil","Strategispil"],
-        rating: 5,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["tre", "fire"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "3-4 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_catan.svg",
@@ -261,7 +274,8 @@ const products = [
         minute: ["tredive"],
         uminutter: "30 min.",
         category: ["Konkurrencespil","Brætspil","Strategispil"],
-        rating: 5,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "2 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_skak.svg",
@@ -279,7 +293,8 @@ const products = [
         minute: ["tredive"],
         uminutter: "30 min.",
         category: ["Konkurrencespil","Brætspil"],
-        rating: 5,
+        rating: ["1","2","3","4"],
+        urating: "6.5",
         player: ["to"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         image: "billeder_spiloversigt/spil_skak.svg",

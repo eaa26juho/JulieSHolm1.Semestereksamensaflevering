@@ -23,8 +23,7 @@ function displayProducts(productsToDisplay) {
     productsToDisplay.forEach((product) => {
         const productCard = document.createElement("div");
         productCard.className = "product-card";
-        const ratingStars =
-            "★".repeat(product.rating) + "☆".repeat(10 - product.rating);
+        
         productCard.innerHTML = `
             <img src="${product.image}" alt="${product.title}" class="product-image">
             <div class="product-info">
@@ -101,10 +100,7 @@ function showProductDialog(productId) {
     document.getElementById("dialog-urating").textContent = product.urating;
     document.getElementById("dialog-placering").textContent = product.placering;
     document.getElementById("dialog-difficulty").textContent = product.difficulty;
-    
-    const ratingStars =
-        "★".repeat(product.rating) + "☆".repeat(10 - product.rating);
-    document.getElementById("dialog-rating").textContent = ratingStars;
+
     dialog.showModal(); // åbner som modal med baggrundsdæmpning
     document.getElementById("dialog-regler").textContent = product.regler;
     document.getElementById("dialog-qrkode").src = product.qrkode;
