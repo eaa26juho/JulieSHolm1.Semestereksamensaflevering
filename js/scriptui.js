@@ -29,6 +29,8 @@ function displayProducts(productsToDisplay) {
             <img src="${product.image}" alt="${product.title}" class="product-image">
             <div class="product-info">
                 <h3 class="product-title">${product.title}</h3>
+                <p class="product-difficulty">${product.difficulty}</p>
+
                 <div class="stjernediv">
                     <article>
                         <img src="andrebilleder/Star.svg" alt="stjerne">
@@ -42,6 +44,7 @@ function displayProducts(productsToDisplay) {
                 <br>
                 <p class="product-ledighed">${product.ledighed}</p>
                 <br>
+
                 <p class="product-placering">${product.placering}</p>
 
 
@@ -80,6 +83,13 @@ function displayProducts(productsToDisplay) {
 
 
 const dialog = document.getElementById("product-dialog");
+
+
+
+
+
+
+
 // Åbner dialogen og udfylder felterne med det valgte produkt
 function showProductDialog(productId) {
     const product = products.find((p) => p.id === productId);
@@ -87,12 +97,11 @@ function showProductDialog(productId) {
         product.ledighed;
     document.getElementById("dialog-image").src = product.image;
     document.getElementById("dialog-title").textContent = product.title;
-    document.getElementById("dialog-description").textContent =
-        product.description;
-
-    document.getElementById("dialog-placering").textContent =
-        product.placering;
-
+    document.getElementById("dialog-description").textContent = product.description;
+    document.getElementById("dialog-urating").textContent = product.urating;
+    document.getElementById("dialog-placering").textContent = product.placering;
+    document.getElementById("dialog-difficulty").textContent = product.difficulty;
+    
     const ratingStars =
         "★".repeat(product.rating) + "☆".repeat(10 - product.rating);
     document.getElementById("dialog-rating").textContent = ratingStars;

@@ -312,6 +312,24 @@ header h1 {
 
 
 
+/* Dette handler om sværhedgraden på et spil */
+
+
+.difficulty-group{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+
+
+
+
+
+
+
+
 .filter-content {
     padding: 20px;
     flex: 1;
@@ -366,13 +384,13 @@ header h1 {
 }
 
 /* Minutter range */
-.minutter-range {
+.minute-range {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-.minutter-input {
+.minute-input {
     padding: 10px 15px;
     border: 1px solid var(--læs_mere_knap);
     border-radius: 20px;
@@ -381,7 +399,7 @@ header h1 {
     transition: var(--transition);
 }
 
-.minutter-separator {
+.minute-separator {
     color: var(--dark-gray);
     font-weight: bold;
 }
@@ -543,6 +561,7 @@ header h1 {
 
 .stjernediv img{
     width: 20px;
+    margin-top:5px;
 }
 
 
@@ -555,7 +574,7 @@ header h1 {
     position:relative;
     max-width: 150px;
     margin-left:110px;
-    padding-left:20px;
+    padding-left:30px;
     border: 1 solid var(--morkebrun);
 }
 
@@ -563,8 +582,8 @@ header h1 {
 
 .product-urating{
     font-family:Hiragino Maru Gothic Pro;
-    font-size:15px;
-    margin-top:5px;
+    font-size:16px;
+    margin-top:0px;
 }
 
 

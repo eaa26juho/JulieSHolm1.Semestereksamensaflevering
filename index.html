@@ -33,8 +33,8 @@
                 <select id="predefined-search" class="predefined-select">
                     <option value="">Sorter efter</option>
                     <option value="populaere">Mest populære</option>
-                    <option value="minutter-stigende">Spilletid: Lav til høj</option>
-                    <option value="minutter-faldende">Spilletid: Høj til lav</option>
+                    <option value="minute-stigende">Spilletid: Lav til høj</option>
+                    <option value="minute-faldende">Spilletid: Høj til lav</option>
                 </select>
                 <button type="button" id="filter-toggle" class="filter-button">
                     <img class="filtreringknap" src="ikoner/Filtrering.svg" alt="">
@@ -83,19 +83,19 @@
                         <legend class="filter-label">Spilletid</legend>
                         <div class="checkbox-group">
                             <label class="checkbox-label">
-                                <input type="checkbox" name="minutter" value="15"> 0-15 min
+                                <input type="checkbox" name="minute" value="femten"> 15 min
                             </label>
                             <label class="checkbox-label">
-                                <input type="checkbox" name="minutter" value="30"> 30 min
+                                <input type="checkbox" name="minute" value="tredive"> 30 min
                             </label>
                             <label class="checkbox-label">
-                                <input type="checkbox" name="minutter" value="45"> 45 min
+                                <input type="checkbox" name="minute" value="femogfyrre"> 45 min
                             </label>
                             <label class="checkbox-label">
-                                <input type="checkbox" name="minutter" value="60"> 60 min
+                                <input type="checkbox" name="minute" value="tres"> 60 min
                             </label>
                             <label class="checkbox-label">
-                                <input type="checkbox" name="minutter" value="over60"> Over 60+ min
+                                <input type="checkbox" name="minute" value="meretres"> Over 60+ min
                             </label>
                         </div>
                     </fieldset>
@@ -103,18 +103,33 @@
                     <!-- SLETTES (hvis I fjerner den, så fjern også min/max-linjerne i scriptfiltrering.js) -->
                     <fieldset class="filter-group">
                         <legend class="filter-label">Spilletid (selvvalgt)</legend>
-                        <div class="minutter-range">
-                            <input type="number" id="min-minutter" placeholder="Minimum antal minutter"
-                                class="minutter-input">
-                            <span class="minutter-separator">-</span>
-                            <input type="number" id="max-minutter" placeholder="Max antal minutter"
-                                class="minutter-input">
+                        <div class="minutes-range">
+                            <input type="number" id="min-minute" placeholder="Minimum antal minutter"
+                                class="minute-input">
+                            <span class="minute-separator">-</span>
+                            <input type="number" id="max-minute" placeholder="Max antal minutter"
+                                class="minute-input">
                         </div>
                     </fieldset>
 
                     <fieldset class="filter-group">
                         <legend class="filter-label">Vurdering</legend>
                         <div class="rating-group">
+                            <label class="rating-label">
+                                <input type="radio" name="rating" value="10"> ★★★★★★★★★★
+                            </label>
+                            <label class="rating-label">
+                                <input type="radio" name="rating" value="9"> ★★★★★★★★★
+                            </label>
+                            <label class="rating-label">
+                                <input type="radio" name="rating" value="8"> ★★★★★★★★
+                            </label>
+                            <label class="rating-label">
+                                <input type="radio" name="rating" value="7"> ★★★★★★★
+                            </label>
+                            <label class="rating-label">
+                                <input type="radio" name="rating" value="6"> ★★★★★★
+                            </label>
                             <label class="rating-label">
                                 <input type="radio" name="rating" value="5"> ★★★★★
                             </label>
@@ -150,6 +165,21 @@
                             </label>
                             <label class="player-label">
                                 <input type="checkbox" name="player" value="merefem"> 5+ spillere
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="filter-group">
+                        <legend class="filter-label">Sværhedsgrad</legend>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="difficulty" value="Nem"> Nem
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="difficulty" value="Mellem"> Mellem
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="difficulty" value="Svaer"> Svær
                             </label>
                         </div>
                     </fieldset>
@@ -196,6 +226,8 @@
             <h2 id="dialog-title"></h2> <!-- Dialogboksens overskrift genereres dynamisk via JavaScript. Derfor registrerer HTML-validatoren en advarsel om en tom overskrift i den statiske HTML-fil. -->
             <p id="dialog-description"></p>
             <p id="dialog-placering"></p>
+            <p id="dialog-difficulty"></p>
+            <p id="dialog-urating"></p>
             <img id="dialog-qrkode" src="" alt="" class="qrkode-image">
             <p id="dialog-regler"></p>
             <div id="dialog-rating" class="product-rating"></div>

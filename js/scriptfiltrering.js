@@ -9,17 +9,36 @@ function filtrerProdukter() {
             product.title.toLowerCase().includes(searchText) ||
             product.description.toLowerCase().includes(searchText) ||
             product.placering.toLowerCase().includes(searchText) ||
-            product.category.some(c => c.toLowerCase().includes(searchText)) 
+            product.difficulty.toLowerCase().includes(searchText) ||
+            product.category.some(c => c.toLowerCase().includes(searchText))
         );
     }
 
     //-------Filtreringspanel------//
     const categories = Array.from(document.querySelectorAll('input[name="category"]:checked')).map(cb => cb.value);
+    const difficulties = Array.from(document.querySelectorAll('input[name="difficulty"]:checked')).map(cb => cb.value);
     const players = Array.from(document.querySelectorAll('input[name="player"]:checked')).map(cb => cb.value);
-    const minutter = Array.from(document.querySelectorAll('input[name="minutter"]:checked')).map(cb => cb.value);
-    const minMinutter = parseFloat(document.getElementById('min-minutter').value);
-    const maxMinutter = parseFloat(document.getElementById('max-minutter').value);
+    const minutes = Array.from(document.querySelectorAll('input[name="minute"]:checked')).map(cb => cb.value);
+    const minMinute = parseFloat(document.getElementById('min-minute').value);
+    const maxMinute = parseFloat(document.getElementById('max-minute').value);
     const rating = document.querySelector('input[name="rating"]:checked')?.value || null;
+
+
+
+    if (difficulties.length > 0) {
+        filteredProducts = filteredProducts.filter(product =>
+            difficulties.includes(product.difficulty)
+        );
+    }
+
+
+    if (minutes.length > 0) {
+        // Spillet vises, hvis BLOT ÉN af dets minute-værdier matcher et valgt felt
+        filteredProducts = filteredProducts.filter(product =>
+            product.minute.some(p => minutes.includes(p))
+        );
+    }
+
 
     // Inden for en gruppe = ELLER, mellem grupper = OG
    if (categories.length > 0) {
@@ -29,17 +48,7 @@ function filtrerProdukter() {
         );
     }
 
-    if (minutter.length > 0) {
-        filteredProducts = filteredProducts.filter(product =>
-            minutter.some(valg => {
-                if (valg === "15") return product.minutter <= 15;
-                if (valg === "30") return product.minutter === 30;
-                if (valg === "45") return product.minutter === 45;
-                if (valg === "60") return product.minutter === 60;
-                if (valg === "over60") return product.minutter > 60;
-            })
-        );
-    }
+    
 
     if (players.length > 0) {
         // Spillet vises, hvis BLOT ÉN af dets player-værdier matcher et valgt felt
@@ -48,11 +57,11 @@ function filtrerProdukter() {
         );
     }
 
-    if (!isNaN(minMinutter)) {
-        filteredProducts = filteredProducts.filter(product => product.minutter >= minMinutter);
+    if (!isNaN(minMinute)) {
+        filteredProducts = filteredProducts.filter(product => product.minute >= minMinute);
     }
-    if (!isNaN(maxMinutter)) {
-        filteredProducts = filteredProducts.filter(product => product.minutter <= maxMinutter);
+    if (!isNaN(maxMinute)) {
+        filteredProducts = filteredProducts.filter(product => product.minute <= maxMinute);
     }
     if (rating !== null) {
         filteredProducts = filteredProducts.filter(product => product.rating >= rating);
@@ -63,11 +72,11 @@ function filtrerProdukter() {
     if (sorterEfter === "populaere") {
         filteredProducts.sort((a, b) => b.rating - a.rating);
     }
-    if (sorterEfter === "minutter-stigende") {
-        filteredProducts.sort((a, b) => a.minutter - b.minutter);
+    if (sorterEfter === "minute-stigende") {
+        filteredProducts.sort((a, b) => a.minute - b.minute);
     }
-    if (sorterEfter === "minutter-faldende") {
-        filteredProducts.sort((a, b) => b.minutter - a.minutter);
+    if (sorterEfter === "minute-faldende") {
+        filteredProducts.sort((a, b) => b.minute - a.minute);
     }
 
     displayProducts(filteredProducts);
