@@ -14,7 +14,7 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: A6",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret"
+        ledighed: "Ledigt"
     },
     {
         id: 2,

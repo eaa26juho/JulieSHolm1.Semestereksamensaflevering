@@ -52,12 +52,13 @@ header {
 
 header h1 {
     font-family: Hiragino Kaku Gothic Std;
-    color: var(--spilhjørnet);
-    font-size: 70px;
+    color: var(--morkebrun);
+    font-size: 80px;
     font-weight: normal;
     margin-top: 70px;
     margin-bottom: 20px;
     text-align: center;
+    letter-spacing: -7%;
 }
 
 .placering{
@@ -78,6 +79,22 @@ header h1 {
     height: auto;
     margin-right: 10px;
 }
+
+
+/* Brugermenu */
+
+.burgerknap{
+    border: none;
+    background-color: var(--background-color);
+    margin-left:1200px;
+}
+
+.burgermenu{
+    width: 70px;
+}
+
+
+
 
 
 
@@ -120,15 +137,15 @@ header h1 {
 .search-input {
     padding: 15px 20px;
     font-size: 1rem;
-    border: 2px solid #D3CCC2;
+    border: 1px solid #D3CCC2;
     border-radius: 20px;
     background-color: var(--hvid);
     transition: var(--transition);
     width: 100%;
-    max-width: 400px;
+    max-width: 550px;
     margin: 0 auto;
-    margin-top: 40px;
-    color: var(--knækkethvid_);
+    margin-top: 25px;
+    color: var(--morkebrun);
 }
 
 .search-input:focus {
@@ -193,6 +210,19 @@ header h1 {
 
 
 /* ------------------------------------------- */
+
+
+/* ikonet i filtreringsknappen */
+.filtreringknap{
+    width: 20px;
+    align-items: center;
+    text-align: center;
+    position: absolute;
+    margin-left:-25px;
+    margin-top:-1.5px;
+}
+
+
 
 
 
@@ -555,14 +585,15 @@ header h1 {
     font-size:20px;
     z-index:auto;
     margin-bottom:100px;
-    background: var(--reserveret);
-    border: 1px solid rgb(198, 6, 6);
+    background: var(--cirkeltilfiltrering);
+    /* border: 1px solid rgb(198, 6, 6); */
     color: var(--morkebrun);
-    max-width: 180px;
+    max-width: 500px;
     text-align: center;
     align-items: center;
-    position:absolute;
     margin-left: 600px;
+    margin-bottom: -30px;
+    position: absolute;
     border-radius: 15px;
     padding-left: 10px;
     padding-right: 10px;
@@ -573,16 +604,16 @@ header h1 {
 
 .product-ledighed{
     font-size:20px;
-    background: var(--reserveret);
-    border: 1px solid rgb(198, 6, 6);
+    background: var(--hvid);
+    /* border: 1px solid rgb(198, 6, 6); */
     color: var(--morkebrun);
-    max-width: 200px;
+    max-width: 300px;
     text-align: center;
     align-items: center;
     z-index:0;
     position:absolute;
     margin-top: -280px;
-    margin-left: 250px;
+    margin-left: 260px;
     border-radius: 15px;
     padding-left: 10px;
     padding-right: 10px;
