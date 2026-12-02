@@ -26,6 +26,13 @@
                 <h3>julie</h3>
                 <h3>julie</h3>
             </article> -->
+             <aside class="placering">
+                <a href="https://www.google.com/maps/place/S%C3%B8nderh%C3%B8j+30,+8260+Aarhus/@56.1195118,10.1563977,17z/data=!3m1!4b1!4m6!3m5!1s0x464c40218e3d5c53:0xdd3b5b618f75a477!8m2!3d56.1195585!4d10.1587985!16s%2Fg%2F11b8v7g8wh?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D">
+                    <img src="ikoner/lokation.svg" alt="">
+                    <h3>Placering: Sønderhøj 30, 8260 Viby</h3>
+                </a>
+                
+            </aside>
 
 
             <h1>SPILOVERSIGT</h1>
@@ -40,8 +47,8 @@
                 <select id="predefined-search" class="predefined-select">
                     <option value="">Sorter efter</option>
                     <option value="populaere">Mest populære</option>
-                    <option value="minute-stigende">Spilletid: Lav til høj</option>
-                    <option value="minute-faldende">Spilletid: Høj til lav</option>
+                    <option value="tid-stigende">Spilletid: Lav til høj</option>
+                    <option value="tid-faldende">Spilletid: Høj til lav</option>
                 </select>
                 <button type="button" id="filter-toggle" class="filter-button">
                     <img class="filtreringknap" src="ikoner/Filtrering.svg" alt="">
@@ -55,10 +62,12 @@
                     <button type="button" id="close-filter" class="close-button" aria-label="Luk filtrering">&times;</button>
                 </div>
 
+                <input class="nulstilknap" type="button" onclick="nulstilknap()" value="Nulstil">
+                <br>
                 <form class="filter-content" id="filter-content">
                     <fieldset class="filter-group">
                         <legend class="filter-label">Kategori</legend>
-                        <div class="checkbox-group">
+                        <div class="kategorierne checkbox-group">
                             <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Brætspil"> Brætspil
                             </label>
@@ -112,13 +121,13 @@
 
                     <!-- SLETTES (hvis I fjerner den, så fjern også min/max-linjerne i scriptfiltrering.js) -->
                     <fieldset class="filter-group">
-                        <legend class="filter-label">Spilletid (selvvalgt)</legend>
-                        <div class="minutes-range">
-                            <input type="number" id="min-minute" placeholder="Minimum antal minutter"
-                                class="minute-input">
-                            <span class="minute-separator">-</span>
-                            <input type="number" id="max-minute" placeholder="Max antal minutter"
-                                class="minute-input">
+                        <legend class="filter-label">Spilletid (minutter)</legend>
+                        <div class="tid-range">
+                            <input type="number" id="min-tid" placeholder="Minimum antal minutter"
+                                class="tid-input">
+                            <span class="tid-separator">-</span>
+                            <input type="number" id="max-tid" placeholder="Max antal minutter"
+                                class="tid-input">
                         </div>
                     </fieldset>
 
@@ -184,8 +193,6 @@
                             </label>
                         </div>
                     </fieldset>
-
-                    <input class="nulstilknap" type="button" onclick="nulstilknap()" value="Nulstil">
                     
 
 
@@ -210,6 +217,8 @@
             <div class="footer-information">
                 <h3>Følg os på</h3>
                 <img src="ikoner/some_knap.svg" alt="Sociale medier" class="footer-icon">
+                <br>
+                <br>
                 <div class="footer-links">
                     <p>Privatliv</p>
                     <p>Kontrolrapport: Sønderhøj 30, 8260 Aarhus</p>

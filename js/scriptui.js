@@ -81,8 +81,7 @@ const dialog = document.getElementById("product-dialog");
 function showProductDialog(productId) {
     const product = products.find((p) => p.id === productId);
     document.getElementById("dialog-baggrundfarve").style.backgroundColor = product.baggrundfarve;
-    document.getElementById("dialog-ledighed").textContent =
-        product.ledighed;
+    document.getElementById("dialog-ledighed").textContent = product.ledighed;
     document.getElementById("dialog-difficulty").textContent = product.difficulty;
     document.getElementById("dialog-image").src = product.image;
     document.getElementById("dialog-title").textContent = product.title;

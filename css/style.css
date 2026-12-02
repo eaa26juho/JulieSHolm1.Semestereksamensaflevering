@@ -26,6 +26,7 @@
     --attributter:#FEFAF5;
     --spilkort:#DCD1CB;
     --ledighed: #F7E497;
+    --transition: all 0.3s ease;
 }
 
 /*
@@ -54,12 +55,11 @@ header {
 header h1 {
     font-family: Hiragino Kaku Gothic Std;
     color: var(--morkebrun);
-    font-size: 100px;
-    margin-top: 0px;
-    margin-bottom: 20px;
+    font-size: 80px;
+    margin-top: 100px;
     text-align: center;
-    letter-spacing: -7%;
     font-weight: 100px;
+    letter-spacing: -7%;
 }
 
 .spiludvalg{
@@ -98,7 +98,9 @@ header h1 {
     margin-right: 10px;
 }
 
-
+.placering a{
+    display: flex;
+}
 
 
 
@@ -369,23 +371,43 @@ header h1 {
     font-size: 30px;
     font-family:Hiragino Kaku Gothic Std;
     color:var(--morkebrun);
+    position: relative;
+    text-align: left;
 }
 
 /* Checkbox groups */
 
 .kategori{
-    background-color: var(--logofarve);
+    background-color: var(--hvid);
     max-width: 220px;
     color: var(--attributter);
+    display: block;
+    border: 1px solid var(--filtreringoverlay);
+    
 }
+
+
+
+
+
+
+
+
 
 
 .checkbox-group {
     display: flex;
-    flex-direction: column;
-    gap: 30px;
+    flex-direction:column;
+    gap: 20px;
 }
 
+
+.kategorierne{
+    display: flex;
+    flex-direction:row;
+    flex-wrap: wrap;
+    gap:-100px;
+}
 
 .player-group {
    display: flex;
@@ -402,11 +424,10 @@ header h1 {
 .player-label {
     display: flex;
     align-items: center;
-    gap: 40px;
+    gap: 25px;
     cursor: pointer;
-    padding: 8px 12px;
-    border-radius: var(--border-radius);
-    transition: var(--transition);
+    padding: 18px 20px;
+    border-radius: 20px;
     font-size:18px;
     font-family:Hiragino Maru Gothic Pro;
     color:var(--morkebrun);
@@ -414,8 +435,12 @@ header h1 {
 
 .checkbox-label:hover,
 .player-label:hover {
-    background-color: var(--light-gray);
+    background-color: var(--logofarve);
 }
+
+
+
+
 
 .checkbox-label input,
 .player-label input {
@@ -425,22 +450,21 @@ header h1 {
 }
 
 /* Minutter range */
-.minute-range {
+.tid-range {
     display: flex;
     align-items: center;
-    gap: 10px;
 }
 
-.minute-input {
+.tid-input {
     padding: 10px 15px;
     border: 1px solid var(--læs_mere_knap);
     border-radius: 20px;
     font-size: 1.1rem;
-    width: 100%;
+    width: 45%;
     transition: var(--transition);
 }
 
-.minute-separator {
+.tid-separator {
     color: var(--dark-gray);
     font-weight: bold;
 }
@@ -501,19 +525,24 @@ header h1 {
 
 
 .nulstilknap{
-    background-color: var(--logofarve);
+    background-color: var(--hvid);
     font-size:20px;
-    color: var(--background-color);
-    padding-left: 20px;
-    padding-right: 20px;
+    color: var(--morkebrun);
+    padding-left: 40px;
+    padding-right: 40px;
     padding-top:10px;
     padding-bottom: 10px;
     align-items: center;
     text-align: center;
-    width: 50%;
+    width: 90%;
+    border-radius:30px;
+    margin-left:30px;
+    border:none;
 }
 
-
+.nulstilknap:hover{
+   background-color: var(--logofarve); 
+}
 
 
 
@@ -550,6 +579,11 @@ header h1 {
 
 
 
+#product-dialog{
+    background-color: none;
+    border-radius: 50px;
+}
+
 
 /* Produkter container */
 .products-container {
@@ -567,7 +601,6 @@ header h1 {
 
 /* Produkt kort */
 .product-card {
-    background-color: var(--hvid) ;
     /* spilkort baggrund */
     overflow: hidden;
     box-shadow: var(--shadow);
@@ -576,9 +609,8 @@ header h1 {
 }
 
 .product-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
-    border: 3px solid var(--logofarve);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(86, 61, 35, 0.633);
 }
 
 .product-image {
@@ -678,7 +710,13 @@ header h1 {
 
 
 
-
+#dialog-baggrundfarve {
+    width: 1080px;
+    height: 2100px;
+    z-index: 0;
+    margin-top:-500px;
+    margin-left:-100px;
+}
 
 
 
@@ -753,7 +791,7 @@ header h1 {
     text-align: center;
     align-items: center;
     margin-left: 700px;
-    margin-bottom: -30px;
+    margin-top: 30px;
     position: absolute;
     border-radius: 15px;
     padding-left: 30px;
@@ -896,8 +934,8 @@ header h1 {
 
 
 .product-rating {
-    color: #f39c12;
-    font-size: 1rem;
+    color: #030303;
+    font-size: 30px;
     text-align: center;
     align-items: center;
 }
@@ -991,7 +1029,7 @@ footer {
     letter-spacing: 2px;
     font-weight: 10;
     font-size: 1rem;
-    font-family: 'josefin-sans', sans-serif;
+    font-family: Hiragino Maru Gothic Pro;
 }
 
 .footer-links {
@@ -1025,6 +1063,7 @@ dialog {
     box-shadow: 0 10px 30px var(--shadow);
     padding: 0;
     width: 1000px;
+    background-color: none;
 }
 
 dialog::backdrop {
@@ -1038,7 +1077,6 @@ dialog::backdrop {
     font-size: 1.2rem;
     font-family: 'josefin-sans', sans-serif;
     font-weight: 600;
-    letter-spacing: 2px;
 }
 
 /* Popup dialog indhold */
@@ -1049,6 +1087,7 @@ dialog::backdrop {
     font-family: Hiragino Kaku Gothic Std;
     padding-bottom: -20px;
     text-align: center;
+    margin-top:-1900px;
 }
 
 .dialog-content p {
@@ -1066,7 +1105,7 @@ dialog::backdrop {
 
 #dialog-rating{
     align-items: center;
-    margin-top:-75px;
+    margin-top:830px;
 }
 
 
@@ -1076,13 +1115,14 @@ dialog::backdrop {
 #dialog-difficulty{
     font-size:25px;
     margin-left:730px;
-    margin-top:40px;
+    margin-top:150px;
     background-color: var(--filtreringoverlay);
     width: 170px;
     padding-left:20px;
     padding-right:20px;
     text-align: center;
     border-radius: 30px;
+    position: absolute;
 }
 
 
@@ -1121,9 +1161,9 @@ dialog::backdrop {
     width: 50%;
     height: auto;
     border-radius: 12px;
-    margin-top: -20px;
     margin-left: 250px;
-    margin-top:-300px;
+    margin-top:-1540px;
+    position: absolute;
 }
 
 
@@ -1246,6 +1286,7 @@ dialog::backdrop {
     justify-content: flex-end;
     font-family: Hiragino Maru Gothic Pro;
     font-size:25px;
+    z-index:-5;
 }
 
 #dialog-close:hover {
@@ -1263,6 +1304,8 @@ dialog::backdrop {
     max-width: 100px;
     border-radius: 40px;
     padding: 10px;
+    z-index:10000;
+    position:absolute;
 
 }
 
