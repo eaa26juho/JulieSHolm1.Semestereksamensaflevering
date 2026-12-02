@@ -14,13 +14,20 @@
     <div class="container">
         <header>
             <img src="favicon/Logo.svg" alt="SpilCafe logo" class="logo">
-            <button class="placering">
-                <img src="ikoner/lokation.svg" alt="Lokation ikon" class="lokation-ikon">
-                <a href="https://www.google.com/maps/place/S%C3%B8nderh%C3%B8j+30,+8260+Aarhus/@56.1195148,10.1563977,17z/data=!3m1!4b1!4m6!3m5!1s0x464c40218e3d5c53:0xdd3b5b618f75a477!8m2!3d56.1195585!4d10.1587985!16s%2Fg%2F11b8v7g8wh?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D">Sønderhøj 30, 8260 Viby J</a>
-            </button>
-            <button onclick="showBurgeroverlay()" class="burgerknap">
+
+
+            <!-- <button onclick="hideUnhide('paragraph1')" class="burgerknap">
                 <img src="ikoner/Burgermenu.svg" alt="burgermenu" class="burgermenu">
             </button>
+
+            <article id="paragraph1" class="burgermenuoverlay">
+                <h3>julie</h3>
+                <h3>julie</h3>
+                <h3>julie</h3>
+                <h3>julie</h3>
+            </article> -->
+
+
             <h1>SPILOVERSIGT</h1>
             <br>
             <h3 class="spiludvalg">Se her DIZE spiludvalg, der indeholder sjove, strategiske og hyggeligt spil, der passer perfekt til en eftermiddag med vennerne og en eller to øl fra vores bar.</h3>
@@ -59,9 +66,9 @@
                     <fieldset class="filter-group">
                         <legend class="filter-label">Kategori</legend>
                         <div class="checkbox-group">
-                            <button class="kategori checkbox-label">
+                            <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Brætspil"> Brætspil
-                            </button>
+                            </label>
                             <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Quizspil"> Quizspil
                             </label>

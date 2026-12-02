@@ -190,6 +190,8 @@ header h1 {
 
 
 
+
+
 /* Dette handler om Sorter efter knappen */
 
 .predefined-select {
@@ -514,6 +516,10 @@ header h1 {
 
 
 
+.burgermenuoverlay{
+    background-color: var(--filtreringoverlay);
+}
+
 
 
 
@@ -551,10 +557,6 @@ header h1 {
     margin-left:-50px;
     margin-right:-50px;
 }
-
-
-
-
 
 
 
@@ -660,8 +662,7 @@ header h1 {
     display: flex;
     gap: 10px;
     position: relative;
-    margin-left:190px;
-
+    margin-left:200px;
 }
 
 .tag {
@@ -741,7 +742,6 @@ header h1 {
     color: var(--dark-gray);
     background-color: var(--light-gray);
     border-radius: 20px;
-    background-color: var(--attributter);
     margin: 0 auto;
     max-width: 100px;
     align-items: center;
@@ -762,11 +762,11 @@ header h1 {
     color: var(--dark-gray);
     background-color: var(--light-gray);
     border-radius: 20px;
-    background-color: var(--attributter);
     margin: 0 auto;
     max-width: 100px;
     align-items: center;
     text-align: center; 
+    margin-right:-50px;
 }
 
 
@@ -802,11 +802,6 @@ header h1 {
 
 }
 
-.product-price {
-    font-size: 1.3rem;
-    font-weight: 700;
-    color: var(--accent-color);
-}
 
 
 
@@ -819,11 +814,11 @@ header h1 {
     color: var(--dark-gray);
     background-color: var(--light-gray);
     border-radius: 20px;
-    background-color: var(--attributter);
     margin: 0 auto;
     max-width: 365px;
     align-items: center;
     text-align: center;
+    margin-right:-50px;
 } 
 
 
