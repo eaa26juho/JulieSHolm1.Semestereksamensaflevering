@@ -19,7 +19,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Reserveret",
         difficulty: "Nem",
-        bgg:"https://boardgamegeek.com/boardgame/165628/hint"
+        bgg:"https://boardgamegeek.com/boardgame/165628/hint",
+        baggrundfarve: "#ff00ff" 
     },
     {
         id: 2,
@@ -51,7 +52,7 @@ const products = [
         urating: "6.9",
         player: ["fire","fem","merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
         spillere: "4-6 per.", /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
-        image: "Spilbilleder/Ludo_fia_ny.webp",
+        image: "Spilbilleder/Ludo.png",
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: E3",
         regler:"Scan denne QR-kode for at se spillets regler.",

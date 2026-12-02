@@ -22,8 +22,15 @@
                 <img src="ikoner/Burgermenu.svg" alt="burgermenu" class="burgermenu">
             </button>
             <h1>SPILOVERSIGT</h1>
+            <br>
+            <h3 class="spiludvalg">Se her DIZE spiludvalg, der indeholder sjove, strategiske og hyggeligt spil, der passer perfekt til en eftermiddag med vennerne og en eller to øl fra vores bar.</h3>
             
         </header>
+
+        <br>
+        <br>
+        <br>
+        <br>
 
         <main>
             <section class="search-container">
@@ -52,28 +59,28 @@
                     <fieldset class="filter-group">
                         <legend class="filter-label">Kategori</legend>
                         <div class="checkbox-group">
-                            <label class="checkbox-label">
+                            <button class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Brætspil"> Brætspil
-                            </label>
-                            <label class="checkbox-label">
+                            </button>
+                            <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Quizspil"> Quizspil
                             </label>
-                            <label class="checkbox-label">
+                            <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Kortspil"> Kortspil
                             </label>
-                            <label class="checkbox-label">
+                            <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Strategispil"> Strategispil
                             </label>
-                            <label class="checkbox-label">
+                            <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Samarbejdespil"> Samarbejdespil
                             </label>
-                            <label class="checkbox-label">
+                            <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Chancespil"> Chancespil
                             </label>
-                            <label class="checkbox-label">
+                            <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Drukspil"> Drukspil
                             </label>
-                            <label class="checkbox-label">
+                            <label class="kategori checkbox-label">
                                 <input type="checkbox" name="category" value="Konkurrencespil"> Konkurrencespil
                             </label>
                         </div>
@@ -215,6 +222,7 @@
     </div>
     <dialog id="product-dialog">
         <article class="dialog-content">
+            <div id="dialog-baggrund"></div>
             <p id="dialog-ledighed"></p>
             <img id="dialog-image" src="" alt="" class="product-image">
             <h2 id="dialog-title"></h2> <!-- Dialogboksens overskrift genereres dynamisk via JavaScript. Derfor registrerer HTML-validatoren en advarsel om en tom overskrift i den statiske HTML-fil. -->
@@ -226,8 +234,9 @@
             <p id="dialog-regler"></p>
             <div class="dialog-actions">
                 <button type="button" id="dialog-close" value="cancel">Luk</button>
-            </div>
+            </div> 
             
+        
             
             
         

@@ -25,55 +25,59 @@ function displayProducts(productsToDisplay) {
         productCard.className = "product-card";
         
         productCard.innerHTML = `
+        
             <img src="${product.image}" alt="${product.title}" class="product-image">
+            
             <div class="product-info">
-                <h3 class="product-title">${product.title}</h3>
-                <p class="product-difficulty">${product.difficulty}</p>
+                <div style="background-color: ${product.baggrund};">
+                    <h3 class="product-title">${product.title}</h3>
+                    <p class="product-difficulty">${product.difficulty}</p>
 
-                <div class="stjernediv">
-                    <article>
-                        <img src="andrebilleder/Star.svg" alt="stjerne">
-                    </article>
+                    <div class="stjernediv">
+                        <article>
+                            <img src="andrebilleder/Star.svg" alt="stjerne">
+                        </article>
 
-                    <article>
-                        <p class="product-urating">${product.urating}</p>
-                    </article>
-                </div>
+                        <article>
+                            <p class="product-urating">${product.urating}</p>
+                        </article>
+                    </div>
 
-                <br>
-                <p class="product-ledighed">${product.ledighed}</p>
-                <br>
+                    <br>
+                    <p class="product-ledighed">${product.ledighed}</p>
+                    <br>
 
-                <p class="product-placering">${product.placering}</p>
+                    <p class="product-placering">${product.placering}</p>
 
 
-                <article class="sectiontag">    
-                    <article class="game-tag">
-                        <aside>
-                        <p class="product-uminutter tag">${product.uminutter}</p>
-                        </aside>
+                    <article class="sectiontag">    
+                        <article class="game-tag">
+                            <aside>
+                            <p class="product-uminutter tag">${product.uminutter}</p>
+                            </aside>
                         
-                        <aside>
-                        <p class="product-spillere tag">${product.spillere}</p>
-                        </aside>
-                    </article>
+                            <aside>
+                            <p class="product-spillere tag">${product.spillere}</p>
+                            </aside>
+                        </article>
                     
-                    <article>
-                        <p class="product-category tag">${product.category}</p>
+                        <article>
+                            <p class="product-category tag">${product.category}</p>
+                        </article>
                     </article>
-                </article>
 
-                <br>
+                    <br>
 
-                <p class="product-description">${product.description}</p>
+                    <p class="product-description">${product.description}</p>
 
-                <br>
+                    <br>
 
-                <button class="product-bgg" onclick="window.open('${product.bgg}', '_blank')">BGG</button>
+                    <button class="product-bgg" onclick="window.open('${product.bgg}', '_blank')">BGG</button>
 
-                <button class="product-button" onclick="showProductDialog(${product.id})">Læs mere</button>
+                    <button class="product-button" onclick="showProductDialog(${product.id})">Læs mere</button>
 
-            </div>  
+                </div>  
+            </div>
         `;
         productsContainer.appendChild(productCard);
     });
