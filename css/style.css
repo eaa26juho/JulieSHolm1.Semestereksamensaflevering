@@ -598,11 +598,6 @@ header h1 {
 }
 
 
-.product-placering{
-    font-family:Hiragino Maru Gothic Pro;
-    font-size:15px;
-}
-
 
 
 
@@ -686,6 +681,66 @@ header h1 {
 
 
 
+
+
+
+
+/* ATTRIBUTTERNE til når du har klikket på spil */
+
+
+.attributter{
+    display:flex;
+    gap:-300px;
+    justify-content: center;
+    margin-top:50px;
+}
+
+
+
+#dialog-category{
+    font-size:20px;
+    max-width: 500px;
+    margin:20px;
+    border: 3px solid var(--morkebrun);
+    border-radius: 30px;
+    padding-left:30px;
+    padding-right:30px;
+    padding-top:15px;
+    padding-bottom:15px;
+
+}
+
+#dialog-uminutter{
+    font-size:20px;
+    max-width: 500px;
+    margin:20px;
+    border: 3px solid var(--morkebrun);
+    border-radius: 30px;
+    padding-left:30px;
+    padding-right:30px;
+    padding-top:15px;
+    padding-bottom:15px;
+}
+
+#dialog-spillere{
+    font-size:20px;
+    max-width: 500px;
+    margin:20px;
+    border: 3px solid var(--morkebrun);
+    border-radius: 30px;
+    padding-left:30px;
+    padding-right:30px;
+    padding-top:15px;
+    padding-bottom:15px;
+}
+
+/* ----------------------------------------------------- */
+
+
+
+
+
+
 /* Dette handler om ledighed (reserveret eller optaget) */
 
 #dialog-ledighed{
@@ -731,6 +786,23 @@ header h1 {
 
 
 /*-------------------------------------------------------------------*/
+
+
+#dialog-description{
+    margin-top:-10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -936,6 +1008,15 @@ footer {
 }
 
 
+
+
+
+
+
+
+
+
+
 dialog {
     margin: auto;
     border: none;
@@ -963,24 +1044,77 @@ dialog::backdrop {
 /* Popup dialog indhold */
 .dialog-content h2 {
     /*margin-bottom: none;*/
-    font-size: 50px;
-    color: var(--spilhjørnet);
+    font-size: 60px;
+    color: var(--morkebrun);
     font-family: Hiragino Kaku Gothic Std;
-    font-weight: normal;
-    letter-spacing: 4px;
+    padding-bottom: -20px;
     text-align: center;
 }
 
 .dialog-content p {
-    font-size: 1.2rem;
-    letter-spacing: 2px;
+    font-size: 25px;
     font-weight: 500;
     margin-bottom: 20px;
     /* afstanden mallem undertekst og tidsangivelse */
-    font-family: 'josefin-sans', sans-serif;
+    font-family: Hiragino Maru Gothic Pro;
     color: var(--sort);
-    /* linjeafstand */
+    margin:100px;
+    line-height: 2;
 }
+
+
+
+#dialog-rating{
+    align-items: center;
+    margin-top:-75px;
+}
+
+
+
+
+
+#dialog-difficulty{
+    font-size:25px;
+    margin-left:730px;
+    margin-top:40px;
+    background-color: var(--filtreringoverlay);
+    width: 170px;
+    padding-left:20px;
+    padding-right:20px;
+    text-align: center;
+    border-radius: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+/* Placering for trykket på kort */
+
+#dialog-placering{
+    color:var(--morkebrun);
+    font-family:Hiragino Kaku Gothic Std;
+    text-align: center;
+    margin-top:30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #dialog-image {
     display: block;
@@ -989,6 +1123,7 @@ dialog::backdrop {
     border-radius: 12px;
     margin-top: -20px;
     margin-left: 250px;
+    margin-top:-300px;
 }
 
 
@@ -997,7 +1132,7 @@ dialog::backdrop {
 
 
 .qrkode-image{
-    margin-left:645px;
+    margin-left:750px;
     width: 120px;
 }
 

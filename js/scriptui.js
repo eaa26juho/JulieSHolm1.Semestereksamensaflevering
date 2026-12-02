@@ -83,13 +83,15 @@ function showProductDialog(productId) {
     document.getElementById("dialog-baggrundfarve").style.backgroundColor = product.baggrundfarve;
     document.getElementById("dialog-ledighed").textContent =
         product.ledighed;
+    document.getElementById("dialog-difficulty").textContent = product.difficulty;
     document.getElementById("dialog-image").src = product.image;
     document.getElementById("dialog-title").textContent = product.title;
-    document.getElementById("dialog-description").textContent = product.description;
-    document.getElementById("dialog-urating").textContent = product.urating;
     document.getElementById("dialog-placering").textContent = product.placering;
+    document.getElementById("dialog-description").textContent = product.description;
     document.getElementById("dialog-difficulty").textContent = product.difficulty;
-
+    const ratingStars =
+        "★".repeat(product.rating) + "☆".repeat(10 - product.rating);
+    document.getElementById("dialog-rating").textContent = ratingStars;
     dialog.showModal(); // åbner som modal med baggrundsdæmpning
     document.getElementById("dialog-regler").textContent = product.regler;
     document.getElementById("dialog-qrkode").src = product.qrkode;
