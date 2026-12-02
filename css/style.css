@@ -136,6 +136,33 @@ header h1 {
 }
 
 
+.forsideknap{
+    padding-left:25px;
+    padding-right:25px;
+    padding-top:15px;
+    padding-bottom:15px;
+    border-radius: 30px;
+    margin-top: 4px;
+    font-size:20px;
+    margin-left:1100px;
+    max-width: 250px;
+    position: absolute;
+    border:none;
+    background-color: var(--logofarve);
+    position: absolute;
+}
+
+.forsideknap a{
+    text-decoration: none;
+    color:var(--background-color);
+}
+
+
+
+
+
+
+
 
 /* Footer */
 
@@ -431,12 +458,50 @@ header h1 {
     font-size:18px;
     font-family:Hiragino Maru Gothic Pro;
     color:var(--morkebrun);
+    max-width: 250px;
 }
 
 .checkbox-label:hover,
 .player-label:hover {
-    background-color: var(--logofarve);
+    background-color: var(--baggrunddragfiltrering);
 }
+
+
+
+
+
+
+.grad{
+    display:flex;
+
+}
+
+
+.nem{
+    background-color: var(--nemtspil);
+    max-width: 150px;
+}
+
+.mellem{
+    background-color: var(--mellemtspil);
+    max-width: 150px;
+}
+
+.svaer{
+    background-color: var(--sværtspil);
+    max-width: 150px;
+}
+
+
+
+
+
+
+
+
+
+
+
 
 
 
