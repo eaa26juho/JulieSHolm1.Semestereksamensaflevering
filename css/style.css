@@ -25,6 +25,7 @@
     --ledigt:#84E391;
     --attributter:#FEFAF5;
     --spilkort:#DCD1CB;
+    --ledighed: #F7E497;
 }
 
 /*
@@ -67,6 +68,7 @@ header h1 {
     max-width: 900px;
     margin-left:130px;
 }
+
 
 
 
@@ -128,6 +130,7 @@ header h1 {
     width: 80px;
     height: auto;
     margin-left: -1300px;
+    position: sticky;
 }
 
 
@@ -552,7 +555,7 @@ header h1 {
 .products-container {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-    gap: 10px;
+    gap: 30px;
     margin-top: 20px;
     margin-left:-50px;
     margin-right:-50px;
@@ -580,12 +583,11 @@ header h1 {
 
 .product-image {
     width: 300px;
-    background-color: var(--hvid);
     align-items: center;
     justify-content: center;
     text-align: center;
-    margin-left:50px;
-    margin-top:-10px;
+    margin-left:15px;
+    
 }
 
 .product-info {
@@ -662,7 +664,7 @@ header h1 {
     display: flex;
     gap: 10px;
     position: relative;
-    margin-left:200px;
+    margin-left:100px;
 }
 
 .tag {
@@ -689,41 +691,41 @@ header h1 {
 #dialog-ledighed{
     font-size:20px;
     z-index:auto;
-    margin-bottom:100px;
-    background: var(--cirkeltilfiltrering);
-    /* border: 1px solid rgb(198, 6, 6); */
+    margin-top:-85px;
+    background: var(--ledighed);
     color: var(--morkebrun);
     max-width: 500px;
     text-align: center;
     align-items: center;
-    margin-left: 600px;
+    margin-left: 700px;
     margin-bottom: -30px;
     position: absolute;
     border-radius: 15px;
-    padding-left: 10px;
-    padding-right: 10px;
-    padding-top: 5px;
-    padding-bottom: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
     font-family: Hiragino Maru Gothic Pro;
+    font-size:40px;
+    border-radius:30px;
 }
 
 .product-ledighed{
     font-size:20px;
-    background: var(--filtreringoverlay);
-    border: 1px solid var(--baggrunddragfiltrering);
+    background: var(--ledighed);
     color: var(--morkebrun);
     max-width: 300px;
     text-align: center;
     align-items: center;
     z-index:0;
     position:absolute;
-    margin-top: -425px;
+    margin-top: -320px;
     margin-left: 260px;
     border-radius: 15px;
-    padding-left: 10px;
-    padding-right: 10px;
-    padding-top: 5px;
-    padding-bottom: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
     font-family: Hiragino Maru Gothic Pro;
 }
 
@@ -743,7 +745,7 @@ header h1 {
     background-color: var(--light-gray);
     border-radius: 20px;
     margin: 0 auto;
-    max-width: 100px;
+    max-width: 130px;
     align-items: center;
     text-align: center; 
 }
@@ -808,9 +810,7 @@ header h1 {
 
 /* Dette var brugt til category, men er slettet, for at se om det gjorde, så den opførede sig som de andre 2 attributter */
 .product-category {
-    font-size: 13px;
-    padding:auto;
-    margin:auto;
+    font-size: 17px;
     color: var(--dark-gray);
     background-color: var(--light-gray);
     border-radius: 20px;
@@ -818,7 +818,8 @@ header h1 {
     max-width: 365px;
     align-items: center;
     text-align: center;
-    margin-right:-50px;
+    margin-right:0px;
+    font-family:Hiragino Maru Gothic Pro;
 } 
 
 
@@ -942,7 +943,7 @@ dialog {
     /* afrundede kanter */
     box-shadow: 0 10px 30px var(--shadow);
     padding: 0;
-    width: 800px;
+    width: 1000px;
 }
 
 dialog::backdrop {
@@ -951,7 +952,7 @@ dialog::backdrop {
 
 /* Dialog indhold, tidsangivelse - fx "45 minutter" */
 .dialog-content {
-    padding: 1.2rem;
+    padding: 20px;
     color: var(--spilnavn);
     font-size: 1.2rem;
     font-family: 'josefin-sans', sans-serif;
@@ -962,13 +963,12 @@ dialog::backdrop {
 /* Popup dialog indhold */
 .dialog-content h2 {
     /*margin-bottom: none;*/
-    font-size: 3rem;
+    font-size: 50px;
     color: var(--spilhjørnet);
     font-family: Hiragino Kaku Gothic Std;
     font-weight: normal;
     letter-spacing: 4px;
-    line-height: 1.2;
-    /* linjeafstand */
+    text-align: center;
 }
 
 .dialog-content p {
@@ -984,21 +984,17 @@ dialog::backdrop {
 
 #dialog-image {
     display: block;
-    margin: 0 auto;
     width: 50%;
     height: auto;
     border-radius: 12px;
-    margin-bottom: 20px;
+    margin-top: -20px;
+    margin-left: 250px;
 }
 
-.dialog-actions {
-    display: flex;
-    justify-content: flex-end;
-    gap: 0.5rem;
-    padding: 0;
-    margin-top: 1rem;
 
-}
+
+
+
 
 .qrkode-image{
     margin-left:645px;
@@ -1094,22 +1090,56 @@ dialog::backdrop {
     background: var(--dark-gray);
 }
 
+
+
+
+
+
+
+
+
+/* Dette handler om luk knappen for ui-card, når man har trykket på spillet */
+
 #dialog-close {
     background-color: var(--searchbar);
     color: var(--spilnavn);
-    border-radius: 10px;
     padding: 10px 20px;
     outline: none;
     border: none;
-    font-family: 'josefin-sans', sans-serif;
-    font-size: 1.2rem;
     transition: var(--transition);
+    display: flex;
+    justify-content: flex-end;
+    font-family: Hiragino Maru Gothic Pro;
+    font-size:25px;
 }
 
 #dialog-close:hover {
     background-color: var(--sekundærsearchbar);
-    color: var(--hvid);
+    color: var(--spilkort);
 }
+
+.dialog-actions {
+    margin-top: 30px;
+}
+
+.luk{
+    background-color:var(--morkebrun);
+    color:var(--attributter);
+    max-width: 100px;
+    border-radius: 40px;
+    padding: 10px;
+
+}
+
+
+
+
+
+
+
+
+
+
 
 .search-input::placeholder {
     color: var(--undertitel_blå);

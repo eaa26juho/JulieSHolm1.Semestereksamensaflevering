@@ -1,5 +1,6 @@
 // Nedenstående objektliste udgør løsningens "Grundmængde"
 // Variablen "products" er global - dvs. tilgængelig for hele løsningen.
+
 const products = [
     
     {
@@ -17,10 +18,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: C5",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Nem",
         bgg:"https://boardgamegeek.com/boardgame/165628/hint",
-        baggrundfarve: "#ff00ff" 
+        baggrundfarve: "#DCD1CB" 
     },
     {
         id: 2,
@@ -37,9 +38,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: D1",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Mellem",
-        bgg:"https://boardgamegeek.com/boardgame/327883/matador"
+        bgg:"https://boardgamegeek.com/boardgame/327883/matador",
+        baggrundfarve: "#DA9794" 
     }, 
     {
         id: 3,
@@ -56,9 +58,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: E3",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty:"Mellem",
-        bgg:"ingen vurdering"
+        bgg:"ingen vurdering",
+        baggrundfarve: "#A9A9A9" 
     },
     {
         id: 4,
@@ -77,7 +80,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty:"Nem",
-        bgg:"https://boardgamegeek.com/boardgame/204135/skyjo"
+        bgg:"https://boardgamegeek.com/boardgame/204135/skyjo",
+        baggrundfarve: "#9EE1DE" 
     },
    {
         id: 5,
@@ -96,7 +100,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledig",
         difficulty:"Nem",
-        bgg:"https://boardgamegeek.com/boardgame/420087/flip-7"
+        bgg:"https://boardgamegeek.com/boardgame/420087/flip-7",
+        baggrundfarve: "#97DBDF" 
     },
     {
         id: 6,
@@ -115,7 +120,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledig",
         difficulty:"Mellem",
-        bgg:"https://boardgamegeek.com/boardgame/244992/the-mind"
+        bgg:"https://boardgamegeek.com/boardgame/244992/the-mind",
+        baggrundfarve: "#BBBFC7" 
     },  
     {
         id: 7,
@@ -123,7 +129,7 @@ const products = [
         description: "Backgammon er et strategisk spil, hvor målet er at flytte alle sine 15 brikker rundt på spillepladen og så dem hjem først. Det er terningerne, der bestemmer spillerens træk, men med strategi kan man sikre sig sejeren.",
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Konkurrencespil","Strategispil>"],
+        category: ["Konkurrencespil","Strategispil"],
         rating: "6.5",
         urating: "6.6",
         player: ["to"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -132,9 +138,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: A9",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Nem",
-        bgg:"https://boardgamegeek.com/boardgame/2397/backgammon"
+        bgg:"https://boardgamegeek.com/boardgame/2397/backgammon",
+        baggrundfarve: "#B6B2B2" 
     },
     {
         id: 8,
@@ -142,7 +149,7 @@ const products = [
         description: "HISTER er spillet der sætter gang i festen, og som tester din viden inden for over 100 års musik. Scan blot sangkortet, og lad musikken spille.",
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Quizspil>"],
+        category: ["Brætspil","Quizspil"],
         rating: "7.5",
         urating: "7.5",
         player: ["to","tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -151,9 +158,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: D5",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Mellem",
-        bgg:"https://boardgamegeek.com/boardgame/318243/hitster"
+        bgg:"https://boardgamegeek.com/boardgame/318243/hitster",
+        baggrundfarve: "#C0ADB5" 
     },
     {
         id: 9,
@@ -172,7 +180,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Nem",
-        bgg:"https://boardgamegeek.com/boardgame/1269/skip-bo"
+        bgg:"https://boardgamegeek.com/boardgame/1269/skip-bo",
+        baggrundfarve: "#B1C7A6" 
     },
     {
         id: 10,
@@ -189,9 +198,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: Småspilshylden",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Nem",
-        bgg:"https://boardgamegeek.com/boardgame/2223/uno"
+        bgg:"https://boardgamegeek.com/boardgame/2223/uno",
+        baggrundfarve: "#E57D83" 
     },
     {
         id: 11,
@@ -210,7 +220,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Svaer",
-        bgg:"https://boardgamegeek.com/boardgame/13/catan"
+        bgg:"https://boardgamegeek.com/boardgame/13/catan",
+        baggrundfarve: "#E5A492" 
     },
     {
         id: 12,
@@ -229,7 +240,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Optaget",
         difficulty: "Nem",
-        bgg:"https://boardgamegeek.com/boardgame/15109/tegn-og-gaet"
+        bgg:"https://boardgamegeek.com/boardgame/15109/tegn-og-gaet",
+        baggrundfarve: "#B8C1C3" 
     },
     {
         id: 13,
@@ -248,7 +260,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Mellem",
-        bgg:"https://boardgamegeek.com/boardgame/3818/alias"
+        bgg:"https://boardgamegeek.com/boardgame/3818/alias",
+        baggrundfarve: "#F57880" 
     },
     {
         id: 14,
@@ -267,7 +280,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Svaer",
-        bgg:"https://boardgamegeek.com/boardgame/30549/pandemic"
+        bgg:"https://boardgamegeek.com/boardgame/30549/pandemic",
+        baggrundfarve: "#B5B6C3" 
     },
     {
         id: 15,
@@ -284,9 +298,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: Småspilshylden",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Mellem",
-        bgg:"https://boardgamegeek.com/boardgame/2243/yahtzee"
+        bgg:"https://boardgamegeek.com/boardgame/2243/yahtzee",
+        baggrundfarve: "#CCCCCD" 
     },
     {
         id: 16,
@@ -303,9 +318,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: Småspilshylden",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Mellem",
-        bgg:"ingen vurdering"
+        bgg:"ingen vurdering",
+        baggrundfarve: "#E7E7E7" 
     },
     {
         id: 17,
@@ -322,9 +338,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: Småspilshylden",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Mellem",
-        bgg:"ingen vurdering"
+        bgg:"ingen vurdering",
+        baggrundfarve: "#E7E7E7" 
     },
     {
         id: 18,
@@ -343,7 +360,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Nem",
-        bgg:"ingen vurdering"
+        bgg:"ingen vurdering",
+        baggrundfarve: "#E7E7E7" 
     },
     {
         id: 19,
@@ -351,7 +369,7 @@ const products = [
         description: "Kortspillet Røvhul går kort fortalt ud på, at man skal slippe af med alle sine kort før de andre spillere. Den første spiller, der kommer af med sine kort bliver præsident, hvor spilleren, der sidst kommer af med sine kort er røvhul.",
         minute: ["femten","tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "15-30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Kortspil","Konkurrencespil","Drukspil"],
+        category: ["Kortspil","Konkurrencespil"],
         rating: "7",
         urating: "7",
         player: ["to","tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -362,7 +380,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Nem",
-        bgg:"ingen vurdering"
+        bgg:"ingen vurdering",
+        baggrundfarve: "#E7E7E7" 
     },
     {
         id: 20,
@@ -381,7 +400,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Nem",
-        bgg:"ingen vurdering"
+        bgg:"ingen vurdering",
+        baggrundfarve: "#A7D7DB" 
     },
     {
         id: 21,
@@ -400,7 +420,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Svaer",
-        bgg:"https://boardgamegeek.com/boardgame/171/chess"
+        bgg:"https://boardgamegeek.com/boardgame/171/chess",
+        baggrundfarve: "#BEB7A6" 
     },
     {
         id: 22,
@@ -417,9 +438,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: E1",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "reserveret",
+        ledighed: "Optaget",
         difficulty: "Nem",
-        bgg:"https://boardgamegeek.com/boardgame/364762/you-laugh-you-drink"
+        bgg:"https://boardgamegeek.com/boardgame/364762/you-laugh-you-drink",
+        baggrundfarve: "#B7B8AC" 
     },
     {
         id: 23,
@@ -438,7 +460,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Svaer",
-        bgg:"https://boardgamegeek.com/boardgame/32441/bezzerwizzer"
+        bgg:"https://boardgamegeek.com/boardgame/32441/bezzerwizzer",
+        baggrundfarve: "#A7B3CC" 
     },
     {
         id: 24,
@@ -457,7 +480,8 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Nem",
-        bgg:"ingen vurdering"
+        bgg:"ingen vurdering",
+        baggrundfarve: "#C0ADB5" 
     },
     {
         id: 25,
@@ -474,31 +498,13 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: Småspilshylden",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Mellem",
-        bgg:"ingen vurdering"
-    },
-      {
-        id: 26,
-        title: "Meyer",
-        description: "Spillet “Meyer” er et sjovt og underholdende terningespil, som går ud på, at man skal slå højere kombinationer af to terninger end den forrige spiller, hvor man enten kan være ærlig eller taktisk og snyde sig frem til sejerne.",
-        minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
-        uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Konkurrencespil","Quizspil","Brætspil"],
-        rating: "7",
-        urating: "7",
-        player: ["to","tre","fire","fem","tres","meretres"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
-        spillere: "2+ per.", /*Dette er IKKE det rigtige antal af spillere, men bruges til der visuelle*/
-        image: "Spilbilleder/Meyer.png",
-        qrkode: "andrebilleder/qrkode.png",
-        placering:"Placering: Småspilshylden",
-        regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
-        difficulty: "Mellem",
-        bgg:"ingen vurdering"
+        bgg:"ingen vurdering",
+        baggrundfarve: "#CCCCCD" 
     },
     {
-        id: 27,
+        id: 26,
         title: "Poker",
         description: "Poker er et velkendt og strategisk spil, hvor målet er at vinde puljen med spillernes indsatser. Spillerne skal satse og bluffe i spillets runder indtil de andre spillere har foldet, eller kortene vises, og man ender med at være den vindende spiller.",
         minute: ["tres"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
@@ -512,12 +518,13 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: A1",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Svaer",
-        bgg:"https://boardgamegeek.com/boardgame/1115/poker"
+        bgg:"https://boardgamegeek.com/boardgame/1115/poker",
+        baggrundfarve: "#B8C1C3" 
     },
     {
-        id: 28,
+        id: 27,
         title: "Partners Duo",
         description: "Partners Duo er en udgave af det velkendte Partners spil, som egner sig til to spillere. Målet er som i det originale Partners spil, at få alle sine brikker fra startområdet rundt på banen og til sidst i mål. ",
         minute: ["femten","tyve","femogfyrre"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
@@ -531,12 +538,13 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: D3",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Mellem",
-        bgg:"https://boardgamegeek.com/boardgame/356559/partners-duo"
+        bgg:"https://boardgamegeek.com/boardgame/356559/partners-duo",
+        baggrundfarve: "#A7B3CC" 
     },
     {
-        id: 29,
+        id: 28,
         title: "Partners+",
         description: "Partners Plus er en udgave af det velkendte Partners spil, og som egner sig til 6 spillere. Spillet leder op til strategi, hvor man i samarbejde med en anden spillere om få ens brikker rundt på pladen og til sidst i huset. ",
         minute: ["femogfyrre","tres"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
@@ -552,10 +560,11 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Svaer",
-        bgg:"https://boardgamegeek.com/boardgame/246822/partners-plus"
+        bgg:"https://boardgamegeek.com/boardgame/246822/partners-plus",
+        baggrundfarve: "#A7B3CC" 
     },
     {
-        id: 30,
+        id: 29,
         title: "Twister",
         description: "Twister er et sjovt spil, hvor det gælder om at bruge sin smidighed til at sikre sig sejreren. Perfekt til en sjov eftermiddag med vennerne, hvor man kommer tæt på hinanden og får grinet en masse af de sjove positioner.",
         minute: ["femten"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
@@ -571,15 +580,16 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Nem",
-        bgg:"https://boardgamegeek.com/boardgame/5894/twister"
+        bgg:"https://boardgamegeek.com/boardgame/5894/twister",
+        baggrundfarve: "#CCCCCD" 
     },
     {
-        id: 31,
+        id: 30,
         title: "Codenames",
         description: "Spillet Codenames går ud på, at man i hold skal matche de udlagte kort med associationer fra holdets spilleder. Men pas på, spillet lægger også op til at man med et forkert gæt kan tabe hele spillet!",
         minute: ["femten"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "15 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Samarbejdespil","Quiz"],
+        category: ["Samarbejdespil","Quizspil"],
         rating: "7.5",
         urating: "7.5",
         player: ["to","tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -590,10 +600,11 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Nem",
-        bgg:"https://boardgamegeek.com/boardgame/178900/codenames"
+        bgg:"https://boardgamegeek.com/boardgame/178900/codenames",
+        baggrundfarve: "#A7D7DB" 
     },
     {
-        id: 32,
+        id: 31,
         title: "Det Dårlige Selskab",
         description: "Det Dårlige Selskab er et humoristisk og upolitisk selskabsspil, hvor skæve svar og vilde kombinationer skaber masser af grin og hygge. Målet med spillet er at finde det sjoveste svar og samle på flest muligt point.",
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
@@ -607,12 +618,13 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: C8",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Nem",
-        bgg:"https://boardgamegeek.com/boardgame/163040/det-darlige-selskab"
+        bgg:"https://boardgamegeek.com/boardgame/163040/det-darlige-selskab",
+        baggrundfarve: "#F3B788" 
     },
     {
-        id: 33,
+        id: 32,
         title: "Sequence",
         description: "Sequence har til formål, at danne rækker af fem jetoner på spillepladen. Her bruger man sine kort taktisk, hvor man blokerer for modstanderne, og samtidig samarbejder med ens hold for at vinde spillet.",
         minute: ["tyve","tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
@@ -628,10 +640,11 @@ const products = [
         regler:"Scan denne QR-kode for at se spillets regler.",
         ledighed: "Ledigt",
         difficulty: "Mellem",
-        bgg:"https://boardgamegeek.com/boardgame/2375/sequence"
+        bgg:"https://boardgamegeek.com/boardgame/2375/sequence",
+        baggrundfarve: "#B1C7A6" 
     },
     {
-        id: 34,
+        id: 33,
         title: "Partners",
         description: "Partners er et sjovt, spændende og strategisk brætspil, som leder op til samarbejde for sammen at sikre sig sejreren. Med 4 kort i hver runde, gælder det om at bevæge sig rundt på pladen og få sine brikker ind i hus. ",
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
@@ -645,9 +658,10 @@ const products = [
         qrkode: "andrebilleder/qrkode.png",
         placering:"Placering: A6",
         regler:"Scan denne QR-kode for at se spillets regler.",
-        ledighed: "Reserveret",
+        ledighed: "Optaget",
         difficulty: "Mellem",
-        bgg:"https://boardgamegeek.com/boardgame/15110/partners"
+        bgg:"https://boardgamegeek.com/boardgame/15110/partners",
+        baggrundfarve: "#A7B3CC" 
     }
 
 

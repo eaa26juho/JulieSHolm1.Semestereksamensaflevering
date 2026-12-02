@@ -25,32 +25,23 @@ function displayProducts(productsToDisplay) {
         productCard.className = "product-card";
         
         productCard.innerHTML = `
-        
-            <img src="${product.image}" alt="${product.title}" class="product-image">
-            
-            <div class="product-info">
-                <div style="background-color: ${product.baggrund};">
-                    <h3 class="product-title">${product.title}</h3>
-                    <p class="product-difficulty">${product.difficulty}</p>
+            <div style="background-color: ${product.baggrundfarve};">
 
-                    <div class="stjernediv">
-                        <article>
-                            <img src="andrebilleder/Star.svg" alt="stjerne">
-                        </article>
+                <img src="${product.image}" alt="${product.title}" class="product-image">
 
-                        <article>
-                            <p class="product-urating">${product.urating}</p>
-                        </article>
-                    </div>
-
-                    <br>
+                <div class="product-info">
+                    
                     <p class="product-ledighed">${product.ledighed}</p>
-                    <br>
-
-                    <p class="product-placering">${product.placering}</p>
-
+                
+                    <h3 class="product-title">${product.title}</h3>
+                    
+                    
 
                     <article class="sectiontag">    
+                        <article>
+                            <p class="product-category tag">${product.category}</p>
+                        </article>
+                    
                         <article class="game-tag">
                             <aside>
                             <p class="product-uminutter tag">${product.uminutter}</p>
@@ -60,21 +51,14 @@ function displayProducts(productsToDisplay) {
                             <p class="product-spillere tag">${product.spillere}</p>
                             </aside>
                         </article>
-                    
-                        <article>
-                            <p class="product-category tag">${product.category}</p>
-                        </article>
                     </article>
 
-                    <br>
-
-                    <p class="product-description">${product.description}</p>
-
-                    <br>
-
+            
                     <button class="product-bgg" onclick="window.open('${product.bgg}', '_blank')">BGG</button>
 
                     <button class="product-button" onclick="showProductDialog(${product.id})">Læs mere</button>
+
+                    <br>
 
                 </div>  
             </div>
@@ -96,6 +80,7 @@ const dialog = document.getElementById("product-dialog");
 // Åbner dialogen og udfylder felterne med det valgte produkt
 function showProductDialog(productId) {
     const product = products.find((p) => p.id === productId);
+    document.getElementById("dialog-baggrundfarve").style.backgroundColor = product.baggrundfarve;
     document.getElementById("dialog-ledighed").textContent =
         product.ledighed;
     document.getElementById("dialog-image").src = product.image;
