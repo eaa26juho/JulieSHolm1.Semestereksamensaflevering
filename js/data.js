@@ -8,7 +8,7 @@ const products = [
         description: "Spillet Hint, går ud på at fange det hint til et ord, som din holdkamarat forsøger at fortælle gennem nynne, mime, tale eller tegne.",
         minute: ["femogfyrre","tres"],
         uminutter: "45-60 min.", /*Dette er det visuelle og ikke det, der har en value*/
-        category: ["Samarbejdespil","Brætspil","Quizspil"],
+        category: ["Samarbejdespil","Quizspil"],
         rating: "6.5",
         urating: "6.6",
         player: ["fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -28,7 +28,7 @@ const products = [
         description: "Matador er et klassisk strategisk brætspil, hvor man køber grunde, bygger huse og hoteller og prøver at få de andre spillere til at gå fallit.",
         minute: ["tres"],
         uminutter: "60 min.",
-        category: ["Konkurrencespil","Brætspil","Strategispil"],
+        category: ["Konkurrencespil","Brætspil"],
         rating: "4.5",
         urating: "4.7",
         player: ["to","tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -85,7 +85,7 @@ const products = [
         description: "Flip 7 er et sjovt og hurtigt kortspil, som går ud på at tage chancer for at få flest muligt point. Man kan enten gemme sine point eller tage chance og prøve at få endnu flere point og opnå et flip 7.",
         minute: ["tredive"],
         uminutter: "20 min.",
-        category: ["Konkurrencespil","Kortspil","Chancespil"],
+        category: ["Kortspil","Chancespil"],
         rating: "7",
         urating: "7.2",
         player: ["tre","fire", "fem", "merefem"], /*KIG KOMMENTAR VED FØRSTE PRODUCT*/
@@ -123,7 +123,7 @@ const products = [
         description: "Backgammon er et strategisk spil, hvor målet er at flytte alle sine 15 brikker rundt på spillepladen og så dem hjem først. Det er terningerne, der bestemmer spillerens træk, men med strategi kan man sikre sig sejeren.",
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Strategispil>"],
+        category: ["Konkurrencespil","Strategispil>"],
         rating: "6.5",
         urating: "6.6",
         player: ["to"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -142,7 +142,7 @@ const products = [
         description: "HISTER er spillet der sætter gang i festen, og som tester din viden inden for over 100 års musik. Scan blot sangkortet, og lad musikken spille.",
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Quizspil>"],
+        category: ["Brætspil","Quizspil>"],
         rating: "7.5",
         urating: "7.5",
         player: ["to","tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -199,7 +199,7 @@ const products = [
         description: "Catan er et spændende brætspil, som leder op til konkurrence, handel og stategi i forhandlingen med de andre spillere. Spillerne skal planlægge øens ressourcer og byggerier og dermed blive den vindende spiller.",
         minute: ["tres","meretres"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Strategispil"],
+        category: ["Brætspil","Strategispil"],
         rating: "7",
         urating: "7.1",
         player: ["tre","fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -218,7 +218,7 @@ const products = [
         description: "Tegn og Gæt er et sjovt konkurrencespil, hvor man skiftes til at tegne et ord og få holdkamaraterne til at gætte ordene. Gennem ja/nej spørgsmål skal holdet finde frem til ordene og først komme i mål for at sikre sig sejreren.",
         minute: ["tredive","femogfyrre","tres"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30-60 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Samarbejdespil","Quizspil"],
+        category: ["Konkurrencespil","Samarbejdespil"],
         rating: "5.5",
         urating: "5.4",
         player: ["fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -237,7 +237,7 @@ const products = [
         description: "Alias er et sjovt spil, hvor man i hold har til mål at forklare og gætte så mange ord som muligt. Ordene skal forklares med andre ord uden at man må bruge dele af selve det ord, som man skal gætte.",
         minute: ["tres"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "60 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Quizspil"],
+        category: ["Brætspil","Quizspil"],
         rating: "6",
         urating: "6",
         player: ["fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -256,7 +256,7 @@ const products = [
         description: "Pandemic er et statetisk samarbejdesspil, som går ud på, at man er del af en internationel epidemiologisk task force, og skal finde 4 dødbringende pandemier i skak, og samtidig søge efter en behandling, der virker og kan kurere pandemien.",
         minute: ["femogfyrre"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "45 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Samarbejdespil","Brætspil","Strategispil"],
+        category: ["Samarbejdespil","Strategispil"],
         rating: "7.5",
         urating: "7.5",
         player: ["to","tre","fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -294,7 +294,7 @@ const products = [
         description: "Blackjack er et kendt og sjovt kortspil, som ligger op til konkurrence og ikke mindst også chancer. Det gælder om, at komme så tæt på 21 som muligt, men også uden at gå over.",
         minute: ["femten","tyve","tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "10-30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Konkurrencespil","Chancespil","Kortspil"],
+        category: ["Chancespil","Kortspil"],
         rating: "6",
         urating: "6",
         player: ["to","tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -389,7 +389,7 @@ const products = [
         description: "Skak er et strategisk brætspil for to, som går ud på at sætte modstanderens konge i skakmat og vinde spillet. Det gælder om, at man skal tænke flere træk frem og beskytte sin egen konge for ikke at tabe spillet.",
         minute: ["tredive","femogfyrre","tres","meretres"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30+ min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Strategispil"],
+        category: ["Brætspil","Strategispil"],
         rating: "4.5",
         urating: "4.5",
         player: ["to"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -427,7 +427,7 @@ const products = [
         description: "Bezzerwizzer er et quizspil, hvor det går ud på at udfordre i 20 forskellige kategorier. Spillet handler om, at man skal være god til paratviden samt strategi, for at kunne udfordre dine modstandere og vende spillet til din fordel.",
         minute: ["femogfyrre"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "45 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Quizspil"],
+        category: ["Brætspil","Quizspil"],
         rating: "6.5",
         urating: "6.7",
         player: ["to","tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -465,7 +465,7 @@ const products = [
         description: "Spillet “Meyer” er et sjovt og underholdende terningespil, som går ud på, at man skal slå højere kombinationer af to terninger end den forrige spiller, hvor man enten kan være ærlig eller taktisk og snyde sig frem til sejerne.",
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Konkurrencespil","Quizspil","Brætspil"],
+        category: ["Konkurrencespil","Chancespil"],
         rating: "7",
         urating: "7",
         player: ["to","tre","fire","fem","tres","meretres"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -503,7 +503,7 @@ const products = [
         description: "Poker er et velkendt og strategisk spil, hvor målet er at vinde puljen med spillernes indsatser. Spillerne skal satse og bluffe i spillets runder indtil de andre spillere har foldet, eller kortene vises, og man ender med at være den vindende spiller.",
         minute: ["tres"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "60 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Kortspil","Konkurrencespil","Chancespil","Strategispil"],
+        category: ["Chancespil","Strategispil"],
         rating: "6.5",
         urating: "6.7",
         player: ["to","tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -522,7 +522,7 @@ const products = [
         description: "Partners Duo er en udgave af det velkendte Partners spil, som egner sig til to spillere. Målet er som i det originale Partners spil, at få alle sine brikker fra startområdet rundt på banen og til sidst i mål. ",
         minute: ["femten","tyve","femogfyrre"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "15-45 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Samarbejdespil","Strategispil"],
+        category: ["Brætspil","Konkurrencespil"],
         rating: "6.5",
         urating: "6.6",
         player: ["to"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -541,7 +541,7 @@ const products = [
         description: "Partners Plus er en udgave af det velkendte Partners spil, og som egner sig til 6 spillere. Spillet leder op til strategi, hvor man i samarbejde med en anden spillere om få ens brikker rundt på pladen og til sidst i huset. ",
         minute: ["femogfyrre","tres"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "45-60 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Samarbejdespil","Strategispil"],
+        category: ["Brætspil","Samarbejdespil"],
         rating: "6",
         urating: "6.1",
         player: ["seks"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -560,7 +560,7 @@ const products = [
         description: "Twister er et sjovt spil, hvor det gælder om at bruge sin smidighed til at sikre sig sejreren. Perfekt til en sjov eftermiddag med vennerne, hvor man kommer tæt på hinanden og får grinet en masse af de sjove positioner.",
         minute: ["femten"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "10 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil"],
+        category: ["Konkurrencespil"],
         rating: "5",
         urating: "5",
         player: ["to","tre","fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -579,7 +579,7 @@ const products = [
         description: "Spillet Codenames går ud på, at man i hold skal matche de udlagte kort med associationer fra holdets spilleder. Men pas på, spillet lægger også op til at man med et forkert gæt kan tabe hele spillet!",
         minute: ["femten"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "15 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Chancespil","Samarbejdespil","Strategispil"],
+        category: ["Samarbejdespil","Quiz"],
         rating: "7.5",
         urating: "7.5",
         player: ["to","tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -598,7 +598,7 @@ const products = [
         description: "Det Dårlige Selskab er et humoristisk og upolitisk selskabsspil, hvor skæve svar og vilde kombinationer skaber masser af grin og hygge. Målet med spillet er at finde det sjoveste svar og samle på flest muligt point.",
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Quizspil","Konkurrencespil","Drukspil"],
+        category: ["Konkurrencespil","Drukspil"],
         rating: "6",
         urating: "6.2",
         player: ["tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -617,7 +617,7 @@ const products = [
         description: "Sequence har til formål, at danne rækker af fem jetoner på spillepladen. Her bruger man sine kort taktisk, hvor man blokerer for modstanderne, og samtidig samarbejder med ens hold for at vinde spillet.",
         minute: ["tyve","tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "10-30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Strategispil"],
+        category: ["Brætspil","Konkurrencespil"],
         rating: "6",
         urating: "6.2",
         player: ["to","tre","fire","fem","merefem"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
@@ -636,7 +636,7 @@ const products = [
         description: "Partners er et sjovt, spændende og strategisk brætspil, som leder op til samarbejde for sammen at sikre sig sejreren. Med 4 kort i hver runde, gælder det om at bevæge sig rundt på pladen og få sine brikker ind i hus. ",
         minute: ["tredive"], /*Dette er de rigtige antal minutter og er det som har value og bruges til filtrering*/
         uminutter: "30 min.", /*Dette er til det visuelle på UI-cards*/
-        category: ["Brætspil","Konkurrencespil","Samarbejdespil","Strategispil"],
+        category: ["Brætspil","Samarbejdespil"],
         rating: "6",
         urating: "6",
         player: ["fire"], /*Dett er DE RIGTIGE tal, som er den value, der bruges i java-script og html*/
