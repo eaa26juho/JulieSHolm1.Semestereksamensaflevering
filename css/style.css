@@ -1257,22 +1257,126 @@ dialog::backdrop {
 
 
 
-/* Responsive design */
+/* Responsive design (til telefon) gældende for, når en mac skærm er så lide i breden som muligt*/
 @media (max-width: 768px) {
+    
+
+    /* ----------- Logo ----------- */
+
+    .logo{
+        margin-left:-500px;
+        margin-top:-10px;
+    }
+    
+
+
+
+    /* ----------- Link til google maps ----------- */
+
+    .placering{
+        font-size:10px;
+        margin-left:150px;
+        margin-top:-50px;
+    }
+
+    .placering img{
+        width: 20px;
+    }
+  
+
+    /* ----------- Link til google maps ----------- */
+
+    .forsideknap{
+        margin-left:350px;
+        font-size:14px;
+        padding:14px
+    }
+    
+
+
+    /* ----------- Spiloversigt skrift ----------- */
+
+    header h1{
+        font-size:65px;
+    }
+
+
+
+
+
+    /* ----------- Filtrer spil overlay ----------- */
+
     .filter-panel {
         width: 100%;
         right: -100%;
     }
 
+
+    
+
+    /* ----------- Filtrer knap ----------- */
+
+    .filter-button{
+        margin-left:-240px;
+        max-width: 340px;
+    }
+
+
+    /* ----------- Sorter efter knappen ----------- */
+
+    .predefined-select{
+        margin-right:540px;
+        max-width: 220px;
+        margin-bottom: -55px;
+    }
+
+
+
+
+    /* ----------- Søg efter spil input ----------- */
+
+    #search-input{
+        max-width: 400px;
+    }
+
+
+
+
+
+
+
+
     .search-container {
         max-width: 100%;
     }
 
+
+
+
     .products-container {
-        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
         gap: 20px;
     }
+
+
+
+
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 @media (max-width: 480px) {
     .products-container {
@@ -1289,6 +1393,12 @@ dialog::backdrop {
         width: 100%;
     }
 }
+
+
+
+
+
+
 
 /* Animation for slide-in */
 @keyframes slideIn {
