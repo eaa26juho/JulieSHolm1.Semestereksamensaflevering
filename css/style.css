@@ -44,6 +44,7 @@ body {
     max-width: 1200px;
     margin: 0 auto;
     padding: 20px;
+    background-color: none;
 }
 
 /* Header */
@@ -95,12 +96,17 @@ header h1 {
     width: 20px;
     height: auto;
     margin-right: 10px;
+    background-color: none;
 }
 
 .placering a{
     display: flex;
+    background-color: none;
 }
 
+.placering h3{
+    background-color: none;
+}
 
 
 
@@ -120,6 +126,8 @@ header h1 {
     height: auto;
     margin-left: -1300px;
     position: sticky;
+    background-color: none;
+    margin-top:20px;
 }
 
 
@@ -137,11 +145,13 @@ header h1 {
     border:none;
     background-color: var(--logofarve);
     position: absolute;
+    z-index: 5;
 }
 
 .forsideknap a{
     text-decoration: none;
     color:var(--background-color);
+    background-color: none;
 }
 
 
@@ -765,11 +775,11 @@ header h1 {
 
 
 #dialog-baggrundfarve {
-    width: 1080px;
+    width: 1250px;
     height: 2100px;
     z-index: 0;
     margin-top:-500px;
-    margin-left:-100px;
+    margin-left:-200px;
 }
 
 
@@ -838,14 +848,13 @@ header h1 {
 #dialog-ledighed{
     font-size:20px;
     z-index:auto;
-    margin-top:-85px;
     background: var(--ledighed);
     color: var(--morkebrun);
     max-width: 500px;
     text-align: center;
     align-items: center;
-    margin-left: 700px;
-    margin-top: 30px;
+    margin-left: 590px;
+    margin-top: -100px;
     position: absolute;
     border-radius: 15px;
     padding-left: 30px;
@@ -867,7 +876,7 @@ header h1 {
     z-index:0;
     position:absolute;
     margin-top: -320px;
-    margin-left: 260px;
+    margin-left: 245px;
     border-radius: 15px;
     padding-left: 15px;
     padding-right: 15px;
@@ -1016,7 +1025,7 @@ header h1 {
     transition: var(--transition);
     font-weight: 600;
     margin: 0 auto;
-    margin-left:190px;
+    margin-left:170px;
     border-radius: 20px;
     font-size:20px;
 }
@@ -1027,7 +1036,7 @@ header h1 {
     /* baggrundsfarve for "vis mere" */
     align-items: center;
     text-align: center;
-    margin-left:190px;
+    margin-left:170px;
     border-radius: 20px;
 }
 
@@ -1116,7 +1125,7 @@ dialog {
     /* afrundede kanter */
     box-shadow: 0 10px 30px var(--shadow);
     padding: 0;
-    width: 1000px;
+    width: 850px;
     background-color: none;
 }
 
@@ -1139,9 +1148,10 @@ dialog::backdrop {
     font-size: 60px;
     color: var(--morkebrun);
     font-family: Hiragino Kaku Gothic Std;
-    padding-bottom: -20px;
     text-align: center;
-    margin-top:-1900px;
+    margin-top:-150px;
+    position: relative;
+    margin-left:10px,
 }
 
 .dialog-content p {
@@ -1159,7 +1169,7 @@ dialog::backdrop {
 
 #dialog-rating{
     align-items: center;
-    margin-top:830px;
+    margin-top:80px;
 }
 
 
@@ -1168,8 +1178,8 @@ dialog::backdrop {
 
 #dialog-difficulty{
     font-size:25px;
-    margin-left:730px;
-    margin-top:150px;
+    margin-left:630px;
+    margin-top:30px;
     background-color: var(--filtreringoverlay);
     width: 170px;
     padding-left:20px;
@@ -1215,9 +1225,10 @@ dialog::backdrop {
     width: 50%;
     height: auto;
     border-radius: 12px;
-    margin-left: 250px;
-    margin-top:-1540px;
-    position: absolute;
+    margin-left: 220px;
+    margin-top:-1600px;
+    position: relative;
+    padding-bottom: 200px;
 }
 
 
@@ -1226,7 +1237,7 @@ dialog::backdrop {
 
 
 .qrkode-image{
-    margin-left:750px;
+    margin-left:700px;
     width: 120px;
 }
 
@@ -1349,7 +1360,6 @@ dialog::backdrop {
 }
 
 .dialog-actions {
-    margin-top: 30px;
 }
 
 .luk{
@@ -1359,7 +1369,8 @@ dialog::backdrop {
     border-radius: 40px;
     padding: 10px;
     z-index:10000;
-    position:absolute;
+    position:relative;
+    margin-top:-270px;
 
 }
 

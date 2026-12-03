@@ -38,7 +38,7 @@ body{
     width: 80px;
     height: auto;
     margin-left: 37px;
-    margin-top:22px;
+    margin-top:42px;
     position: sticky;
 }
 
@@ -103,6 +103,7 @@ body{
     border: none;
     background-color: var(--background-color);
     position: relative;
+    margin-top:-20px;
 }
 
 .placering img {
@@ -120,7 +121,7 @@ body{
 
 
 .udforsk{
-    font-size: 50px;
+    font-size: 60px;
     color:var(--morkebrun);
     font-family: Hiragino Kaku Gothic Std;
     text-align: center;

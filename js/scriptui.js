@@ -86,11 +86,10 @@ function showProductDialog(productId) {
     document.getElementById("dialog-image").src = product.image;
     document.getElementById("dialog-title").textContent = product.title;
     document.getElementById("dialog-placering").textContent = product.placering;
-    document.getElementById("dialog-description").textContent = product.description;
-    document.getElementById("dialog-difficulty").textContent = product.difficulty;
     const ratingStars =
         "★".repeat(product.rating) + "☆".repeat(10 - product.rating);
     document.getElementById("dialog-rating").textContent = ratingStars;
+    document.getElementById("dialog-description").textContent = product.description;
     dialog.showModal(); // åbner som modal med baggrundsdæmpning
     document.getElementById("dialog-regler").textContent = product.regler;
     document.getElementById("dialog-qrkode").src = product.qrkode;
