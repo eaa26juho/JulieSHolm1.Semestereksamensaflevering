@@ -1259,7 +1259,17 @@ dialog::backdrop {
 
 /* Responsive design (til telefon) gældende for, når en mac skærm er så lide i breden som muligt*/
 @media (max-width: 768px) {
-    
+
+
+
+    #dialog-title{
+        font-size:10px;
+    }
+
+
+
+
+    /* DETTE HANDLER OM PRODUKT-KORTENE OG DE KORT, SOM IKKE ER KLIKKET PÅ */
 
     /* ----------- Logo ----------- */
 
@@ -1284,6 +1294,9 @@ dialog::backdrop {
     }
   
 
+
+
+
     /* ----------- Link til google maps ----------- */
 
     .forsideknap{
@@ -1294,12 +1307,12 @@ dialog::backdrop {
     
 
 
+
     /* ----------- Spiloversigt skrift ----------- */
 
     header h1{
         font-size:65px;
     }
-
 
 
 
@@ -1322,6 +1335,8 @@ dialog::backdrop {
     }
 
 
+
+
     /* ----------- Sorter efter knappen ----------- */
 
     .predefined-select{
@@ -1339,12 +1354,16 @@ dialog::backdrop {
         max-width: 400px;
     }
 
+    .products-container{
+        max-width: 550px;
+        margin-left:10px;
+        position: relative;
 
+    }
 
-
-
-
-
+    .product-image{
+        margin-left:-260px;
+    }
 
     .search-container {
         max-width: 100%;
@@ -1353,6 +1372,8 @@ dialog::backdrop {
 
 
 
+    /* ----------- Produkterne inden de er klikket på ----------- */
+
     .products-container {
         gap: 20px;
     }
@@ -1360,6 +1381,210 @@ dialog::backdrop {
 
 
 
+    /* ----------- Titlen på spillene ----------- */
+
+    .product-title{
+        position: absolute;
+        margin-left:280px;
+        margin-top:-250px;
+    }
+
+
+
+
+    /* ----------- Ledighed ----------- */
+    .product-ledighed{
+        position: absolute;
+        margin-left:400px;
+    }
+
+
+
+
+    /* ----------- Atributterne ----------- */
+
+    .product-category{
+        margin-top:-200px;
+        margin-left: 210px;
+        font-size:15px;
+    }
+
+
+    .product-uminutter{
+        margin-left:190px;
+    }
+
+
+
+    
+    /* ----------- Knapperne i bunden af produkt-kortene ----------- */
+    
+    .product-bgg{
+        position: absolute;
+        margin-top:80px;
+        margin-left:5px;
+    }
+
+    .product-bgg:hover{
+        position: absolute;
+        margin-top:80px;
+        margin-left:5px;
+    }
+
+
+    .product-button{
+        position: relative;
+        margin-top:80px;
+        margin-left:340px;
+    }
+
+    .product-button:hover{
+        position: relative;
+        margin-top:80px;
+        margin-left:340px;
+    }
+
+
+
+
+
+
+
+    /* DETTE HANDLER OM DIALOG-KORTENE (ER NÅR MAN HAR KLIKKET PÅ ET SPIL) */
+
+
+    #dialog-description{
+        font-size:20px;
+        padding:-100px;
+        max-width: 500px;
+
+    }
+
+
+
+
+
+
+
+
+
+    /* ----------- Baggrundsfarven ----------- */
+    
+    #dialog-baggrundfarve{
+        width: 750px;
+    }
+
+
+
+
+    /* ----------- Ledighed ----------- */
+
+    #dialog-ledighed{
+        margin-left:400px;
+        font-size:20px;
+    }
+
+
+
+
+    /* ----------- Ledighed ----------- */
+
+    #dialog-difficulty{
+        margin-left:350px;
+        position: relative;
+        font-size:18px;
+        margin-top:-20px;
+    }
+
+
+    /* ----------- Billede ----------- */
+
+    #dialog-image{
+        width: 350px;
+        margin-left:100px;
+        margin-top:-1700px;
+    }
+
+
+    /* ----------- Title ----------- */
+
+    #dialog-title{
+        margin-top:-190px;
+        position: relative;
+        font-size: 45px;
+    }
+
+
+
+
+    /* ----------- Rating ----------- */
+
+    #dialog-rating{
+        position: relative;
+        margin-top:-60px;
+    }
+
+
+
+    /* ----------- Atributterne ----------- */
+
+    .attributter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+
+    #dialog-category,
+    #dialog-uminutter,
+    #dialog-spillere {
+        margin: 0;
+        font-size:13px;
+    }
+
+
+
+
+    /* ----------- Qr-kode ----------- */
+
+    #dialog-qrkode{
+        position: absolute;
+    }
+
+
+    #dialog-regler{
+        padding-left:-100px;
+    }
+
+    .qrkode-image{
+        margin-left:300px;
+    }
+
+
+
+
+
+
+    /* Overlay */
+    .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+        padding-left:20px;
+    }
+
+    .overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
 
 
 
@@ -1483,13 +1708,6 @@ dialog::backdrop {
     margin-top:-270px;
 
 }
-
-
-
-
-
-
-
 
 
 
