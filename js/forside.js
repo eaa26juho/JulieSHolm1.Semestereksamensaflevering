@@ -1,5 +1,28 @@
 
 
+
+function hideUnhide(id) {
+    const p1 = document.getElementById(id);
+    if (getComputedStyle(p1).display === "none") {
+        p1.style.display = "block";
+    } else {
+        p1.style.display = "none";
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 const products = [
     
     {

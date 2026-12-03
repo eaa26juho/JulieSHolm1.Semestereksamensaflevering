@@ -860,11 +860,35 @@ dialog::backdrop {
 
 
 
+/* Burgermenu overlay */
 
 
 
 
+.burgeroverlay{
+    position: absolute;
+    background-color: var(--filtreringoverlay);
+    max-width: 900px;
+}
 
+#paragraph1{
+    background-color: var(--filtreringoverlay);
+    gap:200px;
+}
+
+
+.indhold{
+    display:flex;
+    gap: 200px;
+    font-size:50px;
+    padding-left:20px;
+    max-width: 700px;
+    border-radius: 20px;
+}
+
+.indhold img{
+    width: 90px;
+}
 
 
 
