@@ -25,7 +25,7 @@
     --ledighed: #F7E497;
     --transition: all 0.3s ease;
     --kant: #D3CCC2;
-    --shadow:#470d0d79;
+    --shadow: 0 2px 10px rgba(32, 0, 0, 0.595);
 }
 
 
@@ -54,7 +54,7 @@ body{
     font-family: Hiragino Kaku Gothic Std;
     text-align: left;
     padding-left:50px;
-    padding-top:100px;
+    position: relative;
 }
 
 
@@ -128,48 +128,124 @@ body{
 }
 
 
+.profil{
+    font-size: 30px;
+    color:var(--background-color);
+    font-family: Hiragino Kaku Gothic Std;
+    text-align: center;
+    margin-top:90px;
+    background-color: var(--logofarve);
+    max-width: 800px;
+    padding:20px;
+    border-radius: 30px;
+    margin-left: 320px;
+}
+
+
+
+
+
+
+
 
 
 
 /* Slideshow af billeder/kategorikort */
 
-.container{
+.container1{
     max-width: 100%;
     height: 100%;
     margin-top:15px;
 }
 
-.slider{
+.slider1{
+    display:flex;
+    overflow-x:auto;
+    gap:30px;
+    scroll-behavior:smooth;
+}
+
+.slider1 img{
+    width: 440px;
+    z-index: 10;
+    margin-top:50px;
+}
+
+
+.slider1 img:hover{
+    width: 450px;
+    transition: 0.5s ease;
+    margin-top:0px;
+    shadow: var(--shadow);
+}
+
+
+.slider-nav1{
+    display:flex;
+    position:absolute;
+    z-index:1;
+}
+
+.slider-wrapper1{
+    margin-top:20px;
+}
+
+
+
+
+
+
+
+
+
+/* Slideshow af events */
+
+.container2{
+    max-width: 100%;
+    height: 100%;
+    margin-top:15px;
+    padding-bottom: 150px;
+}
+
+.slider2{
     display:flex;
     overflow-x:auto;
     gap:25px;
     scroll-behavior:smooth;
 }
 
-.slider img{
-    width: 500px;
+.slider2 img{
+    width: 600px;
     z-index: 10;
-    margin-top:50px;
+    margin-top:20px;
 }
 
 
-.slider img:hover{
-    width: 500px;
+.slider2 img:hover{
+    width: 650px;
     transition: 0.5s ease;
     margin-top:0px;
-    box-shadow: var(--shadow);
 }
 
 
-.slider-nav{
+.slider-nav2{
     display:flex;
     position:absolute;
     z-index:1;
 }
 
-.slider-wrapper{
+.slider-wrapper2{
     margin-top:20px;
 }
+
+
+
+
+
+
+
+
+
 
 
 
@@ -182,8 +258,8 @@ body{
     display: block;
     width: 100%;
     height: auto;
-    padding-top: 40px;
-
+    padding-top: 0px;
+    padding-bottom: 20px;;
 }
 
 footer {
@@ -214,10 +290,570 @@ footer {
 
 
 
+/* --------------- Styling af favoritterne --------------- */
 
 
 
 
+
+#dialog-close {
+    background-color: var(--searchbar);
+    color: var(--spilnavn);
+    padding: 10px 20px;
+    outline: none;
+    border: none;
+    transition: var(--transition);
+    display: flex;
+    justify-content: flex-end;
+    font-family: Hiragino Maru Gothic Pro;
+    font-size:25px;
+    z-index:-5;
+}
+
+#dialog-close:hover {
+    background-color: var(--sekundærsearchbar);
+    color: var(--spilkort);
+}
+
+
+
+/* Overlay */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+}
+
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+
+
+
+#product-dialog{
+    background-color: none;
+    border-radius: 50px;
+    padding-top:300px;
+}
+
+
+/* Produkter container */
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+    justify-content: center;
+    padding-top:-100px;
+}
+
+
+
+
+
+/* Produkt kort */
+.product-card {
+    /* spilkort baggrund */
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border-radius: 10px;
+}
+
+.product-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(86, 61, 35, 0.633);
+}
+
+.product-image {
+    width: 300px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-left:80px;
+    
+}
+
+.product-info {
+    padding: 20px;
+    color: var(--sort);
+    /* titel og antal minutter */
+    font-size: 20px;
+}
+
+
+
+
+
+.stjernediv img{
+    width: 20px;
+    margin-top:5px;
+}
+
+
+.stjernediv{
+    display:flex;
+    gap:20px;
+    max-width:auto;
+    text-align: center;
+    align-items: center;
+    position:relative;
+    max-width: 150px;
+    margin-left:110px;
+    padding-left:30px;
+    border: 1 solid var(--morkebrun);
+}
+
+
+
+.product-urating{
+    font-family:Hiragino Maru Gothic Pro;
+    font-size:16px;
+    margin-top:0px;
+}
+
+
+
+/* Titlen på spillet */
+.product-title {
+    font-size: 25px;
+    font-weight: 200;
+    /* tykkelsen på font */
+    margin-bottom: 10px;
+    color: var(--sort);
+    /* farven på spilnavnet */
+    font-family:Hiragino Kaku Gothic Std;
+    align-items: center;
+    text-align: center;
+}
+
+
+
+/* Informationer i 3 kolonner om kategori, tid, antal personer  */
+
+
+
+.game-tag {
+    display: flex;
+    gap: 10px;
+    position: relative;
+    margin-left:100px;
+}
+
+.tag {
+    border-radius: 8px;
+    background-color: var(--filtreringoverlay);
+    /* afrundede kanter til de 3 kolonner */
+    padding: 13px 15px;
+    /* padding afstanden for teksten inde i de 3 kolonner */
+    font-family: Hiragino Maru Gothic Pro;
+    font-size: 10px;
+    /* tekststørrelsen inde i de 3 kolonner */
+    color: var(--morkebrun);
+    border-radius: 25px;
+}
+
+
+
+
+#dialog-baggrundfarve {
+    width: 1100px;
+    height: 2100px;
+    z-index: 0;
+    margin-top:-700px;
+    margin-left:-100px;
+}
+
+
+
+
+
+
+
+/* ATTRIBUTTERNE til når du har klikket på spil */
+
+
+.attributter{
+    display:flex;
+    gap:-300px;
+    justify-content: center;
+    margin-top:50px;
+}
+
+
+
+#dialog-category{
+    font-size:20px;
+    max-width: 500px;
+    margin:20px;
+    border: 3px solid var(--morkebrun);
+    border-radius: 30px;
+    padding-left:30px;
+    padding-right:30px;
+    padding-top:15px;
+    padding-bottom:15px;
+
+}
+
+#dialog-uminutter{
+    font-size:20px;
+    max-width: 500px;
+    margin:20px;
+    border: 3px solid var(--morkebrun);
+    border-radius: 30px;
+    padding-left:30px;
+    padding-right:30px;
+    padding-top:15px;
+    padding-bottom:15px;
+}
+
+#dialog-spillere{
+    font-size:20px;
+    max-width: 500px;
+    margin:20px;
+    border: 3px solid var(--morkebrun);
+    border-radius: 30px;
+    padding-left:30px;
+    padding-right:30px;
+    padding-top:15px;
+    padding-bottom:15px;
+}
+
+
+
+
+/* Dette handler om ledighed (reserveret eller optaget) */
+
+#dialog-ledighed{
+    font-size:20px;
+    z-index:auto;
+    margin-top:-85px;
+    background: var(--ledighed);
+    color: var(--morkebrun);
+    max-width: 500px;
+    text-align: center;
+    align-items: center;
+    margin-left: 700px;
+    margin-top: 30px;
+    position: absolute;
+    border-radius: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-family: Hiragino Maru Gothic Pro;
+    font-size:40px;
+    border-radius:30px;
+}
+
+.product-ledighed{
+    font-size:20px;
+    background: var(--ledighed);
+    color: var(--morkebrun);
+    max-width: 300px;
+    text-align: center;
+    align-items: center;
+    z-index:0;
+    position:absolute;
+    margin-top: -320px;
+    margin-left: 260px;
+    border-radius: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    font-family: Hiragino Maru Gothic Pro;
+}
+
+
+
+
+
+#dialog-description{
+    margin-top:-10px;
+}
+
+
+
+/* Dette handler om de visuelle minutter brugt til UI-cards */
+
+.product-uminutter{
+    font-size: 13px;
+    padding:auto;
+    margin:auto;
+    color: var(--dark-gray);
+    background-color: var(--light-gray);
+    border-radius: 20px;
+    margin: 0 auto;
+    max-width: 130px;
+    align-items: center;
+    text-align: center; 
+}
+
+
+/* Dette handler om de visuelle antal spillere brugt til UI-cards */
+
+.product-spillere{
+    font-size: 13px;
+    padding:auto;
+    margin:auto;
+    color: var(--dark-gray);
+    background-color: var(--light-gray);
+    border-radius: 20px;
+    margin: 0 auto;
+    max-width: 100px;
+    align-items: center;
+    text-align: center; 
+    margin-right:-50px;
+}
+
+
+
+.product-description {
+    color: var(--dark-gray);
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    font-family: Hiragino Maru Gothic Pro;
+    padding:20px;
+
+}
+
+/* PRODUKTKORT, TIDSANGIVELSE, */
+.product-meta {
+    font-family: 'josefin-sans', sans-serif;
+    font-size: 1.2rem;
+    font-weight: normal;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+
+}
+
+
+
+
+
+
+/* Dette var brugt til category, men er slettet, for at se om det gjorde, så den opførede sig som de andre 2 attributter */
+.product-category {
+    font-size: 17px;
+    color: var(--dark-gray);
+    background-color: var(--light-gray);
+    border-radius: 20px;
+    margin: 0 auto;
+    max-width: 365px;
+    align-items: center;
+    text-align: center;
+    margin-right:0px;
+    font-family:Hiragino Maru Gothic Pro;
+} 
+
+
+.product-rating {
+    color: #030303;
+    font-size: 30px;
+    text-align: center;
+    align-items: center;
+}
+
+
+
+
+
+
+/* Knapperne (læs mere og BGG) i bunden af et card inden man hat trykket */
+
+
+/* Læs mere knappen */
+
+.product-button {
+    width: 100%;
+    max-width: 180px;
+    padding: 10px;
+    background-color: var(--filtreringoverlay);
+    /* baggrundsfarve for "vis mere" */
+    color: var(--morkebrun);
+    /* farveskritvning for "vis mere" */
+    border: none;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 600;
+    margin: 0 auto;
+    margin-left:190px;
+    border-radius: 20px;
+    font-size:20px;
+}
+
+/* Spilkort "læs-mere" knap */
+.product-button:hover {
+    background-color: var(--logofarve);
+    /* baggrundsfarve for "vis mere" */
+    align-items: center;
+    text-align: center;
+    margin-left:190px;
+    border-radius: 20px;
+}
+
+.product-bgg{
+    border:none;
+    background-color: var(--filtreringoverlay);
+    padding:20px;
+    padding-top:10px;
+    padding-bottom: 10px;
+    border-radius:20px;
+    position: absolute;
+    font-family:Hiragino Maru Gothic Pro;
+    margin-top:2px;
+    color: var(--morkebrun);
+}
+
+.product-bgg:hover{
+    border:none;
+    background-color: var(--logofarve);
+    padding:20px;
+    padding-top:10px;
+    padding-bottom: 10px;
+    border-radius:20px;
+    position: absolute;
+    margin-top:2px;
+    color: var(--morkebrun);
+}
+
+
+
+
+
+dialog {
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+    /* afrundede kanter */
+    box-shadow: 0 10px 30px var(--shadow);
+    padding: 0;
+    width: 1000px;
+    background-color: none;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Dialog indhold, tidsangivelse - fx "45 minutter" */
+.dialog-content {
+    padding: 20px;
+    color: var(--spilnavn);
+    font-size: 1.2rem;
+    font-family: 'josefin-sans', sans-serif;
+    font-weight: 600;
+    position: relative;
+}
+
+/* Popup dialog indhold */
+.dialog-content h2 {
+    /*margin-bottom: none;*/
+    font-size: 60px;
+    color: var(--morkebrun);
+    font-family: Hiragino Kaku Gothic Std;
+    padding-bottom: -20px;
+    text-align: center;
+    margin-top:-1000px;
+}
+
+.dialog-content p {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    /* afstanden mallem undertekst og tidsangivelse */
+    font-family: Hiragino Maru Gothic Pro;
+    color: var(--sort);
+    margin:100px;
+    line-height: 2;
+}
+
+
+
+#dialog-rating{
+    align-items: center;
+    margin-top:80px;
+}
+
+
+
+
+
+#dialog-difficulty{
+    font-size:25px;
+    margin-left:730px;
+    margin-top:150px;
+    background-color: var(--filtreringoverlay);
+    width: 170px;
+    padding-left:20px;
+    padding-right:20px;
+    text-align: center;
+    border-radius: 30px;
+    position: absolute;
+}
+
+
+
+
+
+
+
+
+
+
+/* Placering for trykket på kort */
+
+#dialog-placering{
+    color:var(--morkebrun);
+    font-family:Hiragino Kaku Gothic Std;
+    text-align: center;
+    margin-top:30px;
+}
+
+
+
+
+
+#dialog-image {
+    display: block;
+    width: 50%;
+    height: auto;
+    border-radius: 12px;
+    margin-left: 250px;
+    margin-top:-1500px;
+    position: absolute;
+}
+
+
+
+
+
+
+.qrkode-image{
+    margin-left:750px;
+    width: 120px;
+}
+
+
+#dialog-regler{
+    font-size: 20px;
+    margin-top:-80px;
+    z-index:0;
+}
 
 
 
