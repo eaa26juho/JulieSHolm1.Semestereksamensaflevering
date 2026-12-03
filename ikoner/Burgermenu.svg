@@ -1,4 +1,3 @@
-<svg width="485" height="485" viewBox="0 0 485 485" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="485" height="485" rx="75.7292" fill="#FFFCF7"/>
-<path d="M60.625 101.042H141.458H424.375M60.625 242.5H383.958H424.375M60.625 383.958H101.042H424.375" stroke-width="30.2917" stroke-linecap="round" stroke="black"/>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 5H7H21M3 12H19H21M3 19H5H21" stroke-width="2" stroke-linecap="round" stroke="black"/>
 </svg>
