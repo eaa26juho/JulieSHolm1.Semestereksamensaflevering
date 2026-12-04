@@ -338,7 +338,7 @@ header h1 {
     font-size: 2rem;
     cursor: pointer;
     transition: var(--transition);
-    padding: 5px;
+    padding: 2px;
 }
 
 .close-button:hover {
