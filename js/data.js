@@ -9,7 +9,7 @@ const products = [
         description: "Spillet Hint, går ud på at fange det hint til et ord, som din holdkamarat forsøger at fortælle gennem nynne, mime, tale eller tegne.",
         minute: ["femogfyrre","tres"],
         uminutter: "45-60 min.", /*Dette er det visuelle og ikke det, der har en value*/
-        tid: 15,
+        tid: 30,
         category: ["Samarbejdespil","Quizspil"],
         rating: "6.5",
         urating: "6.6",
@@ -30,7 +30,7 @@ const products = [
         description: "Matador er et klassisk strategisk brætspil, hvor man køber grunde, bygger huse og hoteller og prøver at få de andre spillere til at gå fallit.",
         minute: ["tres"],
         uminutter: "60 min.",
-        tid: ["10","20"],
+        tid: 60,
         category: ["Konkurrencespil","Brætspil"],
         rating: "4.5",
         urating: "4.7",

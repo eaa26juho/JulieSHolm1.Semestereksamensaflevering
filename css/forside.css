@@ -891,8 +891,9 @@ dialog::backdrop {
 
 
 .burgeroverlay{
-    position: relative;
+    position: absolute;
     visibility: hidden;
+    position: absolute;
 }
 
 #paragraph1{
@@ -900,16 +901,20 @@ dialog::backdrop {
     gap:10px;
     border-radius: 5px;
     z-index: 30;
-    margin-left:690px;
+    margin-left:760px;
     max-width: 9000px;
     position: absolute;
     padding-left:50px;
     padding-right:50px;
     padding-top:70px;
     padding-bottom:70px;
-    border-radius: 40px;
+    border-radius: 10px;
     display: flex;
     flex-direction: column;
+    background-color: var(--filtreringoverlay);
+    z-index: 999;
+    transition: var(--transition);
+    box-shadow:  -5px 10px 18px #54525290;
 }
 
 

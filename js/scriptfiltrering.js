@@ -24,8 +24,8 @@ function filtrerProdukter() {
     const players = Array.from(document.querySelectorAll('input[name="player"]:checked')).map(cb => cb.value);
     const minutes = Array.from(document.querySelectorAll('input[name="minute"]:checked')).map(cb => cb.value);
     const rating = Array.from(document.querySelectorAll('input[name="rating"]:checked')).map(cb => cb.value);
-    // const minTid = parseFloat(document.getElementById('min-Tid').value);
-    // const maxTid = parseFloat(document.getElementById('max-Tid').value);
+    const minTid = parseFloat(document.getElementById('min-tid').value);
+    const maxTid = parseFloat(document.getElementById('max-tid').value);
     
     if (rating.length > 0) {
         filteredProducts = filteredProducts.filter(product =>
@@ -67,12 +67,12 @@ function filtrerProdukter() {
         );
     }
 
-    // if (!isNaN(minTid)) {
-    //     filteredProducts = filteredProducts.filter(product => product.tid >= minTid);
-    // }
-    // if (!isNaN(maxTid)) {
-    //     filteredProducts = filteredProducts.filter(product => product.tid <= maxTid);
-    // }
+    if (!isNaN(minTid)) {
+         filteredProducts = filteredProducts.filter(product => product.tid >= minTid);
+    }
+    if (!isNaN(maxTid)) {
+      filteredProducts = filteredProducts.filter(product => product.tid <= maxTid);
+    }
 
 
     //-------Sortering------//
