@@ -179,7 +179,6 @@ body{
     width: 450px;
     transition: 0.5s ease;
     margin-top:0px;
-    shadow: var(--shadow);
 }
 
 
@@ -338,11 +337,7 @@ footer {
 }
 
 
-
-
-
 #product-dialog{
-    background-color: none;
     border-radius: 50px;
     padding-top:300px;
 }
@@ -355,7 +350,6 @@ footer {
     gap: 30px;
     margin-top: 20px;
     justify-content: center;
-    padding-top:-100px;
 }
 
 
@@ -405,7 +399,6 @@ footer {
 .stjernediv{
     display:flex;
     gap:20px;
-    max-width:auto;
     text-align: center;
     align-items: center;
     position:relative;
@@ -486,7 +479,6 @@ footer {
 
 .attributter{
     display:flex;
-    gap:-300px;
     justify-content: center;
     margin-top:50px;
 }
@@ -590,7 +582,6 @@ footer {
 
 .product-uminutter{
     font-size: 13px;
-    padding:auto;
     margin:auto;
     color: var(--dark-gray);
     background-color: var(--light-gray);
@@ -606,7 +597,6 @@ footer {
 
 .product-spillere{
     font-size: 13px;
-    padding:auto;
     margin:auto;
     color: var(--dark-gray);
     background-color: var(--light-gray);
@@ -744,7 +734,6 @@ dialog {
     box-shadow: 0 10px 30px var(--shadow);
     padding: 0;
     width: 1000px;
-    background-color: none;
 }
 
 dialog::backdrop {
@@ -767,7 +756,6 @@ dialog::backdrop {
     font-size: 60px;
     color: var(--morkebrun);
     font-family: Hiragino Kaku Gothic Std;
-    padding-bottom: -90px;
     text-align: center;
     margin-top:-1000px;
 }
@@ -991,7 +979,6 @@ dialog::backdrop {
         font-size:10px;
         margin-left:190px;
         margin-top:5px;
-        background-color: none;
     }
 
 
@@ -1068,7 +1055,6 @@ dialog::backdrop {
     .udforsk{
         font-size:35px;
         margin-top:40px;
-        background-color: none;
     }
 
 
@@ -1278,7 +1264,6 @@ dialog::backdrop {
 
     #dialog-description{
         font-size:20px;
-        padding:-100px;
         max-width: 500px;
 
     }
@@ -1381,10 +1366,6 @@ dialog::backdrop {
         position: absolute;
     }
 
-
-    #dialog-regler{
-        padding-left:-100px;
-    }
 
     .qrkode-image{
         margin-left:300px;
