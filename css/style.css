@@ -295,7 +295,7 @@ header h1 {
     position: fixed;
     top: 0;
     right: -500px;
-    width: 500px;
+    width: 440px;
     height: 100vh;
     background-color: var(--baggrunddragfiltrering);
     box-shadow: -5px 0 5px rgba(0, 0, 0, 0.1);
@@ -315,9 +315,13 @@ header h1 {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px;
+    padding-bottom: 40px;
+    padding-top: 40px;
+    padding-left:40px;
     border-bottom: 2px solid var(--light-gray);
     color: var(--søgefelt);
+    background-color: var(--logofarve);
+    color:var(--background-color);
 }
 
 .filter-header h2 {
@@ -413,7 +417,7 @@ header h1 {
 .checkbox-group {
     display: flex;
     flex-direction:column;
-    gap: 20px;
+    gap: 2px;
 }
 
 
@@ -426,7 +430,7 @@ header h1 {
 .player-group {
    display: flex;
     flex-direction: column;
-    gap: 30px; 
+    gap: 2px; 
 }
 
 
@@ -438,7 +442,7 @@ header h1 {
 .player-label {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 10px;
     cursor: pointer;
     padding: 18px 20px;
     border-radius: 20px;
@@ -450,7 +454,8 @@ header h1 {
 
 .checkbox-label:hover,
 .player-label:hover {
-    background-color: var(--baggrunddragfiltrering);
+    background-color: var(--logofarve);
+    color:var(--background-color);
 }
 
 
