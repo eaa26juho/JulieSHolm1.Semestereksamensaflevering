@@ -3,16 +3,25 @@
 
 function hideUnhide(id) {
     const p1 = document.getElementById(id);
-    if (getComputedStyle(p1).display === "none") {
-        p1.style.display = "block";
+    const overlay = document.querySelector(".burgeroverlay");
+
+    if (getComputedStyle(overlay).visibility === "hidden") {
+        overlay.style.visibility = "visible";
+        overlay.style.opacity = "1";
+        p1.style.display = "flex";
     } else {
+        overlay.style.opacity = "0";
+        overlay.style.visibility = "hidden";
         p1.style.display = "none";
     }
 }
 
 
 
-
+// Tilbage knap for at lukke overlayet
+document.getElementById("tilbage").addEventListener("click", () => {
+    document.getElementById("paragraph1").style.display = "none";
+});
 
 
 
@@ -208,7 +217,6 @@ function showProductDialog(productId) {
 document
     .getElementById("dialog-close")
     .addEventListener("click", () => dialog.close());
-
 // Initial visning
 window.addEventListener("DOMContentLoaded", () => {
     displayProducts(products);
