@@ -267,8 +267,6 @@ body{
 footer {
     text-align: center;
     padding: 40px 40px;
-    /* margin-top: none;*/
-    /*  border-top: 2px solid var(--medium-gray);*/
     color: var(--spilnavn);
     letter-spacing: 2px;
     font-weight: 10;
@@ -752,7 +750,6 @@ dialog::backdrop {
 
 /* Popup dialog indhold */
 .dialog-content h2 {
-    /*margin-bottom: none;*/
     font-size: 60px;
     color: var(--morkebrun);
     font-family: Hiragino Kaku Gothic Std;
@@ -1365,6 +1362,7 @@ dialog::backdrop {
     #dialog-qrkode{
         position: absolute;
     }
+
 
 
     .qrkode-image{
