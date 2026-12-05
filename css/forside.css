@@ -119,6 +119,17 @@ body{
 }
 
 
+.abent{
+    width: 300px;
+    margin-top:40px;
+    margin-left:570px;
+}
+
+
+
+
+
+
 
 
 
@@ -861,7 +872,7 @@ dialog::backdrop {
 
 
 .knappen{
-    margin-left:1330px;
+    margin-left:460px;
     border: none;
     background-color: var(--background-color);
     margin-top:-130px;
@@ -879,6 +890,7 @@ dialog::backdrop {
     position: absolute;
     visibility: hidden;
     position: absolute;
+    margin-top:-180px;
 }
 
 #paragraph1{
@@ -947,7 +959,7 @@ dialog::backdrop {
 
 
 @media (max-width: 768px) {
-
+    
     /* ----------- Logo ----------- */
 
     .logo{
@@ -980,11 +992,24 @@ dialog::backdrop {
 
 
 
+
+
+
+    /* ----------- Åbent eller lukket "knap" ----------- */
+
+    .abent{
+        margin-left:190px;
+        width: 240px;
+    }
+
+
+
+
     /* ----------- Burgermenu + overlay ----------- */
 
 
     .knappen{
-        margin-left:520px;
+        margin-left:90px;
         margin-top:-110px;
     }
 
