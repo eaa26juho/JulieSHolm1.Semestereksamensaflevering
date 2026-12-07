@@ -137,12 +137,11 @@ header h1 {
     background-color: var(--logofarve);
     position: absolute;
     z-index: 5;
-}
-
-.forsideknap a{
     text-decoration: none;
     color:var(--background-color);
 }
+
+
 
 
 
@@ -224,7 +223,6 @@ header h1 {
     width: 100%;
     max-width: 300px;
     margin: 0 auto;
-    cursor: pointer;
     color: var(--undertitel_blå);
     margin-left: 900px;
     margin-bottom: -50px;
@@ -276,7 +274,6 @@ header h1 {
     color: var(--background-color);
     border: none;
     border-radius: 20px;
-    cursor: pointer;
     transition: var(--transition);
     width: 100%;
     max-width: 250px;
@@ -336,7 +333,6 @@ header h1 {
     border: none;
     color: var(--søgefelt);
     font-size: 2rem;
-    cursor: pointer;
     transition: var(--transition);
     padding: 2px;
 }
@@ -443,7 +439,6 @@ header h1 {
     display: flex;
     align-items: center;
     gap: 10px;
-    cursor: pointer;
     padding: 18px 20px;
     border-radius: 20px;
     font-size:18px;
@@ -503,7 +498,6 @@ header h1 {
 .player-label input {
     width: 18px;
     height: 18px;
-    cursor: pointer;
 }
 
 /* Minutter range */
@@ -537,7 +531,6 @@ header h1 {
     display: flex;
     align-items: center;
     gap: 10px;
-    cursor: pointer;
     padding: 8px 12px;
     border-radius: var(--border-radius);
     transition: var(--transition);
@@ -550,7 +543,6 @@ header h1 {
 .rating-label input {
     width: 18px;
     height: 18px;
-    cursor: pointer;
 }
 
 /* Filter footer */
@@ -568,7 +560,6 @@ header h1 {
     color: var(--søgefelt);
     border: none;
     border-radius: var(--border-radius);
-    cursor: pointer;
     transition: var(--transition);
     font-weight: 600;
 }
@@ -1009,7 +1000,6 @@ header h1 {
     color: var(--morkebrun);
     /* farveskritvning for "vis mere" */
     border: none;
-    cursor: pointer;
     transition: var(--transition);
     font-weight: 600;
     margin: 0 auto;
@@ -1138,7 +1128,6 @@ dialog::backdrop {
     text-align: center;
     margin-top:-150px;
     position: relative;
-    margin-left:10px,
 }
 
 .dialog-content p {

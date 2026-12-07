@@ -6,20 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/svg+xml" href="logo/Logo.svg">
     <title>DIZE - Spiludvalg</title>
-    <link rel="stylesheet" href="css/forside.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
 </head>
 
 <body>
-    <div class="container">
+    <section class="container">
         <header>
             <img src="logo/Logo.svg" alt="SpilCafe logo" class="logo">
 
             
-            <button class="forsideknap">
-                <a href="forside.html">Tilbage til forsiden</a>
-            </button>
+            
+            <a href="forside.html" class="forsideknap">Tilbage til forsiden</a>
 
 
             <aside class="placering">
@@ -32,10 +29,12 @@
 
             <h1>SPILOVERSIGT</h1>
             <br>
+
+        </header>
     
 
         <main>
-            <section class="search-container">
+            <article class="search-container">
                 <input type="search" id="search-input" placeholder="Søg efter spil..." class="search-input">
                 <br>
                 <br>
@@ -49,7 +48,7 @@
                     <img class="filtreringknap" src="ikoner/Filtrering.svg" alt="">
                     <span>Filtrer</span>
                 </button>
-            </section>
+            </article>
 
             <aside id="filter-panel" class="filter-panel" aria-label="Filtrer spil">
                 <div class="filter-header">
@@ -226,7 +225,9 @@
             <p>Kontakt os: <a href="mailto:info@spilhjørnet.dk">info@spilhjørnet.dk</a></p>
             <p>&copy; Spilhjørnet ApS 2026 All rights reserved</p>
         </footer>
-    </div>
+    </section>
+
+
     <dialog id="product-dialog">
         <article class="dialog-content">
             <div class="luk dialog-actions">
@@ -246,11 +247,12 @@
             </div>
             <p id="dialog-placering"></p>
             <p id="dialog-description"></p>
-            <img id="dialog-qrkode" src="" alt="" class="qrkode-image">
+            <img id="dialog-qrkode" src="andrebilleder/qrkode.png" class="qrkode-image">
             <p id="dialog-regler"></p>        
         
         </article>
     </dialog>
+
     <div id="overlay" class="overlay"></div>
 
 
