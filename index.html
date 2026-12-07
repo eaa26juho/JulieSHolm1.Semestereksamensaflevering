@@ -10,222 +10,222 @@
 </head>
 
 <body>
-    <section class="container">
-        <header>
-            <img src="logo/Logo.svg" alt="SpilCafe logo" class="logo">
+    <header>
+        <img src="logo/Logo.svg" alt="SpilCafe logo" class="logo">
 
             
             
-            <a href="forside.html" class="forsideknap">Tilbage til forsiden</a>
+        <a href="forside.html" class="forsideknap">Tilbage til forsiden</a>
 
 
-            <aside class="placering">
-                <a href="https://www.google.com/maps/place/S%C3%B8nderh%C3%B8j+30,+8260+Aarhus/@56.1195118,10.1563977,17z/data=!3m1!4b1!4m6!3m5!1s0x464c40218e3d5c53:0xdd3b5b618f75a477!8m2!3d56.1195585!4d10.1587985!16s%2Fg%2F11b8v7g8wh?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D">
-                    <img src="ikoner/lokation.svg" alt="">
-                    <h3>Placering: Sønderhøj 30, 8260 Viby</h3>
-                </a>
-            </aside>
+        <aside class="placering">
+            <a href="https://www.google.com/maps/place/S%C3%B8nderh%C3%B8j+30,+8260+Aarhus/@56.1195118,10.1563977,17z/data=!3m1!4b1!4m6!3m5!1s0x464c40218e3d5c53:0xdd3b5b618f75a477!8m2!3d56.1195585!4d10.1587985!16s%2Fg%2F11b8v7g8wh?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D">
+                <img src="ikoner/lokation.svg" alt="">
+                <h3>Placering: Sønderhøj 30, 8260 Viby</h3>
+            </a>
+        </aside>
 
 
-            <h1>SPILOVERSIGT</h1>
-            <br>
+        <h1>SPILOVERSIGT</h1>
+        <br>
 
-        </header>
+    </header>
     
 
-        <main>
-            <article class="search-container">
-                <input type="search" id="search-input" placeholder="Søg efter spil..." class="search-input">
-                <br>
-                <br>
-                <select id="predefined-search" class="predefined-select">
-                    <option value="">Sorter efter</option>
-                    <option value="populaere">Mest populære</option>
-                    <option value="tid-stigende">Spilletid: Lav til høj</option>
-                    <option value="tid-faldende">Spilletid: Høj til lav</option>
-                </select>
-                <button type="button" id="filter-toggle" class="filter-button">
-                    <img class="filtreringknap" src="ikoner/Filtrering.svg" alt="">
-                    <span>Filtrer</span>
-                </button>
-            </article>
+    <main>
+        <article class="search-container">
+            <input type="search" id="search-input" placeholder="Søg efter spil..." class="search-input">
+            <br>
+            <br>
+            <select id="predefined-search" class="predefined-select">
+                <option value="">Sorter efter</option>
+                <option value="populaere">Mest populære</option>
+                <option value="tid-stigende">Spilletid: Lav til høj</option>
+                <option value="tid-faldende">Spilletid: Høj til lav</option>
+            </select>
+            <button type="button" id="filter-toggle" class="filter-button">
+                <img class="filtreringknap" src="ikoner/Filtrering.svg" alt="">
+                <span>Filtrer</span>
+            </button>
+        </article>
 
-            <aside id="filter-panel" class="filter-panel" aria-label="Filtrer spil">
-                <div class="filter-header">
-                    <h2>Filtrer Produkter</h2>
-                    <button type="button" id="close-filter" class="close-button" aria-label="Luk filtrering">&times;</button>
-                </div>
-                <br>
+        <aside id="filter-panel" class="filter-panel" aria-label="Filtrer spil">
+            <div class="filter-header">
+                <h2>Filtrer Produkter</h2>
+                <button type="button" id="close-filter" class="close-button" aria-label="Luk filtrering">&times;</button>
+            </div>
+            <br>
 
-                <input class="nulstilknap" type="button" onclick="nulstilknap()" value="Nulstil">
-                <br>
-                <form class="filter-content" id="filter-content">
-                    <fieldset class="filter-group">
-                        <legend class="filter-label">Kategori</legend>
-                        <div class="kategorierne checkbox-group">
-                            <label class="kategori checkbox-label">
-                                <input type="checkbox" name="category" value="Brætspil"> Brætspil
-                            </label>
-                            <label class="kategori checkbox-label">
-                                <input type="checkbox" name="category" value="Quizspil"> Quizspil
-                            </label>
-                            <label class="kategori checkbox-label">
-                                <input type="checkbox" name="category" value="Kortspil"> Kortspil
-                            </label>
-                            <label class="kategori checkbox-label">
-                                <input type="checkbox" name="category" value="Strategispil"> Strategispil
-                            </label>
-                            <label class="kategori checkbox-label">
-                                <input type="checkbox" name="category" value="Samarbejdespil"> Samarbejdespil
-                            </label>
-                            <label class="kategori checkbox-label">
-                                <input type="checkbox" name="category" value="Chancespil"> Chancespil
-                            </label>
-                            <label class="kategori checkbox-label">
-                                <input type="checkbox" name="category" value="Drukspil"> Drukspil
-                            </label>
-                            <label class="kategori checkbox-label">
-                                <input type="checkbox" name="category" value="Konkurrencespil"> Konkurrencespil
-                            </label>
-                        </div>
-                    </fieldset>
+            <input class="nulstilknap" type="button" onclick="nulstilknap()" value="Nulstil">
+            <br>
+            <form class="filter-content" id="filter-content">
+                <fieldset class="filter-group">
+                    <legend class="filter-label">Kategori</legend>
+                    <div class="kategorierne checkbox-group">
+                        <label class="kategori checkbox-label">
+                            <input type="checkbox" name="category" value="Brætspil"> Brætspil
+                        </label>
+                        <label class="kategori checkbox-label">
+                            <input type="checkbox" name="category" value="Quizspil"> Quizspil
+                        </label>
+                        <label class="kategori checkbox-label">
+                            <input type="checkbox" name="category" value="Kortspil"> Kortspil
+                        </label>
+                        <label class="kategori checkbox-label">
+                            <input type="checkbox" name="category" value="Strategispil"> Strategispil
+                        </label>
+                        <label class="kategori checkbox-label">
+                            <input type="checkbox" name="category" value="Samarbejdespil"> Samarbejdespil
+                        </label>
+                        <label class="kategori checkbox-label">
+                            <input type="checkbox" name="category" value="Chancespil"> Chancespil
+                        </label>
+                        <label class="kategori checkbox-label">
+                            <input type="checkbox" name="category" value="Drukspil"> Drukspil
+                        </label>
+                        <label class="kategori checkbox-label">
+                            <input type="checkbox" name="category" value="Konkurrencespil"> Konkurrencespil
+                        </label>
+                    </div>
+                </fieldset>
 
-                    <fieldset class="filter-group">
-                        <legend class="filter-label">Spilletid</legend>
-                        <div class="checkbox-group">
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="minute" value="femten"> 15 min
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="minute" value="tyve"> 20 min
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="minute" value="tredive"> 30 min
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="minute" value="femogfyrre"> 45 min
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="minute" value="tres"> 60 min
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="minute" value="meretres"> Over 60+ min
-                            </label>
-                        </div>
-                    </fieldset>
+                <fieldset class="filter-group">
+                    <legend class="filter-label">Spilletid</legend>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="minute" value="femten"> 15 min
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="minute" value="tyve"> 20 min
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="minute" value="tredive"> 30 min
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="minute" value="femogfyrre"> 45 min
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="minute" value="tres"> 60 min
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="minute" value="meretres"> Over 60+ min
+                        </label>
+                    </div>
+                </fieldset>
 
                     <!-- SLETTES (hvis I fjerner den, så fjern også min/max-linjerne i scriptfiltrering.js) -->
-                    <fieldset class="filter-group">
-                        <legend class="filter-label">Spilletid (minutter)</legend>
-                        <div class="tid-range">
-                            <input type="number" id="min-tid" placeholder="Minimum antal minutter"
-                                class="tid-input">
-                            <span class="tid-separator">-</span>
-                            <input type="number" id="max-tid" placeholder="Max antal minutter"
-                                class="tid-input">
-                        </div>
-                    </fieldset>
+                <fieldset class="filter-group">
+                    <legend class="filter-label">Spilletid (minutter)</legend>
+                    <div class="tid-range">
+                        <input type="number" id="min-tid" placeholder="Minimum antal minutter"
+                            class="tid-input">
+                        <span class="tid-separator">-</span>
+                        <input type="number" id="max-tid" placeholder="Max antal minutter"
+                            class="tid-input">
+                    </div>
+                </fieldset>
 
-                    <fieldset class="filter-group">
-                        <legend class="filter-label">Vurdering</legend>
-                        <div class="checkbox-group">
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="rating" value="7.5"> 7.5 ★
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="rating" value="7"> 7 ★
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="rating" value="6.5"> 6,5 ★
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="rating" value="6"> 6 ★
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="rating" value="5.5"> 5,5 ★
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="rating" value="5"> 5 ★
-                            </label>
-                            <label class="checkbox-label">
-                                <input type="checkbox" name="rating" value="4.5"> 4,5 ★
-                            </label>
-                        </div>
-                    </fieldset>
+                <fieldset class="filter-group">
+                    <legend class="filter-label">Vurdering</legend>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="rating" value="7.5"> 7.5 ★
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="rating" value="7"> 7 ★
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="rating" value="6.5"> 6,5 ★
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="rating" value="6"> 6 ★
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="rating" value="5.5"> 5,5 ★
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="rating" value="5"> 5 ★
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="rating" value="4.5"> 4,5 ★
+                        </label>
+                    </div>
+                </fieldset>
 
-                    <fieldset class="filter-group">
-                        <legend class="filter-label">Spillere</legend>
-                        <div class="player-group">
-                            <label class="player-label">
-                                <input type="checkbox" name="player" value="to"> 2 spillere
-                            </label>
-                            <label class="player-label">
-                                <input type="checkbox" name="player" value="tre"> 3 spillere
-                            </label>
-                            <label class="player-label">
-                                <input type="checkbox" name="player" value="fire"> 4 spillere
-                            </label>
-                            <label class="player-label">
-                                <input type="checkbox" name="player" value="fem"> 5 spillere
-                            </label>
-                            <label class="player-label">
-                                <input type="checkbox" name="player" value="merefem"> 5+ spillere
-                            </label>
-                        </div>
-                    </fieldset>
+                <fieldset class="filter-group">
+                    <legend class="filter-label">Spillere</legend>
+                    <div class="player-group">
+                        <label class="player-label">
+                            <input type="checkbox" name="player" value="to"> 2 spillere
+                        </label>
+                        <label class="player-label">
+                            <input type="checkbox" name="player" value="tre"> 3 spillere
+                        </label>
+                        <label class="player-label">
+                            <input type="checkbox" name="player" value="fire"> 4 spillere
+                        </label>
+                        <label class="player-label">
+                            <input type="checkbox" name="player" value="fem"> 5 spillere
+                        </label>
+                        <label class="player-label">
+                            <input type="checkbox" name="player" value="merefem"> 5+ spillere
+                        </label>
+                    </div>
+                </fieldset>
 
-                    <fieldset class="filter-group">
-                        <legend class="filter-label">Sværhedsgrad</legend>
-                        <div class="grad checkbox-group">
-                            <label class="nem checkbox-label">
-                                <input type="checkbox" name="difficulty" value="Nem"> Nem
-                            </label>
-                            <label class="mellem checkbox-label">
-                                <input type="checkbox" name="difficulty" value="Mellem"> Mellem
-                            </label>
-                            <label class="svaer checkbox-label">
-                                <input type="checkbox" name="difficulty" value="Svaer"> Svær
-                            </label>
-                        </div>
-                    </fieldset>
+                <fieldset class="filter-group">
+                    <legend class="filter-label">Sværhedsgrad</legend>
+                    <div class="grad checkbox-group">
+                        <label class="nem checkbox-label">
+                            <input type="checkbox" name="difficulty" value="Nem"> Nem
+                        </label>
+                        <label class="mellem checkbox-label">
+                            <input type="checkbox" name="difficulty" value="Mellem"> Mellem
+                        </label>
+                        <label class="svaer checkbox-label">
+                            <input type="checkbox" name="difficulty" value="Svaer"> Svær
+                        </label>
+                    </div>
+                </fieldset>
                     
 
 
-                </form>
+            </form>
 
-                <div class="filter-footer">
-                    <button type="button" id="apply-filters" class="apply-button">Vis Produkter</button>
-                </div>
+            <div class="filter-footer">
+                <button type="button" id="apply-filters" class="apply-button">Vis Produkter</button>
+            </div>
                 
 
 
 
             </aside>
 
-            <section id="products-container" class="products-container" aria-label="Spiloversigt">
+            <section class="container">
+                <section id="products-container" class="products-container" aria-label="Spiloversigt">
+                </section>
             </section>
 
             <br>
 
 
-        </main>
+    </main>
 
-        <footer>
-            <div class="footer-information">
-                <h3>Følg os på</h3>
-                <img src="ikoner/some_knap.svg" alt="Sociale medier" class="footer-icon">
-                <br>
-                <br>
-                <div class="footer-links">
-                    <p>Privatliv</p>
-                    <p>Kontrolrapport: Sønderhøj 30, 8260 Aarhus</p>
-                </div>
+    <footer>
+        <div class="footer-information">
+            <h3>Følg os på</h3>
+            <img src="ikoner/some_knap.svg" alt="Sociale medier" class="footer-icon">
+            <br>
+            <br>
+            <div class="footer-links">
+                <p>Privatliv</p>
+                <p>Kontrolrapport: Sønderhøj 30, 8260 Aarhus</p>
             </div>
-            <p class="copyright"></p>
-            <p>Kontakt os: <a href="mailto:info@spilhjørnet.dk">info@spilhjørnet.dk</a></p>
-            <p>&copy; Spilhjørnet ApS 2026 All rights reserved</p>
-        </footer>
-    </section>
+        </div>
+        <p class="copyright"></p>
+        <p>Kontakt os: <a href="mailto:info@spilhjørnet.dk">info@spilhjørnet.dk</a></p>
+        <p>&copy; Spilhjørnet ApS 2026 All rights reserved</p>
+    </footer>
 
 
     <dialog id="product-dialog">
