@@ -1330,13 +1330,6 @@ dialog::backdrop {
         max-width: 400px;
     }
 
-    .products-container{
-        max-width: 550px;
-        margin-left:10px;
-        position: relative;
-
-    }
-
     .product-image{
         margin-left:-260px;
     }
@@ -1350,9 +1343,13 @@ dialog::backdrop {
 
     /* ----------- Produkterne inden de er klikket på ----------- */
 
-    .products-container {
-        gap: 20px;
+    #products-container {
+        max-width: 750px;
+        margin-left:-160px;
     }
+
+
+
 
 
 
@@ -1419,6 +1416,15 @@ dialog::backdrop {
         margin-top:80px;
         margin-left:340px;
     }
+
+
+
+
+
+    .product-image{
+        margin-left:14px;
+    }
+
 
 
 
@@ -1557,6 +1563,7 @@ dialog::backdrop {
         opacity: 1;
         visibility: visible;
     }
+
 
 
 
