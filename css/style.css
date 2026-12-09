@@ -5,6 +5,9 @@
     box-sizing: border-box;
 }
 
+
+/* ------ Farvepalette ------ */
+
 :root {
     --background-color: #FFFCF7;
     --logofarve:#D86054;
@@ -29,22 +32,32 @@
     --transition: all 0.3s ease;
 }
 
-/*
-font jomhuria;  titler, spilkort, hovedtitler
-font orbit; filtrering
-font josefin sans; undertitel
-*/
+
+
+
+
+
 body {
     font-family: 'jomhuria', sans-serif;
     line-height: 1.1;
     background-color: var(--background-color);
 }
 
+
+
+/* ------ Container med spilkatalog ------ */
+
 .container {
     max-width: 1200px;
     margin-left:170px;
     padding: 20px;
 }
+
+
+
+
+
+
 
 /* Header */
 header {
@@ -60,6 +73,11 @@ header h1 {
     text-align: center;
 }
 
+
+
+
+
+
 .spiludvalg{
     font-family:Hiragino Maru Gothic Pro;
     font-size:20px;
@@ -70,11 +88,7 @@ header h1 {
 
 
 
-
-
-
-
-/* Dette handler om placering og der, som linker til google maps */
+/* ------ Placeringen af cafeen - links til google maps ------ */
 
 .placering{
     color: var(--morkebrun);
@@ -103,15 +117,6 @@ header h1 {
 
 
 
-
-
-
-
-
-
-
-
-
 /* Logo */
 .logo {
     width: 80px;
@@ -121,6 +126,10 @@ header h1 {
     margin-top:20px;
 }
 
+
+
+
+/* ------ Tilbage til forside-knappen ------ */
 
 .forsideknap{
     padding-left:25px;
@@ -145,12 +154,8 @@ header h1 {
 
 
 
+/* ------ Footer ------ */
 
-
-
-
-
-/* Footer */
 
 .footer-divider {
     display: block;
@@ -160,14 +165,17 @@ header h1 {
 
 }
 
+
+
+
+
+
 /* -------------------------- */
 
 
 
+/* ------ Søgeområde ------ */
 
-
-
-/* Søgeområde */
 .search-container {
     display: flex;
     align-items: center;
@@ -206,12 +214,8 @@ header h1 {
 
 
 
+/* ------ Sorter efter knappen ------ */
 
-
-
-
-
-/* Dette handler om Sorter efter knappen */
 
 .predefined-select {
     padding: 12px 50px 12px 20px;
@@ -246,26 +250,12 @@ header h1 {
 }
 
 
-/* ------------------------------------------- */
-
-
-/* ikonet i filtreringsknappen */
-.filtreringknap{
-    width: 20px;
-    align-items: center;
-    text-align: center;
-    position: absolute;
-    margin-left:-25px;
-    margin-top:-1.5px;
-}
 
 
 
 
 
-
-
-
+/* ------ Filtrer produkter - knappen ------ */
 
 .filter-button {
     padding: 12px 25px;
@@ -287,7 +277,13 @@ header h1 {
     color: var(--morkebrun);
 }
 
-/* Slide-in Filter Panel */
+
+
+
+
+
+/* ------ Slide-in Filter Panel ------ */
+
 .filter-panel {
     position: fixed;
     top: 0;
@@ -346,13 +342,37 @@ header h1 {
 
 
 
-/* Dette handler om sværhedgraden på et spil */
 
+
+
+/* ------ Sværhedgrad på spil ------ */
 
 .difficulty-group{
     display: flex;
     flex-direction: column;
     gap: 8px;
+}
+
+
+.grad{
+    display:flex;
+    flex-direction: column;
+}
+
+
+.nem{
+    background-color: var(--nemtspil);
+    max-width: 130px;
+}
+
+.mellem{
+    background-color: var(--mellemtspil);
+    max-width: 150px;
+}
+
+.svaer{
+    background-color: var(--svaertspil);
+    max-width: 130px;
 }
 
 
@@ -390,6 +410,9 @@ header h1 {
     text-align: left;
 }
 
+
+
+
 /* Checkbox groups */
 
 .kategori{
@@ -401,13 +424,11 @@ header h1 {
     
 }
 
-
-
-
-
-
-
-
+.kategorierne{
+    display: flex;
+    flex-direction:row;
+    flex-wrap: wrap;
+}
 
 
 .checkbox-group {
@@ -453,31 +474,6 @@ header h1 {
     color:var(--background-color);
 }
 
-
-
-
-
-
-.grad{
-    display:flex;
-    flex-direction: column;
-}
-
-
-.nem{
-    background-color: var(--nemtspil);
-    max-width: 130px;
-}
-
-.mellem{
-    background-color: var(--mellemtspil);
-    max-width: 150px;
-}
-
-.svaer{
-    background-color: var(--svaertspil);
-    max-width: 130px;
-}
 
 
 
@@ -633,6 +629,8 @@ header h1 {
 }
 
 
+
+
 /* Produkter container */
 .products-container {
     display: grid;
@@ -641,6 +639,8 @@ header h1 {
     margin-top: 20px;
     margin-left:-50px;
 }
+
+
 
 
 
@@ -677,14 +677,10 @@ header h1 {
 }
 
 
-
-
-
 .stjernediv img{
     width: 20px;
     margin-top:5px;
 }
-
 
 .stjernediv{
     display:flex;
@@ -698,15 +694,11 @@ header h1 {
     border: 1 solid var(--morkebrun);
 }
 
-
-
 .product-urating{
     font-family:Hiragino Maru Gothic Pro;
     font-size:16px;
     margin-top:0px;
 }
-
-
 
 /* Titlen på spillet */
 .product-title {
@@ -721,18 +713,7 @@ header h1 {
     text-align: center;
 }
 
-
-
-
-
-
-
-
-
 /* Informationer i 3 kolonner om kategori, tid, antal personer  */
-
-
-
 .game-tag {
     display: flex;
     gap: 10px;
@@ -754,8 +735,6 @@ header h1 {
 }
 
 
-
-
 #dialog-baggrundfarve {
     width: 1250px;
     height: 2100px;
@@ -769,16 +748,16 @@ header h1 {
 
 
 
-/* ATTRIBUTTERNE til når du har klikket på spil */
 
+
+
+/* ATTRIBUTTERNE til når du har klikket på spil */
 
 .attributter{
     display:flex;
     justify-content: center;
     margin-top:50px;
 }
-
-
 
 #dialog-category{
     font-size:20px;
@@ -932,7 +911,7 @@ header h1 {
 
 
 
-
+/* Beskrivelse til hvert spil */
 
 .product-description {
     color: var(--dark-gray);
@@ -1094,7 +1073,7 @@ footer {
 
 
 
-
+/* Indhold til dialog kortene */
 
 dialog {
     margin: auto;
@@ -1165,15 +1144,6 @@ dialog::backdrop {
     position: absolute;
 }
 
-
-
-
-
-
-
-
-
-
 /* Placering for trykket på kort */
 
 #dialog-placering{
@@ -1182,18 +1152,6 @@ dialog::backdrop {
     text-align: center;
     margin-top:30px;
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 #dialog-image {
@@ -1207,11 +1165,6 @@ dialog::backdrop {
     padding-bottom: 200px;
 }
 
-
-
-
-
-
 .qrkode-image{
     margin-left:700px;
     width: 120px;
@@ -1224,7 +1177,7 @@ dialog::backdrop {
     z-index:0;
 }
 
-
+/* ---------------------------------------- */
 
 
 

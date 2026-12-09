@@ -120,18 +120,14 @@ body{
 }
 
 
+
+
+/* Andre test/billeder i forsiden */
 .abent{
     width: 300px;
     margin-top:40px;
     margin-left:570px;
 }
-
-
-
-
-
-
-
 
 
 .udforsk{
@@ -304,10 +300,6 @@ footer {
 
 /* --------------- Styling af favoritterne --------------- */
 
-
-
-
-
 #dialog-close {
     color: var(--spilnavn);
     padding: 10px 20px;
@@ -444,8 +436,6 @@ footer {
 
 
 /* Informationer i 3 kolonner om kategori, tid, antal personer  */
-
-
 
 .game-tag {
     display: flex;
